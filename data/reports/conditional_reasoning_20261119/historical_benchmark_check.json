@@ -1,0 +1,5 @@
+{
+  "run": "data/reports/legal_benchmark_50_20261119_current_v2",
+  "checked_count": 17,
+  "mismatches": []
+}

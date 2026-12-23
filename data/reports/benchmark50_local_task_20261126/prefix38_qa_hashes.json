@@ -1,0 +1,76 @@
+{
+  "verdict": "PASS fixed38 measurement/source trace only; semantic defects and comparison diagnostic/prose limits retained",
+  "questions": 38,
+  "physical_requests": 38,
+  "statuses": {
+    "needs_human_review": 35,
+    "retrieval_only": 2,
+    "partial_review": 1
+  },
+  "raw_finish_reasons": {
+    "stop": 36,
+    "length": 2
+  },
+  "usage": {
+    "prompt_tokens": 18101,
+    "completion_tokens": 8753,
+    "total_tokens": 26854
+  },
+  "unknown_usage_requests": 0,
+  "timeouts": 0,
+  "server_cached_prompt_tokens": 9232,
+  "requests_with_server_cached_prompt_tokens": 32,
+  "prior17_context_checks_reused_with_identical_prefix_bytes": 17,
+  "new_contexts_reconstructed": 21,
+  "new_structurally_checked_claims_including_partial": 29,
+  "new_exact_quote_references": 33,
+  "aggregate_checked_claims_including_partial": 52,
+  "aggregate_exact_quote_references": 71,
+  "request_wall_median_seconds_prefix": 34.299234302999935,
+  "length_failures": {
+    "benchmark50_003": 208.14308992299993,
+    "benchmark50_019": 181.91882976400007
+  },
+  "freeze_hashes_verified": 22,
+  "freeze_matches_20261120_awake_v2": true,
+  "snapshot_storage": "Stable full byte snapshots captured in memory; only prefix38 QA report/hash JSON written.",
+  "capture": {
+    "answers": {
+      "full_checkpoint_sha256": "d6312cc9737bd5aad381d228c66d2c49431c11f54f0aafc197293e973c036e61",
+      "full_checkpoint_bytes": 257436,
+      "full_checkpoint_rows": 45,
+      "prefix_sha256": "f901ad7d4873ada2632819cfa739a605745aaf501c044472c948d4be872c9ad5",
+      "prefix_bytes": 234660,
+      "prefix_rows": 38,
+      "original_prefix17_unchanged": true
+    },
+    "generation_debug": {
+      "full_checkpoint_sha256": "3510624b99b05451f4e849ef05cd9158795766f4973ca17be424ab78ddabc10e",
+      "full_checkpoint_bytes": 106945,
+      "full_checkpoint_rows": 40,
+      "prefix_sha256": "fbeb0f8202699d7bb826152e36f548745110dd560ab4dcdf3bcafabfe330ccb4",
+      "prefix_bytes": 102179,
+      "prefix_rows": 38,
+      "original_prefix17_unchanged": true
+    },
+    "request_attempts": {
+      "full_checkpoint_sha256": "3d2b5278c4c25c3978d257cf4fc20c6d0aeedf8f7e35c0a260b5a1a18484ef14",
+      "full_checkpoint_bytes": 29267,
+      "full_checkpoint_rows": 41,
+      "prefix_sha256": "1a37a18e20719224c246aec588e6bb6acf1980a28a0fa6fe2e170082e52d91a2",
+      "prefix_bytes": 27056,
+      "prefix_rows": 38,
+      "original_prefix17_unchanged": true
+    },
+    "retrieval": {
+      "full_checkpoint_sha256": "4955f0adcdb1a17299d5313cd22c4f71bba600356e3e2aa894fee286d7af3146",
+      "full_checkpoint_bytes": 239045,
+      "full_checkpoint_rows": 50,
+      "prefix_sha256": "c5d72db76763ce60bbf4477959b938da14a30e69366c0283612b288a4bd547fb",
+      "prefix_bytes": 177895,
+      "prefix_rows": 38,
+      "original_prefix17_unchanged": true
+    }
+  },
+  "qa_report_sha256": "e1f6a8c0797f0168a4e7d48459d0681e06398ac9ca01595a0f6c755685bee5d3"
+}

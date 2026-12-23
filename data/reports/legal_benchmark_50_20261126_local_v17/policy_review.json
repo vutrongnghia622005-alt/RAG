@@ -1,0 +1,90 @@
+{
+  "conditional_cases": [
+    {
+      "question_id": "benchmark50_046",
+      "historical_score": 0.0,
+      "status": "needs_human_review",
+      "candidate_count": 1,
+      "model_requests": 1,
+      "conditional_controls_pass": true,
+      "content_quality": "not_scored_without_reviewed_conditional_gold"
+    },
+    {
+      "question_id": "benchmark50_047",
+      "historical_score": 0.0,
+      "status": "needs_human_review",
+      "candidate_count": 3,
+      "model_requests": 3,
+      "conditional_controls_pass": true,
+      "content_quality": "not_scored_without_reviewed_conditional_gold"
+    },
+    {
+      "question_id": "benchmark50_048",
+      "historical_score": 0.0,
+      "status": "needs_human_review",
+      "candidate_count": 1,
+      "model_requests": 1,
+      "conditional_controls_pass": true,
+      "content_quality": "not_scored_without_reviewed_conditional_gold"
+    },
+    {
+      "question_id": "benchmark50_049",
+      "historical_score": 0.0,
+      "status": "needs_human_review",
+      "candidate_count": 1,
+      "model_requests": 1,
+      "conditional_controls_pass": true,
+      "content_quality": "not_scored_without_reviewed_conditional_gold"
+    },
+    {
+      "question_id": "benchmark50_050",
+      "historical_score": 0.0,
+      "status": "needs_human_review",
+      "candidate_count": 2,
+      "model_requests": 2,
+      "conditional_controls_pass": true,
+      "content_quality": "not_scored_without_reviewed_conditional_gold"
+    }
+  ],
+  "temporal_cases": [
+    {
+      "question_id": "benchmark50_041",
+      "actual_gate": "temporal_verification_required",
+      "reason": "Hiệu lực cấp điều/khoản chưa được xác minh",
+      "model_requests": 0,
+      "historical_gate_match": true
+    },
+    {
+      "question_id": "benchmark50_042",
+      "actual_gate": "temporal_verification_required",
+      "reason": "Hiệu lực cấp điều/khoản chưa được xác minh",
+      "model_requests": 0,
+      "historical_gate_match": true
+    },
+    {
+      "question_id": "benchmark50_043",
+      "actual_gate": "temporal_verification_required",
+      "reason": "Hiệu lực cấp điều/khoản chưa được xác minh",
+      "model_requests": 0,
+      "historical_gate_match": true
+    },
+    {
+      "question_id": "benchmark50_044",
+      "actual_gate": "temporal_verification_required",
+      "reason": "Hiệu lực cấp điều/khoản chưa được xác minh",
+      "model_requests": 0,
+      "historical_gate_match": true
+    },
+    {
+      "question_id": "benchmark50_045",
+      "actual_gate": "needs_clarification",
+      "reason": "'Hiện nay' mâu thuẫn ngày cụ thể",
+      "model_requests": 0,
+      "historical_gate_match": false
+    }
+  ],
+  "conditional_controls_pass_count": 5,
+  "legacy_labels_unchanged": true,
+  "new_conditional_content_score": null,
+  "date_handling_caveat": "Q045 has explicit10/11/2026; current regex treats còn hiệu lực không as current and conflicts with that date. Retained without tuning."
+}

@@ -1,0 +1,57 @@
+{
+  "environment_values_not_exposed": [
+    {
+      "name": "GEMINI_API_KEYS",
+      "values": 3,
+      "all_test_prefix": true
+    },
+    {
+      "name": "VOYAGE_API_KEYS",
+      "values": 2,
+      "all_test_prefix": true
+    },
+    {
+      "name": "COHERE_API_KEYS",
+      "values": 1,
+      "all_test_prefix": true
+    },
+    {
+      "name": "GROQ_API_KEYS",
+      "values": 1,
+      "all_test_prefix": true
+    },
+    {
+      "name": "OPENROUTER_API_KEYS",
+      "values": 1,
+      "all_test_prefix": true
+    }
+  ],
+  "index_shape": [
+    12,
+    1024
+  ],
+  "index_exactly_matches_mock": true,
+  "max_abs_diff": 0.0,
+  "saved_reports": [
+    {
+      "file": "benchmark_gemini-4-hydrogen.json",
+      "questions": 10,
+      "fallback_template_matches": 10
+    },
+    {
+      "file": "benchmark_gemma-4-26B-A4B-it.json",
+      "questions": 10,
+      "fallback_template_matches": 10
+    },
+    {
+      "file": "benchmark_qwen_qwen3.8-27b.json",
+      "questions": 10,
+      "fallback_template_matches": 10
+    }
+  ],
+  "method": "Read JSON/NPY and reproduce mathematical mock formula independently; no attachedcode imports or requests",
+  "answers_exactly_reconstructed_from_cache_and_fallback_template": {
+    "matches": 30,
+    "total": 30
+  }
+}

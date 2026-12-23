@@ -1,0 +1,16 @@
+{
+  "status": "DEV_CANDIDATE_PENDING_NEW_GOLD_REVIEW",
+  "configuration": "E",
+  "baseline_configuration": "B",
+  "corpus_version": "legal_f64d025715f6b133",
+  "gold_sha256": "afe413c9b30d1be6dcc543395c0ccdc2926fc6f58fba36ffc686359855903179",
+  "dev_report_path": "data/reports/evaluation_dev_E_experimental_v1/retrieval_evaluation.json",
+  "dev_report_sha256": "0b685237feff30531df07e2e71d8528ed97ec1b7d375137431a3126a90d064ec",
+  "baseline_dev_report_path": "data/reports/evaluation_dev_reviewed_v1/retrieval_evaluation.json",
+  "baseline_dev_report_sha256": "5e9360e15865347f4705c7fef13d246d0f62e7f465ac66edfb5f1d8fd36c153d",
+  "test_v2_review_status": "needs_human_review",
+  "quality_acceptance": "NOT_VERIFIED",
+  "retriever_code_sha256": "2b7b8179015f4cbd9fd500e0fc0dc2ae38538f33addfc7b734d3a14e07ba32a5",
+  "hybrid_code_sha256": "f3ed49ab405d1f84464e334cca0c448368cdb7d6c3125d08f5c82d492bfb53ea",
+  "evaluator_code_sha256": "539fef34d671a2bef97750f56235b02349b2a8497b0e86a70db83c03bebd2f86"
+}

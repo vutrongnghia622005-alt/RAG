@@ -1,0 +1,19 @@
+{
+  "data/reports/benchmark50_v17_task_20261120/prefix30_qa.md": "20dc64bc389ebd78750099d81babb8abada98c50a2180777be7a93185eb9daf0",
+  "data/reports/benchmark50_v17_task_20261120/verify_prefix30.py": "162b62ac16fa125e1e6f29d3e5711768a3501028b45e1e328b46287f2016c15e",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_verification.json": "9ab5f0f3e5fded5d985db4325369468a982e8abf8889f88c8eb25824c3d030be",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/answers.jsonl": "d3505ffa0a8184220fe9700aa45dbd2a5077cbf952f9010c3bc71c0dee70f4af",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/answers.prefix30.jsonl": "d3505ffa0a8184220fe9700aa45dbd2a5077cbf952f9010c3bc71c0dee70f4af",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/answers.sha256": "7ed9c24ad005e0be46cd8e33b7720d9599c607dedc1e624c8158c118d052517f",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/capture.json": "237ae46cdde555c6029e3aeb1d1a62d1e0c79f483f3a5c30db8122827a1b91aa",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/generation_debug.jsonl": "031d4634eb8c8d96555ed7b31c8d7c346a0557e2991eea13cf63541181322cf3",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/generation_debug.prefix30.jsonl": "031d4634eb8c8d96555ed7b31c8d7c346a0557e2991eea13cf63541181322cf3",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/generation_debug.sha256": "d6104146dbb1435d1e670f44b5338b5b5bde85deb16f7489287616de215b655f",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/request_attempts.jsonl": "1175fc4baf905337ab3a3cc61724ba4f39103842d5499d58a36ca8248d52b0d3",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/request_attempts.prefix30.jsonl": "f5edde0de9df40502fa84b0c2057e6db41e8e26ab9dda54f82749b8c3303f4f8",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/request_attempts.sha256": "ae73692afdf284f2291185bcbb1d3bdb03f6c295dd4014f393edaa437b44ea40",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/retrieval.jsonl": "cae982f9f938ecad7b6a383f87da6f29f0dbe1f3de0228ad43bce2873a6a13e0",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/retrieval.sha256": "cb45ddcf11ad1b563e6da4b4a03cd2c32e1f21807051908077ea2de5b6a7f81b",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/run_context.json": "450d605f7ebdd0f8557ef0e78313918afe5b7f838f01eefa8302a6300e6f5557",
+  "data/reports/benchmark50_v17_task_20261120/prefix30_snapshot/run_manifest.json": "1a7648b6dd9061e58b44fa0dc2b07847de464386b6a113d772ac0d53cec5c03d"
+}

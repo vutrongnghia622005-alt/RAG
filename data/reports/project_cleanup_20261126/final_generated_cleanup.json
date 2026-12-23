@@ -1,0 +1,58 @@
+{
+  "removed_after_tests": [
+    {
+      "path": "scripts/__pycache__/answer_legal_question.cpython-312.pyc",
+      "bytes": 5174
+    },
+    {
+      "path": "evaluation/__pycache__/evaluate_legal_retrieval.cpython-312.pyc",
+      "bytes": 19850
+    },
+    {
+      "path": "src/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 176
+    },
+    {
+      "path": "src/retrieval/__pycache__/jina_reranker.cpython-312.pyc",
+      "bytes": 4201
+    },
+    {
+      "path": "src/retrieval/__pycache__/hybrid_retriever.cpython-312.pyc",
+      "bytes": 25664
+    },
+    {
+      "path": "src/retrieval/__pycache__/legal_retriever.cpython-312.pyc",
+      "bytes": 42420
+    },
+    {
+      "path": "src/retrieval/__pycache__/legal_filters.cpython-312.pyc",
+      "bytes": 10195
+    },
+    {
+      "path": "src/retrieval/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 186
+    },
+    {
+      "path": "src/generation/__pycache__/qwen38_client.cpython-312.pyc",
+      "bytes": 18854
+    },
+    {
+      "path": "src/generation/__pycache__/detailed_pipeline.cpython-312.pyc",
+      "bytes": 64408
+    },
+    {
+      "path": "src/generation/__pycache__/legal_pipeline.cpython-312.pyc",
+      "bytes": 14573
+    },
+    {
+      "path": "src/generation/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 243
+    },
+    {
+      "path": "src/generation/__pycache__/legal_answer.cpython-312.pyc",
+      "bytes": 45998
+    }
+  ],
+  "count": 13,
+  "bytes": 251942
+}

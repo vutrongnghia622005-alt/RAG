@@ -1,0 +1,106 @@
+{
+  "task_id": "broad_question_gate_20261111",
+  "title": "Allow broad terminal questions through coverage gate",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Allow broad questions to reach generation while retaining strict explicit-reference, source, temporal, context and citation validation",
+  "scope": [
+    "optional coverage bypass for broad questions",
+    "terminal enabled by default",
+    "partial coverage disclosure",
+    "focused regression checks"
+  ],
+  "inputs": [
+    "current generation pipeline",
+    "user request 2026-11-11"
+  ],
+  "expected_outputs": [
+    "modified pipeline and CLI",
+    "tests",
+    "QA report"
+  ],
+  "acceptance_criteria": [
+    "broad question with valid sources reaches generate",
+    "specific clause/point validations unchanged",
+    "invalid source, ambiguous and temporal gates unchanged",
+    "default API benchmark path stays strict",
+    "context and citation validation retained"
+  ],
+  "dependencies": [],
+  "allowed_tools": [
+    "local Python",
+    "Docker",
+    "Worker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "src/generation/legal_answer.py",
+    "src/generation/legal_pipeline.py",
+    "scripts/answer_legal_question.py",
+    "scripts/chat_legal.py",
+    "tests/test_legal_answer.py",
+    "tests/test_legal_pipeline.py",
+    "tests/test_terminal_chat.py",
+    "md/README_LOCAL_RAG.md",
+    "data/reports"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "checkpoints/broad_question_gate_before_20261111.tar.gz",
+    "data/reports/broad_question_policy_smoke_20261111.json",
+    "data/reports/broad_question_policy_smoke_20261111_audit.jsonl",
+    "data/reports/broad_question_gate_20261111.md",
+    "data/reports/broad_question_gate_code_hashes_20261111.json"
+  ],
+  "test_evidence": [
+    "Worker:17 focused legal answer/pipeline tests PASS",
+    "Leader:8 terminal/CLI tests PASS",
+    "Live broad question reached model: request_attempt recorded in broad_question_policy_smoke_20261111_audit.jsonl",
+    "Independent QA local_rag_qa:56/56 tests PASS",
+    "Default gates for all50 benchmark questions match before snapshot",
+    "Actual audited broad question replay strict=insufficient_evidence, broad=answerable",
+    "Actual local model call: gate=answerable,requests=1,input_tokens=2491; endpoint_timeout after120.107s; no successful draft"
+  ],
+  "risks": [
+    "retrieved sources may cover only part of a broad question",
+    "CPU generation and context limits unchanged",
+    "Actual broad generation smoke timed out after120s; no generated draft validated",
+    "Output budget384tokens and prompt two short claims unchanged"
+  ],
+  "last_update": "2026-11-11T13:36:34.078091+07:00",
+  "history": [
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "user instruction, snapshot and task contract"
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "Worker17focused tests and Leader8terminal tests; stable code"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "local_rag_qa",
+      "at": "2026-11-11T13:36:34.078091+07:00",
+      "evidence": "56tests; baseline default50gates; exact audit replay and real call verification"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T13:36:34.078091+07:00",
+      "evidence": "accepted independent QA handoff"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T13:36:34.078091+07:00",
+      "decision": "APPROVE",
+      "scope": "local broad coverage-gate change only",
+      "reason": "user-requested behavior and retained validations verified; actual generation timeout disclosed"
+    }
+  ]
+}

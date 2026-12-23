@@ -1,0 +1,113 @@
+{
+  "task_id": "zip_integration_20261119",
+  "title": "Integrate useful ZIP app patterns over current accepted legal corpus",
+  "owner": "root + service_worker + ui_worker",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Runnable local web/API grounded in existing source-audited Article/Clause RAG",
+  "scope": [
+    "ReusableQAserviceusingexistingretrievalandgeneration",
+    "LocalHTTPJSONAPI and browserUI",
+    "Sourceexplorer and actualbenchmarkviewer",
+    "Contractsource-assistedreviewwithoutcannedlegalrules",
+    "Runtimeprovidertransparency, serializedmodelrequests, error/auditseparation",
+    "LocalDockerstartscript/docs/tests"
+  ],
+  "inputs": [
+    "Current6405acceptedchunks6415vectors",
+    "ZIPcomparisonreport",
+    "CurrentCLI/model/index"
+  ],
+  "expected_outputs": [
+    "Runnablelocalwebapp/API",
+    "PreservedCLIbehavior",
+    "QAandcheckpoint"
+  ],
+  "acceptance_criteria": [
+    "No corpus/index/gold rewrites and baselinehashesunchanged",
+    "ArticlevsClauseroutingandsource/version/citationgatespreserved",
+    "No mockembedding/seedcorpus/model-label fallback imported",
+    "WebQA uses existingLLMpipeline; safeerrorsdonotpublishfailedrawdrafts",
+    "Browseacceptedchunkswithmetadata/sourcepages",
+    "Benchmarktabreadsrealexisting50reportsnotfakecrossmodelranking",
+    "Modelrequestsserializedandnoautomaticpaidcalls",
+    "FocusedtestsandlocalHTTP/Dockerproof; independentQA"
+  ],
+  "dependencies": [
+    "CurrentDockerimages/model/index"
+  ],
+  "allowed_tools": [
+    "LocalPython/shell",
+    "Workers",
+    "IndependentQA",
+    "LocalDocker"
+  ],
+  "allowed_paths": [
+    "src/services",
+    "src/web",
+    "scripts/answer_legal_question.py",
+    "scripts/serve_legal.py",
+    "scripts/local_rag.sh",
+    "compose.local-rag.yaml",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports/zip_integration_20261119",
+    "checkpoints",
+    "data/reports/local_rag_queries.jsonl"
+  ],
+  "attempt_count": 2,
+  "budget_limit": "No remoteinference/paidcalls; max3repaircycles",
+  "artifacts": [
+    "baseline_hashes.json",
+    "checkpoints/zip_integration_before_20261119.tar.gz",
+    "source_hashes.json",
+    "integrity.json",
+    "api_smoke_summary.json",
+    "browser_smoke_summary.json",
+    "integration_report.md",
+    "native_audit.jsonl",
+    "web_desktop.png",
+    "web_mobile.png",
+    "web_corpus.png",
+    "qa.md",
+    "checkpoints/zip_integration_20261119.tar.gz",
+    "package_manifest.json",
+    "package_qa.json",
+    "director_decision.json"
+  ],
+  "test_evidence": [
+    "QAfull160testsPASS9.723s beforelastcontractheadingchange;changedservice6testsindependentPASS1.461s",
+    "APIrealArticleparent/Clause/sourcePDF/temporal0gen/contract0gen/benchmark50PASS",
+    "NativeQA1actualgeneration,362input123outputtokens,total35.270555s,correcttwoextra-laws",
+    "ChromeCDP11assertionsPASS,noJSexceptions,mobile390pxnooverflow,0browsermodelcalls",
+    "Finalweblauncherexit0;modelhealthOK;webHealthy;localhost8765published",
+    "Protected10baselinehashesunchanged;only3plannedbaselinefilesmodified"
+  ],
+  "risks": [
+    "CPUgenerationstillcostly",
+    "Currentlegalstatusnotverified",
+    "WebprocessmustnotretainencoderwhileLLMruns"
+  ],
+  "last_update": "2026-11-19T08:07:26.460079+00:00",
+  "status_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "at": "2026-11-19T08:06:03.435645+00:00",
+      "evidence": "data/reports/zip_integration_20261119/qa.md"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/leader",
+      "at": "2026-11-19T08:06:03.435645+00:00",
+      "reason": "IndependentQA PASS; waiting packageverification"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/director",
+      "at": "2026-11-19T08:07:26.460079+00:00",
+      "decision": "APPROVE",
+      "reason": "User-authorized local integration; independent implementation QA and package verification PASS with limits"
+    }
+  ]
+}

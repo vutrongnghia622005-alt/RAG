@@ -1,0 +1,144 @@
+{
+  "task_id": "benchmark50_v17_20261120",
+  "title": "Fresh50-question benchmark on current isolated-assumptions pipeline",
+  "owner": "root Leader/operator + independent article_final_qa",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Run all50 fixed questions and deliver readable answers, scores, timings and policy-aware review",
+  "scope": [
+    "Currentv17 detailed CLI, no answer/query cache, local Qwen only",
+    "Evaluation-only correction of known failed-request wall-time reporting before freeze",
+    "Historical labels/gold/corpus/product code unchanged",
+    "Separate current conditional-policy review from legacy clarification labels",
+    "Stop Qwen only afteridleproof for low-memory dense retrieval; restoreimmediately; keepweb"
+  ],
+  "inputs": [
+    "evaluation/benchmark_current_50.py",
+    "tests/test_current_benchmark_50.py",
+    "evaluation/legal_benchmark_50.jsonl",
+    "src/generation/detailed_pipeline.py",
+    "src/generation/legal_answer.py",
+    "src/generation/legal_pipeline.py",
+    "src/retrieval/legal_retriever.py",
+    "src/retrieval/legal_filters.py",
+    "src/generation/qwen38_client.py",
+    "data/processed/chunks_legal.jsonl",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy"
+  ],
+  "expected_outputs": [
+    "50retrievals/50answers",
+    "attemptledger/rawdebug",
+    "scores50CSV/MD",
+    "readableanswers50",
+    "policyreview",
+    "independentQA/checkpoint"
+  ],
+  "acceptance_criteria": [
+    "50ordered unique IDs and retained failures",
+    "Real request/usage/walltimereconciliation",
+    "No gold in model/gate and no answercache",
+    "Separate legacy score from changedconditionalpolicy",
+    "No modeltuning duringrun",
+    "Source/corpus/oldreportsunchanged",
+    "IndependentQApassofmeasurementandlimitations"
+  ],
+  "dependencies": [
+    "Dockerlocal pinnedruntime",
+    "Accepted6405chunkcorpus"
+  ],
+  "allowed_tools": [
+    "Python/shell",
+    "LocalDocker",
+    "Worker/QA"
+  ],
+  "allowed_paths": [
+    "evaluation/benchmark_current_50.py",
+    "tests/test_current_benchmark_50.py",
+    "data/reports/benchmark50_v17_task_20261120",
+    "data/reports/legal_benchmark_50_20261120_v17",
+    "checkpoints",
+    "data/reports/legal_benchmark_50_20261120_v17_awake_v2"
+  ],
+  "attempt_count": 2,
+  "budget_limit": "No paidcalls; max3 instrumentationrepaircycles; no blindorphanretry",
+  "artifacts": [
+    "baseline_hashes.json",
+    "evaluation_before.tar.gz",
+    "freeze_hashes.json",
+    "source_snapshot.tar.gz",
+    "readiness_qa.md",
+    "data/reports/legal_benchmark_50_20261120_v17/run_manifest.json",
+    "build_review.py",
+    "build_review.sha256",
+    "data/reports/legal_benchmark_50_20261120_v17_awake_v2/result_overview.md",
+    "data/reports/legal_benchmark_50_20261120_v17_awake_v2/answers_50.md",
+    "data/reports/legal_benchmark_50_20261120_v17_awake_v2/scores_50.csv",
+    "data/reports/legal_benchmark_50_20261120_v17_awake_v2/policy_review.md",
+    "checkpoints/benchmark50_v17_20261120.tar.gz",
+    "checkpoints/benchmark50_v17_20261120.qa.md",
+    "final_qa.md",
+    "artifact_hashes.json"
+  ],
+  "test_evidence": [
+    "readiness_tests.log",
+    "readiness_qa.md",
+    "50freshretrievals checksummed",
+    "GGUFhashverified and modelrestoredhealthy",
+    "v1_environment_qa.md",
+    "prefix30_qa.md",
+    "awake_environment_summary.json",
+    "final_input_hash_verification.json",
+    "final_qa.md",
+    "final_qa_hashes.json",
+    "final_verification.json",
+    "request_reconciliation.json"
+  ],
+  "risks": [
+    "CPUrun tensofminutes",
+    "Proxy score is not legal correctness",
+    "Frozenclarification labels differ currentconditionalpolicy"
+  ],
+  "last_update": "2026-11-20T05:10:16.104320+00:00",
+  "execution_attempts": [
+    {
+      "run": "legal_benchmark_50_20261120_v17",
+      "status": "50records preserved; environmentconfounded by clamshell/maintenance sleep",
+      "drafts": 25,
+      "failed_questions": 20,
+      "timeout_questions": 18,
+      "timeout_requests": 21,
+      "model_requests": 48
+    },
+    {
+      "run": "legal_benchmark_50_20261120_v17_awake_v2",
+      "status": "50completed,48requests,0timeouts; finalmeasurementQA PASS",
+      "core_changed": false
+    }
+  ],
+  "current_output": "data/reports/legal_benchmark_50_20261120_v17_awake_v2",
+  "orchestration": "run_awake.py automatically reports/builds review after50; model/web kept running; caffeinate exitswithwrapper",
+  "status_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "at": "2026-11-20T05:08:52.128407+00:00",
+      "scope": "Measurement integrity and source controls, not semantic/legal approval"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader",
+      "at": "2026-11-20T05:08:52.128407+00:00",
+      "remaining": "Independent checkpoint package verification"
+    },
+    {
+      "status": "DONE",
+      "actor": "root Director",
+      "at": "2026-11-20T05:10:16.104320+00:00",
+      "decision": "APPROVE measurement/report within scope after independent packagePASS",
+      "receipt": "checkpoints/benchmark50_v17_20261120.qa.md"
+    }
+  ],
+  "remaining_model_quality_issues": "Retained in final_qa.md and awake_v2/case_notes.md; measurement approval is not legal-quality approval"
+}

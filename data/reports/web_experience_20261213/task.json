@@ -1,0 +1,43 @@
+{
+  "task_id": "local_web_experience_20261213",
+  "status": "DONE",
+  "goal": "Complete a responsive local legal research website on the existing Python API and local Qwen pipeline.",
+  "scope": [
+    "Redesign the four existing pages with clear Vietnamese UI.",
+    "Question entry, actual job progress, readable cited answers and source navigation.",
+    "Browser-local question history, copy/download answer and clear-history controls.",
+    "Accessible desktop/mobile navigation, searchable corpus and saved benchmark browsing.",
+    "No hosting, accounts, paid services, changes to legal corpus or model inference policy."
+  ],
+  "accepted_user_constraint": "Run on current machine first.",
+  "acceptance_criteria": [
+    "Real local website serves and supports question/job/source flow.",
+    "Keyboard/mobile layouts work, including error and partial-result states.",
+    "Existing API/source boundary tests remain passing.",
+    "No fabricated legal answers, online status or efficacy claims."
+  ],
+  "allowed_paths": [
+    "src/web",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports/web_experience_20261213",
+    "scripts/serve_legal.py"
+  ],
+  "last_update": "2026-12-13T12:55:33.678370+00:00",
+  "implementation_note": "Only backend change is the favicon.svg static allowlist entry; inference/service/corpus remain unchanged.",
+  "verification": {
+    "api_tests": 13,
+    "browser_checks": 36,
+    "live_model_requests_initial": 1,
+    "cached_model_requests_final_repeat": 0,
+    "contract_retrieval_flow": "PASS"
+  },
+  "qa": {
+    "status": "PASS_LOCAL_UI",
+    "report": "data/reports/web_experience_20261213/web_qa.md",
+    "sha256": "c2bbd3105f60a701cbb71b6f8c834b700c86590be9150dfe84248c9ebcbd1cc4"
+  },
+  "director_decision": "APPROVE_LOCAL_INTERFACE_ONLY",
+  "url": "http://127.0.0.1:8765",
+  "completion_note": "Local website complete and usable; inference quality unchanged, no public deployment."
+}

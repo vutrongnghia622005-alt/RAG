@@ -1,0 +1,117 @@
+{
+  "question_id": "local_735cccfab94f",
+  "question": "Khoản 1 Điều 5 Luật Đất đai 31/2024/QH15 quy định gì?",
+  "status": "needs_human_review",
+  "gate_status": "answerable",
+  "reason": null,
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "evidence": [
+    {
+      "citation_id": "S1",
+      "chunk_id": "land_law_2024_article_5_1__intro",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "5",
+      "clause": null,
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "article_intro",
+      "source_unit_id": "land_law_2024_article_5_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 8,
+          "clean_char_start": 129,
+          "clean_char_end": 160
+        }
+      ],
+      "text": "Điều 5. Nguyên tắc sử dụng đất\n"
+    },
+    {
+      "citation_id": "S2",
+      "chunk_id": "land_law_2024_article_5_1__clause_1",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "5",
+      "clause": "1",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_5_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 8,
+          "clean_char_start": 160,
+          "clean_char_end": 190
+        }
+      ],
+      "text": "1. Đúng mục đích sử dụng đất.\n"
+    }
+  ],
+  "rejected": [],
+  "generation_requests": 1,
+  "elapsed_seconds": {
+    "exact_reference": 0.0009020239995152224,
+    "retrieval_initialization": 0.7450001509969297,
+    "retrieval": 0.7674045759995352,
+    "evidence_validation": 0.014453924999543233,
+    "context": 0.9834611449987278,
+    "generation_request_total": 36.96632129900172,
+    "generation": 36.95508920000066,
+    "citation_check": 0.00013285699969856068,
+    "answer_pipeline": 37.968839097000455,
+    "total": 38.80814621699756
+  },
+  "semantic_support": "not_verified",
+  "runtime": {
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377"
+  },
+  "retrieval_model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "index_manifest_sha256": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "model": "legal-qwen35-4b-q4",
+  "input_tokens": 507,
+  "context_sha256": "bd66e6f5bd804f6adfa453d0647816bccf8efe62f77f080e6f71df34eb259081",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 507,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 153
+    }
+  },
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S2"
+    ]
+  },
+  "presentation": "Bản nháp chờ duyệt nội dung",
+  "review_draft": "Quy định đúng mục đích sử dụng đất. [S2]",
+  "claims": [
+    {
+      "text": "Quy định đúng mục đích sử dụng đất.",
+      "sources": [
+        {
+          "citation_id": "S2",
+          "quote": "1. Đúng mục đích sử dụng đất."
+        }
+      ]
+    }
+  ],
+  "retrieval_route": "exact_reference",
+  "query_embedding_cache": "not_used"
+}

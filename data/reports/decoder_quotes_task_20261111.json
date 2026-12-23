@@ -1,0 +1,96 @@
+{
+  "task_id": "decoder_quotes_20261111",
+  "title": "Bound broad model citation output with source-specific quote enums",
+  "owner": "local_generation_worker",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Remove long/inexact quote generation without dropping evidence or weakening source/citation checks",
+  "scope": [
+    "broadcompact only source-specific short literal quote enums",
+    "same body for token count/generation",
+    "conditional schema hash cache invalidation",
+    "default and specific payload/cache compatibility"
+  ],
+  "inputs": [
+    "v3_180 response_incomplete:384tokens consumed by longquotes",
+    "unchanged broadprompt and source evidence"
+  ],
+  "expected_outputs": [
+    "decoder constraint code",
+    "tests",
+    "independent QA and one finite model proof"
+  ],
+  "acceptance_criteria": [
+    "every enumquote is exact substring of matching source",
+    "quote enums tied to citationIDs",
+    "default/specific requests unchanged",
+    "existing specific cache hit stillvalid",
+    "full source text and budgets unchanged",
+    "schema changes invalidate broad cache",
+    "citation-invalid or incomplete responses not rendered/cache; intro-only valid-quote broad drafts visibly limited for human review and not cached"
+  ],
+  "dependencies": [
+    "answer_speed_20261111"
+  ],
+  "allowed_tools": [
+    "local Python",
+    "Worker",
+    "QA",
+    "root local Docker proof"
+  ],
+  "allowed_paths": [
+    "src/generation",
+    "tests",
+    "data/reports"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "data/reports/answer_speed_certificate_decoder_20261111.json",
+    "data/reports/answer_speed_certificate_decoder_20261111_audit.jsonl",
+    "data/reports/answer_context_profile_decoder_20261111/summary.json",
+    "data/reports/rejected_answer_cache_20261111.json",
+    "data/reports/answer_speed_20261111.md",
+    "data/reports/answer_speed_qa_20261111.md",
+    "data/reports/answer_speed_code_hashes_20261111.json"
+  ],
+  "test_evidence": [
+    "Independent decoder QA72tests PASS before finalnonblocking cache/render handling",
+    "Actualschema199outputtokens,51.135s generation,53.356s total; quotes exact",
+    "Actualbroad semanticFAIL, reviewonly; no acceptance claimed",
+    "Worker3finalcacheflagtests PASS; root10terminaltests PASS; finalindependent suite pending",
+    "Final independent QA75tests PASS",
+    "Exact sample semanticPASS; cachehit2.599s/0generation",
+    "Broad actual53.356s/199output tokens exactquotes; semanticFAIL disclosed",
+    "Final offlineactual replay: intro-only warning beforedraft, all5sources, nocache, no model call"
+  ],
+  "risks": [
+    "exact quote does not prove paraphrase entailment; finite actual review still required",
+    "Actual broad paraphrase incorrectly treated intro scope as sufficient entitlement; flagged, not cached, not accepted as legally correct"
+  ],
+  "last_update": "2026-11-11T18:38:14.052461+07:00",
+  "technical_acceptance": "PASS",
+  "broad_legal_quality_acceptance": "NOT_ACCEPTED: finite actual certificate sample overstates entitlement; review-only warning and no-cache",
+  "history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "answer_speed_qa",
+      "at": "2026-11-11T18:38:14.052461+07:00",
+      "scope": "implementation only",
+      "evidence": "75tests and final actual-payload replay"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T18:38:14.052461+07:00",
+      "evidence": "technical handoff accepted with broad quality unaccepted"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T18:38:14.052461+07:00",
+      "decision": "APPROVE",
+      "scope": "local performance/source-preservation/decoder/cache/render implementation",
+      "reason": "user keeps model paraphrase/manual review; engineering QA passed; no broad legal accuracy approval"
+    }
+  ]
+}

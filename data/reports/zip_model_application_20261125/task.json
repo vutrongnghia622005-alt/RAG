@@ -1,0 +1,150 @@
+{
+  "task_id": "zip_model_application_20261125",
+  "title": "Inspect ZIP model architecture and apply chosen integration to current corpus",
+  "owner": "root Leader / chunk_worker staticreview / article_final_qa independentQA",
+  "priority": "high",
+  "status": "CANCELLED",
+  "goal": "Use full ZIP configured stack VoyageContext4+RRF+rerank3+Gemini4Hydrogen+GroqQwen38 with existing6405acceptedchunks",
+  "scope": [
+    "Configured4models integrated as alternative mode; originallocalmodepreserved",
+    "Currentinputcorpus/sourcechecks/ArticleClause/conditionalisolation reused",
+    "SeparateVoyage1024index with hashes/checkpoints; no mixing768index",
+    "Primary+secondary exactsame retrievedsources; no silentfallback",
+    "Offlinecontracttests/dryrun beforeliveAPI"
+  ],
+  "inputs": [
+    "/Users/vutrongnghia/Desktop/Group Project.zip",
+    "ArchiveSHA9848882a1da06569752363457eb8a8aa7e1fbb2569a562db4304909012212d04",
+    "Existing pipelinev17",
+    "PriorZIPreview/integration"
+  ],
+  "expected_outputs": [
+    "Model and architecture findings",
+    "Concrete chosen integration and tests",
+    "IndependentQA/report"
+  ],
+  "acceptance_criteria": [
+    "ZIPmodels identified with staticevidence",
+    "Chosen path uses current acceptedcorpus",
+    "Sourcechecks/wholeArticleClausepolicy preserved",
+    "No fabricated modelinference labels",
+    "Evidence separates integration from actual liveinference",
+    "Allconfiguredmodelpaths exposed runnableCLI/profile",
+    "Missingkeys/approval/index failwithoutmock",
+    "Liveclaim onlyactualAPIlogs",
+    "Offlineprovider/index/routingtestsPASS"
+  ],
+  "dependencies": [
+    "Cloudcredentials andexplicitcallapproval for liveindex/inference"
+  ],
+  "allowed_tools": [
+    "Python/shell",
+    "Officialdocsweb",
+    "Workers/QA",
+    "LocalDocker ifneeded"
+  ],
+  "allowed_paths": [
+    "data/reports/zip_model_application_20261125",
+    "checkpoints",
+    "src/generation/zip_cloud_client.py",
+    "src/generation/detailed_pipeline.py",
+    "src/retrieval/voyage_legal.py",
+    "scripts/zip_legal.py",
+    "tests/test_zip_cloud_client.py",
+    "tests/test_voyage_legal.py",
+    "tests/test_zip_legal.py",
+    "md/README_ZIP_MODELS.md",
+    "compose.zip-models.yaml",
+    "data/processed/voyage",
+    "data/reports/zip_models",
+    "models/zip_models.env.example"
+  ],
+  "attempt_count": 2,
+  "budget_limit": "No paid/cloud calls;3repaircyclesmax",
+  "artifacts": [
+    "archive_inventory.json",
+    "baseline_hashes.json",
+    "integration_report.md",
+    "source_snapshot_final.tar.gz",
+    "director_decision.json",
+    "md/README_ZIP_MODELS.md",
+    "checkpoints/zip_models_offline_20261125.tar.gz",
+    "checkpoints/zip_models_offline_20261125.qa.md"
+  ],
+  "test_evidence": [
+    "integration_tests.log",
+    "local_regression.log",
+    "full_tests.log",
+    "offline_plan.json",
+    "offline_source_both.json",
+    "qa_repair_tests.log",
+    "final_full_tests.log",
+    "docker_offline_plan.json",
+    "no_permission_output.log",
+    "qa.md",
+    "qa_hashes.json",
+    "qa_final_full_tests.log",
+    "qa_adversarial.json"
+  ],
+  "risks": [
+    "ZIPmodelnames may notexist asofficialIDs",
+    "Noweights shipped",
+    "Cloudmodelrequirescredentials and authorizedrequests"
+  ],
+  "last_update": "2026-11-26",
+  "live_state": "NOT_RUN; cloud continuation cancelled",
+  "repair_history": [
+    {
+      "issue": "ZIP-QA-001",
+      "fix": "Normalize malformed Gemini usage only after dict check; preserve failure/raw audit",
+      "test": "test_malformed_gemini_usage_is_retained_as_failure_without_crashing"
+    },
+    {
+      "issue": "Groq reasoning output compatibility",
+      "fix": "Officialhidden/none settings with fake transport assertions"
+    }
+  ],
+  "offline_phase": "DONE: 207testsPASS, independentofflineQAandpackagePASS, DirectorAPPROVE_OFFLINE",
+  "live_phase": "CANCELLED_BY_USER: return to previous local model on2026-11-26",
+  "state_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "date": "2026-11-25",
+      "scope": "Offlineintegrationonly"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader",
+      "date": "2026-11-25",
+      "remaining": "Independentpackageverification; separate livekeys/APIapproval"
+    },
+    {
+      "status": "BLOCKED",
+      "actor": "root Leader",
+      "date": "2026-11-25",
+      "reason": "Offlinehandoffcomplete;waitingforusercredentialsandAPIapprovalforlivephase",
+      "receipt": "checkpoints/zip_models_offline_20261125.qa.md"
+    },
+    {
+      "status": "CANCELLED",
+      "actor": "user via root",
+      "date": "2026-11-26",
+      "reason": "sử dụng lại mô hình trước đi"
+    }
+  ],
+  "blocking_dependencies": [],
+  "next_authorized_action": "None forcloud. Userselectedpreviouslocalmodel; continueonlylocalQwen/EmbeddingGemma.",
+  "paid_api_authorization": {
+    "user_answer": "Duyệt; tôi sẽ cấu hình ba API key trên máy",
+    "date": "2026-11-25",
+    "scope": [
+      "153Voyageindexembeddingrequests",
+      "Initialqueryembedding/rerank",
+      "GeminiandGroqQwensmokechecks"
+    ],
+    "repeat_confirmation_required": false,
+    "active": false,
+    "revoked_for_current_work": "User requested previous local model; no furthercloudexecution"
+  }
+}

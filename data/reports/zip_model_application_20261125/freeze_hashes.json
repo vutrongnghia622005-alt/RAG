@@ -1,0 +1,12 @@
+{
+  "src/generation/zip_cloud_client.py": "0ffc3167730789578135a366bbc1ffca87c7491e77be30f68bb71e1f0691eeea",
+  "src/generation/detailed_pipeline.py": "6dd246eac8434b04839f3b979f6d862ad476fc1cd92c8eb01b4c08cdfaa103d3",
+  "src/retrieval/voyage_legal.py": "0eaaacece9162321726dbbfa37e3edb1769cfd4b059118a9feed30e6c91333d9",
+  "scripts/zip_legal.py": "58f896cbfce76eef5671b96c75836f4bbea99c8ecc9a0b8668e76c266991125a",
+  "compose.zip-models.yaml": "5e36e0d1a791aec45e7ffd541d82f45e4f34e974fd26fbb3917c68e69ef77c36",
+  "tests/test_zip_cloud_client.py": "229bec4027f17e36b748f9ec013e6e7fec0c49e6fa619bb589109b2cba74b7c5",
+  "tests/test_voyage_legal.py": "9013eaf6c7dfb97a4dfd4d083e1ab64c0aa41f9377b1502f7987401ba7d4c6ba",
+  "tests/test_zip_legal.py": "b9e4072141280a4b5b6fcac1547bae01db727b38cb8487f482fc2e08d87f25a1",
+  "md/README_ZIP_MODELS.md": "a0a4341c31dbad7717aaf18266bc29e71891b7ca7aa854e381f1b3b683d0982a",
+  "models/zip_models.env.example": "2268376fc1023338682efad94f737fd48a7e67d5546714a1cc58ee8906ac6b06"
+}

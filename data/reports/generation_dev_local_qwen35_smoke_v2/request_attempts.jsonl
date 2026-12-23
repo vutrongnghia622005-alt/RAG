@@ -1,0 +1,3 @@
+{"recorded_at_utc": "2026-11-10T13:50:39.511189+00:00", "question_id": "legal_dev_001", "model": "legal-qwen35-4b-q4", "sent_at_utc": "2026-11-10T13:50:39.510397+00:00", "context_sha256": "36e2d49a34e4e4ee3a673c701c9a3806c7ef496c8a848396b58d8afde8aaba6e"}
+{"recorded_at_utc": "2026-11-10T13:50:59.772216+00:00", "question_id": "legal_dev_013", "model": "legal-qwen35-4b-q4", "sent_at_utc": "2026-11-10T13:50:59.771458+00:00", "context_sha256": "401785367aee15f3243cd0d7d8440687b521706ffa729500dd6c352a6aa4f104"}
+{"recorded_at_utc": "2026-11-10T13:51:32.225143+00:00", "question_id": "legal_dev_012", "model": "legal-qwen35-4b-q4", "sent_at_utc": "2026-11-10T13:51:32.224404+00:00", "context_sha256": "4f71404bb708402fc94911097015323e8e10385e63c2ca1dd1696188cacb6c45"}

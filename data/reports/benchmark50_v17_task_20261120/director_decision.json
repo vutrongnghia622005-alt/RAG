@@ -1,0 +1,29 @@
+{
+  "decision": "APPROVE",
+  "actor": "root Director role",
+  "at": "2026-11-20T05:08:52.128407+00:00",
+  "scope": "Completed50-question measurement and readable report on frozenv17. Final release subject to independent package receipt. Not legal-quality approval.",
+  "qa_sha256": "e28f317ee6bb127af3c061fb8a0d79ab5e9eaf497ce2279b7cb40381f927feef",
+  "accepted_results": {
+    "questions": 50,
+    "requests": 48,
+    "structured_drafts": 41,
+    "partial": 2,
+    "length_failures": 2,
+    "blocked": 5,
+    "timeouts": 0,
+    "positive_proxy": 93.75
+  },
+  "known_limits": [
+    "Q016 incorrect law number and missing condition",
+    "Q026 omitted70/50/progress",
+    "Q037/Q039 partial citations/content",
+    "Q045 date-handling defect",
+    "Comparison diagnostic counter inconsistent",
+    "Q047 S1 incomplete; Q050S2brief; Q040extra interpretation",
+    "Proxy scores do not establish semantic/legal accuracy"
+  ],
+  "v1": "Preserved environment-confounded run; no merged outputs or fake zero usage",
+  "authorized_scope": "User-requested local benchmark; no paidcalls, no product/corpus/gold tuning",
+  "package_gate": "External checkpoints/benchmark50_v17_20261120.qa.md receipt required"
+}

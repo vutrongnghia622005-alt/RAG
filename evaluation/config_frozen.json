@@ -1,0 +1,9 @@
+{
+  "status": "frozen_after_approved_dev",
+  "configuration": "B",
+  "corpus_version": "legal_f64d025715f6b133",
+  "gold_sha256": "afe413c9b30d1be6dcc543395c0ccdc2926fc6f58fba36ffc686359855903179",
+  "dev_report_path": "data/reports/evaluation_dev_reviewed_v1/retrieval_evaluation.json",
+  "dev_report_sha256": "5e9360e15865347f4705c7fef13d246d0f62e7f465ac66edfb5f1d8fd36c153d",
+  "rrf_k": 60
+}

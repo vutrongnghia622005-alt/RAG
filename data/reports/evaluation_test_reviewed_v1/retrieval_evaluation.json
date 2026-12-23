@@ -1,0 +1,143 @@
+{
+  "status": "REVIEWED_EVALUATION",
+  "gold": "evaluation/gold_questions_reviewed.jsonl",
+  "gold_sha256": "afe413c9b30d1be6dcc543395c0ccdc2926fc6f58fba36ffc686359855903179",
+  "corpus_version": "legal_f64d025715f6b133",
+  "split": "test",
+  "selected_question_ids": [
+    "legal_test_001",
+    "legal_test_002",
+    "legal_test_003",
+    "legal_test_004",
+    "legal_test_005",
+    "legal_test_006",
+    "legal_test_007",
+    "legal_test_008",
+    "legal_test_009",
+    "legal_test_010",
+    "legal_test_011",
+    "legal_test_012",
+    "legal_test_013",
+    "legal_test_014",
+    "legal_test_015",
+    "legal_test_016",
+    "legal_test_017",
+    "legal_test_018",
+    "legal_test_019",
+    "legal_test_020",
+    "legal_test_021",
+    "legal_test_022",
+    "legal_test_023",
+    "legal_test_024",
+    "legal_test_025",
+    "legal_test_026",
+    "legal_test_027",
+    "legal_test_028",
+    "legal_test_029",
+    "legal_test_030",
+    "legal_test_031",
+    "legal_test_032",
+    "legal_test_033",
+    "legal_test_034",
+    "legal_test_035",
+    "legal_test_036",
+    "legal_test_037",
+    "legal_test_038",
+    "legal_test_039",
+    "legal_test_040"
+  ],
+  "unreviewed_labels": 0,
+  "configurations": {
+    "B": {
+      "questions": 40,
+      "answerable": 34,
+      "statuses": {
+        "ok": 37,
+        "temporal_verification_required": 3
+      },
+      "hit_at_5": 0.8823529411764706,
+      "recall_at_20": 0.9705882352941176,
+      "mrr_at_10": 0.653921568627451,
+      "evidence_coverage_at_5": 0.8823529411764706,
+      "all_evidence_hit_at_5": 1,
+      "latency_median_seconds": 0.1476,
+      "latency_p95_seconds": 0.2783,
+      "stage_latency_seconds": {
+        "query_embedding": {
+          "median": 0.1249,
+          "p95": 0.2515,
+          "measured_questions": 37
+        },
+        "dense": {
+          "median": 0.0029,
+          "p95": 0.0253,
+          "measured_questions": 37
+        }
+      },
+      "source_validity": {
+        "valid_results": 530,
+        "total_results": 530,
+        "rate": 1.0
+      },
+      "errors": [
+        {
+          "question_id": "legal_test_011",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_34_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_33_1__clause_1",
+            "land_law_2024_article_33_1__intro",
+            "land_law_2024_article_34_1__clause_1",
+            "land_law_2024_article_260_1__clause_1",
+            "land_law_2024_article_33_1__clause_3"
+          ]
+        },
+        {
+          "question_id": "legal_test_013",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "housing_law_2023_article_18_1__intro"
+          ],
+          "top5": [
+            "housing_law_2023_article_20_1__clause_2",
+            "housing_law_2023_article_16_1__intro",
+            "housing_law_2023_article_17_1__intro",
+            "housing_law_2023_article_21_1__clause_2",
+            "housing_law_2023_article_17_1__clause_2"
+          ]
+        },
+        {
+          "question_id": "legal_test_019",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_16_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_16_1__clause_1",
+            "decree_102_2024_article_41_1__clause_4",
+            "land_law_2024_article_79_1__clause_29",
+            "decree_102_2024_article_42_1__clause_3",
+            "land_law_2024_article_16_1__clause_5"
+          ]
+        },
+        {
+          "question_id": "legal_test_023",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_22_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_14_1__clause_1",
+            "real_estate_law_2023_article_12_1__intro",
+            "real_estate_law_2023_article_16_1__intro",
+            "real_estate_law_2023_article_13_1__intro",
+            "decree_96_2024_article_7_1__clause_2"
+          ]
+        }
+      ]
+    }
+  },
+  "reranker_license": null
+}

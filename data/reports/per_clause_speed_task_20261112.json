@@ -1,0 +1,133 @@
+{
+  "task_id": "per_clause_speed_20261112",
+  "title": "Generate each requested legal clause in isolation and assemble ordered complete answer",
+  "owner": "clause_coverage_worker + root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Meet requested whole-Article capacity and latency without multi-source positional misattribution",
+  "scope": [
+    "Single-substantive-clause compactnativegeneration,allselectedsourcebytespreserved",
+    "OrderedassemblyofcheckedoriginalmodelparagraphswithoutLLMsynthesis",
+    "Largeranswer-levelcapacityfromperclausebudgets,nofinaltruncation",
+    "Cache/full-source/order/provenanceguards andindependentaccuracy/timeQA"
+  ],
+  "inputs": [
+    "v9complete8sourcelegalbodysemanticPASS492.642s,missinglabels",
+    "v10monolithiccompactsemanticFAIL415.213s/cachequarantined",
+    "WorkingUSERgrammar/modelcontext8192/default1024andmax4096"
+  ],
+  "expected_outputs": [
+    "Clause-isolatedplanneranddeterministicassembly",
+    "No additionalfinalmodelrewrite",
+    "PilotClause1thenactualall8clauses with review/timing",
+    "Tests,hashes,reports,checkpoint"
+  ],
+  "acceptance_criteria": [
+    "9sourcechunksprocessed/lossless,8distinctclausesordered",
+    "Everymodelrequesthas1substantiveclause and correctheader; introcontextnotbody",
+    "Originalmodeltextpreserved,citations/anchorsoriginsclear,semanticnot_verified retained",
+    "All8requiredlegalsections/materialexceptionsreviewPASS",
+    "NoLLMsynthesisrequestforclauseisolatedwholearticle; partialfailuresnotcached",
+    "Largeranswerbudgetthanold2048,noglobalfinalslice,input+output+64<=8192each",
+    "Oneuncachedall8clauseanswerbeats492.642ssamecontentscope;reportresource/cacheconditions andlimits",
+    "Legacy/groups/nonwholebehaviourunchanged;fulltestspass"
+  ],
+  "dependencies": [
+    "wide_answer_speed_20261112 protocol/runtime improvements",
+    "LocalpinnedQwen/server/index",
+    "IndependentQA"
+  ],
+  "allowed_tools": [
+    "LocalPython",
+    "LocalDockerfinitepilotandfullquery",
+    "Worker",
+    "IndependentQA"
+  ],
+  "allowed_paths": [
+    "src/generation/qwen38_client.py",
+    "src/generation/detailed_pipeline.py",
+    "tests",
+    "scripts/chat_legal.py",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints",
+    ".cache/legal_answers"
+  ],
+  "attempt_count": 2,
+  "budget_limit": "No paidinference;max3repaircycles;ONE Clause1pilot beforeall8fullrun;stoprepeatmonolithictrials",
+  "artifacts": [
+    "checkpoints/per_clause_speed_before_20261112.tar.gz",
+    "data/reports/per_clause_first_pilot_20261112.py",
+    "data/reports/per_clause_first_pilot_20261112.json",
+    "data/reports/per_clause_speed_hashes_20261112.json",
+    "data/reports/per_clause_article45_v11_20261112.json",
+    "data/reports/per_clause_article45_v11_20261112_audit.jsonl",
+    "data/reports/rejected_per_clause_v11_cache_20261112.json",
+    "data/reports/per_clause_speed_v11_hashes_20261112.json",
+    "checkpoints/per_clause_v11_before_short_prompt_20261112.tar.gz",
+    "data/reports/per_clause_short_pilots_20261112.py",
+    "data/reports/per_clause_short_pilots_20261112.json",
+    "data/reports/per_clause_article45_v12_20261112.json",
+    "data/reports/per_clause_article45_v12_20261112_audit.jsonl",
+    "data/reports/per_clause_speed_20261112.md",
+    "data/reports/per_clause_speed_qa_20261112.md",
+    "data/reports/per_clause_speed_metrics_20261112.json",
+    "data/reports/per_clause_cache_evidence_20261112.json",
+    "data/reports/per_clause_article45_v12_cache_20261112.json",
+    "data/reports/per_clause_article45_v12_readable_20261112.md",
+    "checkpoints/per_clause_speed_v12_20261112.tar.gz",
+    "checkpoints/per_clause_speed_v12_20261112.tar.gz.sha256"
+  ],
+  "test_evidence": [
+    "Root133testsPASS3.961seconds;independentQA133PASS3.963seconds",
+    "FirstClause1pilotPASSindependent:all5conditions,4certificatevariants/exceptions/referencesretained;936input306output113.985seconds",
+    "Clause1targetonly,S1introbackgroundretained;8singleclausecontextscover9sourcechunks",
+    "Slot erase API501notimplemented; idleqwenrestartclearsKVcachebeforefullmeasure",
+    "v11actualstructuralPASS9sources8requests0synthesis/9216aggregatebudget BUT independentsemanticFAIL:K5inventsexceptionsandpermissionchanged,K7gift-onlyexceptionbroadened;619.924seconds",
+    "Knownbad v11fullcachequarantined; source0data/lawcorpusuntouched",
+    "v12source/test review and133testsPASS;sourcebounds,nativegrammar,all9textpieces/assemblyunchanged",
+    "v12targetK5/K7 independentsemanticPASS: exactsourceafterwhitespace/label normalization;79output35.874s,103output32.294s",
+    "Plan8input2629tokens vsv115323;aggregateoutputbudget9216 unchanged;fullv12running",
+    "Independent finalv12semantic/structural/timePASS all8clauses/9sources;373.125663seconds,2629input1223output,8actualrequests0synth,allpromptcache0",
+    "Current source133testsPASS; cache replayhit0generation1.840111seconds withidenticalclaims/draft",
+    "Independent final handoffPASS:10filehashes+archive11entries+SHAverified;cachehit0gen1.840111s,byteidenticaldraft/claims/assembly;finiteArticle45only"
+  ],
+  "risks": [
+    "Assignedanchorsareprovenance,notsemanticproof",
+    "MoreHTTPrequests mayoffsetsmallcontextspeed;measureactualendtoend",
+    "Cross-clauserefmeaningmustbepreservedbyorderedfullanswer"
+  ],
+  "last_update": "2026-11-12T15:00:52.550873+00:00",
+  "history": [
+    {
+      "status": "REVISION_REQUIRED",
+      "actor": "root",
+      "at": "2026-11-12T14:43:34.751226+00:00",
+      "evidence": "Retain single-source assembly but remove repeated wholequestion and overlonginstructions causingunaskedexceptions/purposes; shortenprompt preservingallsourcebytes andnativeguards,thenK5/K7pilots."
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "isolated_clause_qa",
+      "at": "2026-11-12T14:57:07.126560+00:00",
+      "evidence": "Independent source/all8body/rawassembly/cache/offset/runtime/time reviewPASS; handoffarchive verification pending."
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader",
+      "at": "2026-11-12T15:00:52.550873+00:00",
+      "evidence": "All acceptance evidence received; independent QA source/content/time/cache/archive PASS."
+    },
+    {
+      "status": "DONE",
+      "actor": "root Director",
+      "at": "2026-11-12T15:00:52.550873+00:00",
+      "evidence": "APPROVE requested token-capacity and clause-isolated latency changes within tested scope; no remaining implementation/QA work."
+    }
+  ],
+  "director_decision": {
+    "decision": "APPROVE",
+    "scope": "Local token budgets,source-isolatedwhole-Articlegeneration/orderedassembly/cache and measuredArticle45case",
+    "limits": "One measuredcase;no frozen50question rerun,current-legal-validityoruniversalaccuracyapproval",
+    "at": "2026-11-12T15:00:52.550873+00:00"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "health": {
+    "corpus_version": "legal_f64d025715f6b133",
+    "document_count": 13,
+    "chunk_count": 6405,
+    "vector_count": 6415,
+    "embedding_model": "google/embeddinggemma-2",
+    "generation_provider": "local",
+    "generation_model": "legal-qwen35-4b-q4",
+    "generation_model_id": "Qwen/Qwen3.5-4B",
+    "provider": {
+      "provider": "llama.cpp",
+      "mode": "local",
+      "model": "legal-qwen35-4b-q4",
+      "connection": "not_checked"
+    },
+    "inference_performed": false
+  },
+  "documents": 13,
+  "article_children": 9,
+  "clause_chunks": 1,
+  "pdf_sha256": "2558044082ee768192a311aee548eb9fae4daada546013aa5181eb91c8842637",
+  "benchmark_answers": 50,
+  "article_parent_members": 9,
+  "temporal_requests": 0,
+  "contract_requests": 0,
+  "native_status": "needs_human_review",
+  "native_requests": 1,
+  "native_elapsed": {
+    "exact_reference": 0.0007734499999969557,
+    "retrieval_initialization": 0.5044635560000188,
+    "retrieval": 0.5220429960000388,
+    "context": 0.49187473000000637,
+    "answer_cache": 0.0008378949999610086,
+    "generation": 34.131660013000044,
+    "generation_request_total": 34.142827720000014,
+    "answer_pipeline": 34.69421452,
+    "total": 35.27055538799999
+  },
+  "native_usage": {
+    "prompt_tokens": 362,
+    "completion_tokens": 123,
+    "total_tokens": 485
+  },
+  "remote_calls": 0,
+  "new_benchmark_run": false
+}

@@ -1,0 +1,13 @@
+{
+  "src/services/__init__.py": "d3876441ea607f64c65463ee1b853d2fe047487a9c94632a075b0cc0af5c6782",
+  "src/services/legal_service.py": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e",
+  "scripts/serve_legal.py": "5de3fcea8c61c44109c5f84c71fe71843d70ec786bdac9a8b88ca219c20ffcf5",
+  "src/web/index.html": "df77d00489d2a4ecb9379c74845b6ba2e283a111999eee26602c466457eeb3bb",
+  "src/web/app.js": "c3d1c1d8eca018408c2f8f7c8638a754db7175b20a32f4c7030bb2d752d7cf03",
+  "src/web/styles.css": "8e50d5941bd9175c6ff5c27ee14cc29856e5b3bab129884326eaf45a5179d49b",
+  "tests/test_legal_service.py": "042d397014ae1478d58f25e3e7802658c3b64c2053a9e9e8dfc0e8a3a298af3d",
+  "tests/test_web_api.py": "086b6ced0a56166aff4ed2f9df22c2e3a180a75c80b25ba300881b3bdd481980",
+  "scripts/local_rag.sh": "b0510924a03d225344a255e005e83b78ca6bd906dace7e04a4c2139dfd25fadc",
+  "compose.local-rag.yaml": "97f8d4fcf3a7f8774a473e945841ee76868b465f982626a82822afd5f33778bd",
+  "md/README_LOCAL_RAG.md": "8f373bd6f84afa716fbd6a93636cf215b9f85ff10fa8ef48a454cfdfbfe7c80b"
+}

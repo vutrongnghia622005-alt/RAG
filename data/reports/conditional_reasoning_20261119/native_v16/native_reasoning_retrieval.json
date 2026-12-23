@@ -1,0 +1,220 @@
+{
+  "status": "ok",
+  "reason": null,
+  "filters": {
+    "status": "ok",
+    "document_numbers": [
+      "96/2024/NĐ-CP"
+    ],
+    "document_id": null,
+    "named_document_ids": [],
+    "document_kind": null,
+    "version_id": null,
+    "article_numbers": [
+      "28",
+      "32"
+    ],
+    "clause": null,
+    "as_of_date": null,
+    "reference_pairs": [
+      {
+        "article_number": "28",
+        "clause": "1",
+        "document_number": "96/2024/NĐ-CP"
+      },
+      {
+        "article_number": "32",
+        "clause": "1",
+        "document_number": "96/2024/NĐ-CP"
+      }
+    ]
+  },
+  "scope": {
+    "status": "ok"
+  },
+  "corpus_version": "legal_f64d025715f6b133",
+  "model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "rrf_k": 60,
+  "dense": [],
+  "bm25": [],
+  "results": [
+    {
+      "chunk_id": "decree_96_2024_article_28_1__clause_1",
+      "vector_index": 3143,
+      "score": null,
+      "branch": "paired_reference",
+      "metadata": {
+        "appendix_of": null,
+        "document_id": "decree_96_2024",
+        "document_number": "96/2024/NĐ-CP",
+        "document_number_candidates": [
+          {
+            "file_id": "file_c46e3d8dfd1c96a9",
+            "value": "96/2024/NĐ-CP"
+          }
+        ],
+        "document_type": null,
+        "downloaded_at": null,
+        "effective_from": null,
+        "effective_to": null,
+        "file_ids": [
+          "file_c46e3d8dfd1c96a9"
+        ],
+        "issued_date": null,
+        "legal_status": null,
+        "quality_status": "accepted",
+        "source_url": null,
+        "title": null,
+        "verification_status": "owner_attested_source_text_and_boundary_article_status_unverified",
+        "version_id": "source_original_unverified",
+        "acceptance_scope": "source_text_and_chunk_boundary_only",
+        "article_legal_status": "unverified",
+        "article_number": "28",
+        "article_title": "Bài thi đạt yêu cầu",
+        "chunk_id": "decree_96_2024_article_28_1__clause_1",
+        "chunk_type": "clause_candidate",
+        "clause": "1",
+        "embedding_char_end": 205,
+        "embedding_char_start": 0,
+        "owner_attestation_id": "owner_confirmed_all_6398_remaining_chunks_2026-10-24",
+        "passage_count": 1,
+        "passage_index": 0,
+        "point": null,
+        "resolved_review_reason": null,
+        "review_reason": null,
+        "source_chunk_index": 3133,
+        "source_spans": [
+          {
+            "clean_char_end": 906,
+            "clean_char_start": 701,
+            "file_id": "file_c46e3d8dfd1c96a9",
+            "page_number": 23,
+            "page_number_basis": "pdf_physical"
+          }
+        ],
+        "source_unit_id": "decree_96_2024_article_28_1",
+        "text": "1. Bài thi đạt yêu cầu là bài thi có kết quả như sau:\na) Bài thi phần kiến thức cơ sở đạt từ 70 điểm trở lên (thang điểm 100);\nb) Bài thi phần kiến thức chuyên môn đạt từ 70 điểm trở lên (thang điểm 100).\n",
+        "token_count": 80,
+        "vector_index": 3143,
+        "display_title": "Nghị định số 96/2024/NĐ-CP",
+        "source_files": [
+          {
+            "archive_entry_name": null,
+            "byte_size": 13809926,
+            "document_id": "decree_96_2024",
+            "file_id": "file_c46e3d8dfd1c96a9",
+            "original_filename": "nghị định 96:2024:NĐ-CP.pdf",
+            "page_count": 294,
+            "part_id": "file_c46e3d8dfd1c96a9",
+            "raw_relative_path": "data/raw/nghị định 96:2024:NĐ-CP.pdf",
+            "read_method": "pdfplumber_or_vision_ocr",
+            "sha256": "c46e3d8dfd1c96a9900d741453f89df92ffc242f79b4ceb2680744319ebbd98d",
+            "source_kind": "extracted_directory_no_zip_present",
+            "source_relative_path": "nghị định 96:2024:NĐ-CP.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "chunk_id": "decree_96_2024_article_32_1__clause_1",
+      "vector_index": 3164,
+      "score": null,
+      "branch": "paired_reference",
+      "metadata": {
+        "appendix_of": null,
+        "document_id": "decree_96_2024",
+        "document_number": "96/2024/NĐ-CP",
+        "document_number_candidates": [
+          {
+            "file_id": "file_c46e3d8dfd1c96a9",
+            "value": "96/2024/NĐ-CP"
+          }
+        ],
+        "document_type": null,
+        "downloaded_at": null,
+        "effective_from": null,
+        "effective_to": null,
+        "file_ids": [
+          "file_c46e3d8dfd1c96a9"
+        ],
+        "issued_date": null,
+        "legal_status": null,
+        "quality_status": "accepted",
+        "source_url": null,
+        "title": null,
+        "verification_status": "owner_attested_source_text_and_boundary_article_status_unverified",
+        "version_id": "source_original_unverified",
+        "acceptance_scope": "source_text_and_chunk_boundary_only",
+        "article_legal_status": "unverified",
+        "article_number": "32",
+        "article_title": "Quy định đối với chứng chỉ hết hạn",
+        "chunk_id": "decree_96_2024_article_32_1__clause_1",
+        "chunk_type": "clause_candidate",
+        "clause": "1",
+        "embedding_char_end": 91,
+        "embedding_char_start": 0,
+        "owner_attestation_id": "owner_confirmed_all_6398_remaining_chunks_2026-10-24",
+        "passage_count": 1,
+        "passage_index": 0,
+        "point": null,
+        "resolved_review_reason": null,
+        "review_reason": null,
+        "source_chunk_index": 3154,
+        "source_spans": [
+          {
+            "clean_char_end": 1639,
+            "clean_char_start": 1548,
+            "file_id": "file_c46e3d8dfd1c96a9",
+            "page_number": 25,
+            "page_number_basis": "pdf_physical"
+          }
+        ],
+        "source_unit_id": "decree_96_2024_article_32_1",
+        "text": "1. Người có chứng chỉ đã hết hạn không được phép tiếp tục hành nghề\nmôi giới bất động sản.\n",
+        "token_count": 34,
+        "vector_index": 3164,
+        "display_title": "Nghị định số 96/2024/NĐ-CP",
+        "source_files": [
+          {
+            "archive_entry_name": null,
+            "byte_size": 13809926,
+            "document_id": "decree_96_2024",
+            "file_id": "file_c46e3d8dfd1c96a9",
+            "original_filename": "nghị định 96:2024:NĐ-CP.pdf",
+            "page_count": 294,
+            "part_id": "file_c46e3d8dfd1c96a9",
+            "raw_relative_path": "data/raw/nghị định 96:2024:NĐ-CP.pdf",
+            "read_method": "pdfplumber_or_vision_ocr",
+            "sha256": "c46e3d8dfd1c96a9900d741453f89df92ffc242f79b4ceb2680744319ebbd98d",
+            "source_kind": "extracted_directory_no_zip_present",
+            "source_relative_path": "nghị định 96:2024:NĐ-CP.pdf"
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": {
+    "retrieval": 0.5996764399969834
+  },
+  "retrieval_route": "paired_reference",
+  "query_embedding_cache": "not_used",
+  "configuration": "B",
+  "search_query": "Đối chiếu khoản 1 Điều 28 và khoản 1 Điều 32 Nghị định 96/2024/NĐ-CP, điểm thi tối thiểu của người xin chứng chỉ môi giới và quyền hành nghề sau khi chứng chỉ hết hạn được quy định thế nào?",
+  "coverage": {
+    "algorithm": "source_backed_reference_scope",
+    "hard_cap": null,
+    "ranking_pool_count": 2,
+    "selected_chunk_ids": [
+      "decree_96_2024_article_28_1__clause_1",
+      "decree_96_2024_article_32_1__clause_1"
+    ],
+    "source_child_ids": [
+      "decree_96_2024_article_28_1__clause_1",
+      "decree_96_2024_article_32_1__clause_1"
+    ],
+    "source_child_count": 2,
+    "selected_chunk_count": 2,
+    "missing_reference_pairs": [],
+    "semantic_completeness_guaranteed": false
+  }
+}

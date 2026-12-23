@@ -1,0 +1,12 @@
+{
+  "src/generation/qwen38_client.py": "68a3bf40068e110571bfe1376232d9aa14ef42befcb8af04d5d162b9b62fb92e",
+  "src/generation/detailed_pipeline.py": "bc6c1123dda9012838903057f423ef14393a46d4a9ea5783c35755b3ddf93168",
+  "tests/test_detailed_generation.py": "0c9cf577810454fc1ab1c3467608b0e6668068b96396576ec1b41353b2360b06",
+  "tests/test_local_generation.py": "eb0c14c89b161a19269db2237d905def6cbdcfc112b8ada4a43674c5710ea3c3",
+  "scripts/chat_legal.py": "5e951fa777fdf9e823b1180b49ecdea4db9a65ae69e56846d27d24c2ddbf917f",
+  "tests/test_terminal_chat.py": "6c2592f4865ddad4c330984d99a7a2ffa95ae609a6d618c5ca01ff97bb4d09d5",
+  "compose.local-rag.yaml": "af3f8b63fc4bdb1daf4199f82315ac1a632758f4879c95acc60e82b6b9500789",
+  "scripts/prepare_local_qwen.py": "c784e5ccd524573f007e4b55a1bdf2b8ae2c7c65461f3468c7cbbfd3ec104ea2",
+  "models/local_qwen35_manifest.json": "6ac9463806490de4277e8208596f91f4c6230dc7a46ba76bacc12d09c9539668",
+  "md/README_LOCAL_RAG.md": "03e41f247e10d6c456c14db61d5e795ff6aaab562d4b41e792add562f10e2f11"
+}

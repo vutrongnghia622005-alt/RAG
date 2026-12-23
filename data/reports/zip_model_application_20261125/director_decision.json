@@ -1,0 +1,15 @@
+{
+  "decision": "APPROVE_OFFLINE_INTEGRATION",
+  "actor": "root Director role",
+  "date": "2026-11-25",
+  "scope": "Ready-to-run4modelCLI/profile over existingcorpus; notliveAPIexecution/modelquality",
+  "qa_sha256": "797ef7ebdbeb301336b5a4686279b6b90887b1dcd7182c07ae63a47e65d7afb3",
+  "tests": 207,
+  "live_phase": "WAITING_FOR_USER: VOYAGE_API_KEY/GEMINI_API_KEY/GROQ_API_KEY and explicitpaid-callapproval permd/AGENTS.md§7",
+  "live_execution_performed": false,
+  "voyage_index_ready": false,
+  "planned_index_embedding_requests": 153,
+  "source_chunks": 6405,
+  "planned_voyage_passages": 6458,
+  "package_verification": "Externalreceipt required beforecodehandoff"
+}

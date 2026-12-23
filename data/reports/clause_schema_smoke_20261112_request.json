@@ -1,0 +1,123 @@
+{
+  "model": "legal-qwen35-4b-q4",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Chỉ trả JSON {\"claims\":[{\"text\":\"...\",\"sources\":[{\"citation_id\":\"S2\",\"quote\":\"...\"}]}]}. Đây là kiểm thử định dạng bằng dữ liệu giả. Trả đúng hai claims, theo thứ tự Khoản 1: [S2] rồi Khoản 2: [S3]. Mỗi text gồm nhãn Khoản và một câu ngắn. Mỗi claim chỉ dẫn đúng nguồn tương ứng, quote đúng bốn từ được cung cấp."
+    },
+    {
+      "role": "user",
+      "content": "[S2] nội dung thứ nhất\n[S3] nội dung thứ hai"
+    }
+  ],
+  "max_tokens": 256,
+  "temperature": 0,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "legal_answer",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claims"
+        ],
+        "properties": {
+          "claims": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "text",
+                    "sources"
+                  ],
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^Khoản 1: .*$"
+                    },
+                    "sources": {
+                      "type": "array",
+                      "minItems": 1,
+                      "maxItems": 1,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "citation_id",
+                          "quote"
+                        ],
+                        "properties": {
+                          "citation_id": {
+                            "type": "string",
+                            "const": "S2"
+                          },
+                          "quote": {
+                            "type": "string",
+                            "enum": [
+                              "nội dung thứ nhất"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "text",
+                    "sources"
+                  ],
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^Khoản 2: .*$"
+                    },
+                    "sources": {
+                      "type": "array",
+                      "minItems": 1,
+                      "maxItems": 1,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "citation_id",
+                          "quote"
+                        ],
+                        "properties": {
+                          "citation_id": {
+                            "type": "string",
+                            "const": "S3"
+                          },
+                          "quote": {
+                            "type": "string",
+                            "enum": [
+                              "nội dung thứ hai"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

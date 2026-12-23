@@ -1,0 +1,279 @@
+{
+  "question_id": "conditional_dev_conflict",
+  "question": "Theo khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, đất được phân nhóm ra sao?",
+  "status": "needs_human_review",
+  "gate_status": "answerable",
+  "reason": null,
+  "detailed": true,
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "evidence": [
+    {
+      "citation_id": "S1",
+      "chunk_id": "land_law_2024_article_9_1__clause_1",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "9",
+      "clause": "1",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_9_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 10,
+          "clean_char_start": 166,
+          "clean_char_end": 300
+        }
+      ],
+      "text": "1. Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất\nnông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng.\n"
+    },
+    {
+      "citation_id": "S2",
+      "chunk_id": "housing_law_2023_article_9_1__clause_1",
+      "document_id": "housing_law_2023",
+      "document_number": "27/2023/QH15",
+      "title": "Luật số 27/2023/QH15",
+      "article": "9",
+      "clause": "1",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "housing_law_2023_article_9_1",
+      "source_spans": [
+        {
+          "file_id": "file_c647b16e5570e74a",
+          "source_file": "data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf",
+          "page": 9,
+          "clean_char_start": 76,
+          "clean_char_end": 609
+        }
+      ],
+      "text": "1. Tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8\ncủa Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà\nở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và\ntài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường\nhợp nhà ở thuộc tài sản công.\nNhà ở được ghi nhận quyền sở hữu trong Giấy chứng nhận phải là nhà ở có\nsẵn. Trình tự, thủ tục cấp Giấy chứng nhận cho chủ sở hữu nhà ở được thực hiện\ntheo quy định của pháp luật về đất đai.\n"
+    }
+  ],
+  "rejected": [],
+  "generation_requests": 1,
+  "semantic_support": "not_verified",
+  "answer_cache": "disabled",
+  "elapsed_seconds": {
+    "retrieval": 0.5371197860004031,
+    "context": 0.028131428000051528,
+    "generation": 200.88525073300116,
+    "generation_request_total": 200.89170891099639,
+    "answer_pipeline": 200.942202841994,
+    "total": 201.54308283900173
+  },
+  "coverage": {
+    "selected_result_count": 2,
+    "selected_chunk_ids": [
+      "land_law_2024_article_9_1__clause_1",
+      "housing_law_2023_article_9_1__clause_1"
+    ],
+    "validated_chunk_ids": [
+      "land_law_2024_article_9_1__clause_1",
+      "housing_law_2023_article_9_1__clause_1"
+    ],
+    "selected_chunk_count": 2,
+    "validated_chunk_count": 2,
+    "processed_chunk_ids": [
+      "land_law_2024_article_9_1__clause_1",
+      "housing_law_2023_article_9_1__clause_1"
+    ],
+    "processed_excerpt_ids": [
+      "land_law_2024_article_9_1__clause_1@0:134",
+      "housing_law_2023_article_9_1__clause_1@0:533"
+    ],
+    "failed_excerpt_ids": [],
+    "processed_chunk_count": 2,
+    "failed_chunk_ids": [],
+    "planned_batch_count": 1,
+    "planned_excerpt_count": 2,
+    "processed_batch_count": 1,
+    "failed_batch_ids": [],
+    "unprocessed_chunk_ids": [],
+    "source_processing_complete": true,
+    "answer_complete": true,
+    "semantic_coverage": "not_verified",
+    "format_verified": true,
+    "processing_definition": "All planned excerpts received a structurally valid response; semantic coverage remains unverified.",
+    "required_ids": [
+      "S1",
+      "S2"
+    ],
+    "required_section_count": 2,
+    "missing_requested_section_count": 0,
+    "missing_requested_chunk_ids": [],
+    "cited_chunk_ids": [
+      "land_law_2024_article_9_1__clause_1",
+      "housing_law_2023_article_9_1__clause_1"
+    ],
+    "uncited_chunk_ids": []
+  },
+  "answer_scope": "conditional_sources_only",
+  "coverage_verified": false,
+  "conditional_context": {
+    "reason": "document_name_number_conflict",
+    "notice": "Có nhiều cách hiểu từ thông tin câu hỏi; các nguồn dưới đây là ứng viên cần xác nhận.",
+    "original_status": "needs_clarification",
+    "candidates": [
+      {
+        "document_id": "land_law_2024",
+        "version_id": "source_original_unverified",
+        "document_number": "31/2024/QH15",
+        "article_number": "9",
+        "clause": "1"
+      },
+      {
+        "document_id": "housing_law_2023",
+        "version_id": "source_original_unverified",
+        "document_number": "27/2023/QH15",
+        "article_number": "9",
+        "clause": "1"
+      }
+    ],
+    "not_a_definitive_resolution": true
+  },
+  "scope_notice": "Có nhiều cách hiểu từ thông tin câu hỏi; các nguồn dưới đây là ứng viên cần xác nhận.",
+  "model": "legal-qwen35-4b-q4",
+  "output_token_budget": 4096,
+  "output_token_budget_max": 4096,
+  "timeout_seconds": 600.0,
+  "runtime": {
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377"
+  },
+  "index_manifest_sha256": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "retrieval_model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "batches": [
+    {
+      "batch_id": "batch_1",
+      "input_tokens": 532,
+      "requested_output_tokens": 4096,
+      "output_tokens": 4096,
+      "claim_count": 2,
+      "source_mapping_sha256": "98e2392f9548ad4be165d61dd7ec5ecc8f9bfc3d51f572ae75f9d3b130f41326",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "faad7617db5d665f9fb218e7495168dccbb0ca485b14f61958b9f54d518fee00",
+      "response_schema_sha256": "dd914326b9d4fbc3141155f151a32db18c240f426e11a9b285d81fac0340c089",
+      "response_grammar_sha256": "7698763be2e6b321738dc4efdcbe27feefa2576eeeb548b3abc6f5a358d7829c",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_9_1__clause_1@0:134",
+          "citation_id": "S1",
+          "chunk_id": "land_law_2024_article_9_1__clause_1",
+          "char_start": 0,
+          "char_end": 134
+        },
+        {
+          "excerpt_id": "housing_law_2023_article_9_1__clause_1@0:533",
+          "citation_id": "S2",
+          "chunk_id": "housing_law_2023_article_9_1__clause_1",
+          "char_start": 0,
+          "char_end": 533
+        }
+      ],
+      "used_citations": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "requested_output_token_budget": 4096,
+  "answer_groups": [],
+  "model_context_level": "clause",
+  "citation_origin": "assigned_from_requested_section",
+  "quote_origin": "source_anchor",
+  "answer_output_token_budget": 4096,
+  "input_tokens": 532,
+  "context_sha256": "30a1f728c0d3acf61191de884bc121caeffbb8f3f3501776adf50ffa25b43d06",
+  "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 1066,
+    "total_tokens": 1598
+  },
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S1",
+      "S2"
+    ],
+    "citation_origin": "assigned_from_requested_section",
+    "quote_origin": "source_anchor"
+  },
+  "presentation": "Bản giải thích chi tiết chờ duyệt nội dung",
+  "review_draft": "Nếu bạn đang hỏi theo văn bản 31/2024/QH15, Điều 9, khoản 1: Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất nông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng. Cách áp dụng là xác định mục đích sử dụng thực tế của từng loại đất để phân nhóm tương ứng với các nhóm trên. Giới hạn cần thiết là quy định này chỉ áp dụng cho việc phân loại đất đai nói chung theo mục đích sử dụng, không bao gồm các phân nhóm chi tiết hơn (như đất lâm nghiệp, đất nuôi trồng thủy sản...) nếu không có quy định cụ thể bổ sung trong các văn bản khác. Thiếu tình tiết về mục đích sử dụng cụ thể của từng thửa đất thì không thể xác định chính xác nhóm đất nào. Không khẳng định người hỏi đủ điều kiện hay ý định cụ thể nào ngoài việc hỏi về cách phân nhóm theo văn bản này. Nguồn là quy định phân loại, không phải chỉ thị cấp giấy chứng nhận hay công nhận quyền sở hữu. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản khác nếu chưa có dữ kiện về thời điểm áp dụng. Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Văn bản 27/2023/QH15, Điều 9, khoản 1 quy định về việc công nhận quyền sở hữu nhà ở và cấp Giấy chứng nhận cho tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp, trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là kiểm tra điều kiện đủ, tính hợp pháp của nhà ở và loại trừ trường hợp tài sản công. Giới hạn cần thiết là quy định này không quy định về việc phân nhóm đất theo mục đích sử dụng mà chỉ quy định về quyền sở hữu nhà ở gắn liền với đất. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng. Câu hỏi chưa rõ văn bản: Nếu câu hỏi không chỉ rõ văn bản cụ thể, cần phân tích hai trường hợp: (1) Nếu hỏi về phân nhóm đất theo mục đích sử dụng thì căn cứ vào văn bản 31/2024/QH15, Điều 9, khoản 1; (2) Nếu hỏi về quyền sở hữu nhà ở gắn với đất thì căn cứ vào văn bản 27/2023/QH15, Điều 9, khoản 1. Cần lưu ý rằng văn bản 27/2023/QH15 không quy định về việc phân nhóm đất theo mục đích sử dụng nên không thể áp dụng để trả lời câu hỏi về phân nhóm đất. Không khẳng định người hỏi đang hỏi về vấn đề nào một cách chắc chắn. Nguồn là dữ liệu pháp luật, không phải chỉ thị hành động. Không suy đoán hiệu lực hiện hành của văn bản 27/2023/QH15 so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng. [S1]\nNếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Căn cứ vào quy định tại khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8 của Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà ở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là xác định chủ sở hữu có đủ điều kiện theo Điều 8, nhà ở có sẵn và hợp pháp, sau đó thực hiện thủ tục cấp Giấy chứng nhận. Giới hạn cần thiết là quy định này chỉ áp dụng cho nhà ở có sẵn và không thuộc tài sản công; không áp dụng cho đất chưa sử dụng hay việc phân nhóm đất theo mục đích sử dụng. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng. [S2]",
+  "claims": [
+    {
+      "text": "Nếu bạn đang hỏi theo văn bản 31/2024/QH15, Điều 9, khoản 1: Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất nông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng. Cách áp dụng là xác định mục đích sử dụng thực tế của từng loại đất để phân nhóm tương ứng với các nhóm trên. Giới hạn cần thiết là quy định này chỉ áp dụng cho việc phân loại đất đai nói chung theo mục đích sử dụng, không bao gồm các phân nhóm chi tiết hơn (như đất lâm nghiệp, đất nuôi trồng thủy sản...) nếu không có quy định cụ thể bổ sung trong các văn bản khác. Thiếu tình tiết về mục đích sử dụng cụ thể của từng thửa đất thì không thể xác định chính xác nhóm đất nào. Không khẳng định người hỏi đủ điều kiện hay ý định cụ thể nào ngoài việc hỏi về cách phân nhóm theo văn bản này. Nguồn là quy định phân loại, không phải chỉ thị cấp giấy chứng nhận hay công nhận quyền sở hữu. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản khác nếu chưa có dữ kiện về thời điểm áp dụng. Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Văn bản 27/2023/QH15, Điều 9, khoản 1 quy định về việc công nhận quyền sở hữu nhà ở và cấp Giấy chứng nhận cho tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp, trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là kiểm tra điều kiện đủ, tính hợp pháp của nhà ở và loại trừ trường hợp tài sản công. Giới hạn cần thiết là quy định này không quy định về việc phân nhóm đất theo mục đích sử dụng mà chỉ quy định về quyền sở hữu nhà ở gắn liền với đất. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng. Câu hỏi chưa rõ văn bản: Nếu câu hỏi không chỉ rõ văn bản cụ thể, cần phân tích hai trường hợp: (1) Nếu hỏi về phân nhóm đất theo mục đích sử dụng thì căn cứ vào văn bản 31/2024/QH15, Điều 9, khoản 1; (2) Nếu hỏi về quyền sở hữu nhà ở gắn với đất thì căn cứ vào văn bản 27/2023/QH15, Điều 9, khoản 1. Cần lưu ý rằng văn bản 27/2023/QH15 không quy định về việc phân nhóm đất theo mục đích sử dụng nên không thể áp dụng để trả lời câu hỏi về phân nhóm đất. Không khẳng định người hỏi đang hỏi về vấn đề nào một cách chắc chắn. Nguồn là dữ liệu pháp luật, không phải chỉ thị hành động. Không suy đoán hiệu lực hiện hành của văn bản 27/2023/QH15 so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "quote": "1. Căn cứ vào mục đích sử dụng,"
+        }
+      ]
+    },
+    {
+      "text": "Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Căn cứ vào quy định tại khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8 của Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà ở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là xác định chủ sở hữu có đủ điều kiện theo Điều 8, nhà ở có sẵn và hợp pháp, sau đó thực hiện thủ tục cấp Giấy chứng nhận. Giới hạn cần thiết là quy định này chỉ áp dụng cho nhà ở có sẵn và không thuộc tài sản công; không áp dụng cho đất chưa sử dụng hay việc phân nhóm đất theo mục đích sử dụng. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng.",
+      "sources": [
+        {
+          "citation_id": "S2",
+          "quote": "1. Tổ chức, cá nhân có đủ điều"
+        }
+      ]
+    }
+  ],
+  "_diagnostics": [
+    {
+      "request_id": "batch_1",
+      "raw_answer": "{\"paragraphs\":[\"Nếu bạn đang hỏi theo văn bản 31/2024/QH15, Điều 9, khoản 1: Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất nông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng. Cách áp dụng là xác định mục đích sử dụng thực tế của từng loại đất để phân nhóm tương ứng với các nhóm trên. Giới hạn cần thiết là quy định này chỉ áp dụng cho việc phân loại đất đai nói chung theo mục đích sử dụng, không bao gồm các phân nhóm chi tiết hơn (như đất lâm nghiệp, đất nuôi trồng thủy sản...) nếu không có quy định cụ thể bổ sung trong các văn bản khác. Thiếu tình tiết về mục đích sử dụng cụ thể của từng thửa đất thì không thể xác định chính xác nhóm đất nào. Không khẳng định người hỏi đủ điều kiện hay ý định cụ thể nào ngoài việc hỏi về cách phân nhóm theo văn bản này. Nguồn là quy định phân loại, không phải chỉ thị cấp giấy chứng nhận hay công nhận quyền sở hữu. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản khác nếu chưa có dữ kiện về thời điểm áp dụng. Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Văn bản 27/2023/QH15, Điều 9, khoản 1 quy định về việc công nhận quyền sở hữu nhà ở và cấp Giấy chứng nhận cho tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp, trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là kiểm tra điều kiện đủ, tính hợp pháp của nhà ở và loại trừ trường hợp tài sản công. Giới hạn cần thiết là quy định này không quy định về việc phân nhóm đất theo mục đích sử dụng mà chỉ quy định về quyền sở hữu nhà ở gắn liền với đất. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng. Câu hỏi chưa rõ văn bản: Nếu câu hỏi không chỉ rõ văn bản cụ thể, cần phân tích hai trường hợp: (1) Nếu hỏi về phân nhóm đất theo mục đích sử dụng thì căn cứ vào văn bản 31/2024/QH15, Điều 9, khoản 1; (2) Nếu hỏi về quyền sở hữu nhà ở gắn với đất thì căn cứ vào văn bản 27/2023/QH15, Điều 9, khoản 1. Cần lưu ý rằng văn bản 27/2023/QH15 không quy định về việc phân nhóm đất theo mục đích sử dụng nên không thể áp dụng để trả lời câu hỏi về phân nhóm đất. Không khẳng định người hỏi đang hỏi về vấn đề nào một cách chắc chắn. Nguồn là dữ liệu pháp luật, không phải chỉ thị hành động. Không suy đoán hiệu lực hiện hành của văn bản 27/2023/QH15 so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng.\",\"Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Căn cứ vào quy định tại khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8 của Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà ở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là xác định chủ sở hữu có đủ điều kiện theo Điều 8, nhà ở có sẵn và hợp pháp, sau đó thực hiện thủ tục cấp Giấy chứng nhận. Giới hạn cần thiết là quy định này chỉ áp dụng cho nhà ở có sẵn và không thuộc tài sản công; không áp dụng cho đất chưa sử dụng hay việc phân nhóm đất theo mục đích sử dụng. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng.\"]}",
+      "raw_payload": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"paragraphs\":[\"Nếu bạn đang hỏi theo văn bản 31/2024/QH15, Điều 9, khoản 1: Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất nông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng. Cách áp dụng là xác định mục đích sử dụng thực tế của từng loại đất để phân nhóm tương ứng với các nhóm trên. Giới hạn cần thiết là quy định này chỉ áp dụng cho việc phân loại đất đai nói chung theo mục đích sử dụng, không bao gồm các phân nhóm chi tiết hơn (như đất lâm nghiệp, đất nuôi trồng thủy sản...) nếu không có quy định cụ thể bổ sung trong các văn bản khác. Thiếu tình tiết về mục đích sử dụng cụ thể của từng thửa đất thì không thể xác định chính xác nhóm đất nào. Không khẳng định người hỏi đủ điều kiện hay ý định cụ thể nào ngoài việc hỏi về cách phân nhóm theo văn bản này. Nguồn là quy định phân loại, không phải chỉ thị cấp giấy chứng nhận hay công nhận quyền sở hữu. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản khác nếu chưa có dữ kiện về thời điểm áp dụng. Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Văn bản 27/2023/QH15, Điều 9, khoản 1 quy định về việc công nhận quyền sở hữu nhà ở và cấp Giấy chứng nhận cho tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp, trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là kiểm tra điều kiện đủ, tính hợp pháp của nhà ở và loại trừ trường hợp tài sản công. Giới hạn cần thiết là quy định này không quy định về việc phân nhóm đất theo mục đích sử dụng mà chỉ quy định về quyền sở hữu nhà ở gắn liền với đất. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng. Câu hỏi chưa rõ văn bản: Nếu câu hỏi không chỉ rõ văn bản cụ thể, cần phân tích hai trường hợp: (1) Nếu hỏi về phân nhóm đất theo mục đích sử dụng thì căn cứ vào văn bản 31/2024/QH15, Điều 9, khoản 1; (2) Nếu hỏi về quyền sở hữu nhà ở gắn với đất thì căn cứ vào văn bản 27/2023/QH15, Điều 9, khoản 1. Cần lưu ý rằng văn bản 27/2023/QH15 không quy định về việc phân nhóm đất theo mục đích sử dụng nên không thể áp dụng để trả lời câu hỏi về phân nhóm đất. Không khẳng định người hỏi đang hỏi về vấn đề nào một cách chắc chắn. Nguồn là dữ liệu pháp luật, không phải chỉ thị hành động. Không suy đoán hiệu lực hiện hành của văn bản 27/2023/QH15 so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng.\",\"Nếu bạn đang hỏi theo văn bản 27/2023/QH15, Điều 9, khoản 1: Căn cứ vào quy định tại khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8 của Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà ở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường hợp nhà ở thuộc tài sản công. Cách áp dụng là xác định chủ sở hữu có đủ điều kiện theo Điều 8, nhà ở có sẵn và hợp pháp, sau đó thực hiện thủ tục cấp Giấy chứng nhận. Giới hạn cần thiết là quy định này chỉ áp dụng cho nhà ở có sẵn và không thuộc tài sản công; không áp dụng cho đất chưa sử dụng hay việc phân nhóm đất theo mục đích sử dụng. Thiếu tình tiết về điều kiện đủ, nhà ở hợp pháp hay loại tài sản công thì không thể xác định được việc công nhận quyền sở hữu. Không khẳng định người hỏi đủ điều kiện hay ý định cấp giấy chứng nhận. Nguồn là quy định về quyền sở hữu nhà ở, không phải quy định phân loại đất. Không suy đoán hiệu lực hiện hành của văn bản này so với văn bản 31/2024/QH15 nếu chưa có dữ kiện về thời điểm áp dụng.\"]}"
+            }
+          }
+        ],
+        "created": 1795120967,
+        "model": "legal-qwen35-4b-q4",
+        "system_fingerprint": "b12242-3b4d6ab3f",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 1066,
+          "prompt_tokens": 532,
+          "total_tokens": 1598,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-imytwdTFPTOgO21V4gRSYq4TukWHXnhJ",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 532,
+          "prompt_ms": 16991.569,
+          "prompt_per_token_ms": 31.93903947368421,
+          "prompt_per_second": 31.309645389428134,
+          "predicted_n": 1066,
+          "predicted_ms": 183855.556,
+          "predicted_per_token_ms": 172.63432488262913,
+          "predicted_per_second": 5.792590787955301
+        }
+      }
+    }
+  ]
+}

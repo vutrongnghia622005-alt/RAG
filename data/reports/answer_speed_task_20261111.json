@@ -1,0 +1,127 @@
+{
+  "task_id": "answer_speed_20261111",
+  "title": "Reduce generation overhead with intact evidence and validated answer cache",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Reduce local answer latency without deleting evidence or weakening citation/source validation",
+  "scope": [
+    "compact prompt metadata with unchanged source bytes and source IDs",
+    "optional cache only for citation-checked generated drafts",
+    "CLI enablement and regression/profile evidence"
+  ],
+  "inputs": [
+    "latest certificate query timed out at120s after1774input tokens",
+    "server logs:60-110s prompt evaluation",
+    "existing frozen models/corpus"
+  ],
+  "expected_outputs": [
+    "minimal generation optimization",
+    "source-preservation and cache invalidation tests",
+    "real timing and QA report"
+  ],
+  "acceptance_criteria": [
+    "full source text and exact IDs preserved in compact prompt",
+    "default benchmark/API prompt unchanged",
+    "source/temporal/specific-reference/context/citation gates unchanged",
+    "cache key includes actual context and model identity",
+    "cache hits recheck citations after current source validation",
+    "invalid cache safely falls back",
+    "actual latency/token measurements"
+  ],
+  "dependencies": [
+    "existing local llama server"
+  ],
+  "allowed_tools": [
+    "local Python",
+    "Docker",
+    "Worker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "src/generation",
+    "scripts/answer_legal_question.py",
+    "scripts/chat_legal.py",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints",
+    ".cache/legal_answers",
+    "scripts/profile_answer_context.py"
+  ],
+  "attempt_count": 3,
+  "artifacts": [
+    "checkpoints/answer_speed_before_20261111.tar.gz",
+    "scripts/profile_answer_context.py",
+    "data/reports/answer_context_profile_20261111_v3/summary.json",
+    "data/reports/answer_speed_exact_20261111.json",
+    "data/reports/answer_speed_exact_cache_20261111.json",
+    "data/reports/answer_speed_certificate_20261111_v3.json",
+    "data/reports/answer_speed_code_hashes_20261111.json",
+    "data/reports/answer_speed_20261111.md",
+    "data/reports/answer_speed_qa_20261111.md",
+    "data/reports/answer_speed_code_hashes_20261111.json"
+  ],
+  "test_evidence": [
+    "Independent QA:66tests PASS before final broad-only prompt refinement",
+    "Snapshot default-context equality; all5sourcebytes+IDs/order retained",
+    "Compactv1 certificate69.138s,quotecheckfailed; not served or cached",
+    "Compactv2 certificate110.011s,quotecheckfailed; semantic review also failed; not served or cached",
+    "Specific Article5Clause1 actual27.678s and independent semantic PASS",
+    "Final independent code QA67tests PASS; default and specificcompact byte-identical",
+    "Final37eligible prompts:25297→18650tokens,26.2758%reduction; allsource bytes retained",
+    "Actual exactfreshCLI cachehit2.599s,requests0,usage{},same valid supported draft",
+    "Final independent QA75tests PASS",
+    "Exact sample semanticPASS; cachehit2.599s/0generation",
+    "Broad actual53.356s/199output tokens exactquotes; semanticFAIL disclosed",
+    "Final offlineactual replay: intro-only warning beforedraft, all5sources, nocache, no model call"
+  ],
+  "risks": [
+    "CPU generation still costly for new questions",
+    "no claim that a finite sample proves legal accuracy for all questions",
+    "Broad 4B drafts can omit material conditions; failed drafts must not be promoted or cached",
+    "Final broad-only prompt variant pending one actual check; no further prompt tuning planned"
+  ],
+  "last_update": "2026-11-11T18:38:14.052461+07:00",
+  "user_preference": "Keep model paraphrasing; user accepts slower responses and content review. No extractive-only default.",
+  "history": [
+    {
+      "status": "BLOCKED",
+      "actor": "root/Leader",
+      "at": "2026-11-11T18:26:15.470793+07:00",
+      "reason": "Three broad prompt experiments did not yield an acceptable served draft; code/specific-cache QA passed",
+      "evidence": "answer_speed_certificate_20261111_v3_180_audit.jsonl"
+    },
+    {
+      "status": "REVISION_REQUIRED",
+      "actor": "root/Director",
+      "at": "2026-11-11T18:26:15.470793+07:00",
+      "decision": "REVISE",
+      "reason": "Change approach from prompt tuning to measured decoder constraints for exact short citations; keep all validation and budgets",
+      "child_task": "decoder_quotes_20261111"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "answer_speed_qa",
+      "at": "2026-11-11T18:38:14.052461+07:00",
+      "scope": "implementation only",
+      "evidence": "75tests and final actual-payload replay"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T18:38:14.052461+07:00",
+      "evidence": "technical handoff accepted with broad quality unaccepted"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T18:38:14.052461+07:00",
+      "decision": "APPROVE",
+      "scope": "local performance/source-preservation/decoder/cache/render implementation",
+      "reason": "user keeps model paraphrase/manual review; engineering QA passed; no broad legal accuracy approval"
+    }
+  ],
+  "technical_acceptance": "PASS",
+  "broad_legal_quality_acceptance": "NOT_ACCEPTED: finite actual certificate sample overstates entitlement; review-only warning and no-cache"
+}

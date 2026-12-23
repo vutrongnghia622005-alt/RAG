@@ -1,0 +1,58 @@
+{
+  "policy": "all_selected_sources_v17_isolated_assumptions",
+  "case_count": 3,
+  "model_request_count": 4,
+  "cache": "disabled",
+  "usage": {
+    "prompt_tokens": 1648,
+    "completion_tokens": 594,
+    "total_tokens": 2242
+  },
+  "cases": [
+    {
+      "case": "conflict",
+      "status": "needs_human_review",
+      "gate_status": "answerable",
+      "requests": 2,
+      "answer_scope": "conditional_sources_only",
+      "seconds": 43.84169550200022,
+      "usage": {
+        "prompt_tokens": 675,
+        "completion_tokens": 124,
+        "total_tokens": 799
+      },
+      "sha256": "555cefe98e78ebaeb979de80c10857a34966fc1fbf4aabc040749eeaaebd5ce5"
+    },
+    {
+      "case": "conditional",
+      "status": "needs_human_review",
+      "gate_status": "answerable",
+      "requests": 1,
+      "answer_scope": "conditional_sources_only",
+      "seconds": 45.58840864300146,
+      "usage": {
+        "prompt_tokens": 381,
+        "completion_tokens": 197,
+        "total_tokens": 578
+      },
+      "sha256": "9c07683b22f44621070cf9cda4c729ee0b6d07a2d6b260732578084d583b091d"
+    },
+    {
+      "case": "reasoning",
+      "status": "needs_human_review",
+      "gate_status": "answerable",
+      "requests": 1,
+      "answer_scope": "retrieved_sources_only",
+      "seconds": 64.59769735699956,
+      "usage": {
+        "prompt_tokens": 592,
+        "completion_tokens": 273,
+        "total_tokens": 865
+      },
+      "sha256": "34dc4145e7dddd380867c61f4d2b0d0ed86dfe66cd561e5d1457db1936cbe0f6"
+    }
+  ],
+  "semantic_support": "not_verified",
+  "current_legal_validity": "unverified",
+  "benchmark_50_rerun": false
+}

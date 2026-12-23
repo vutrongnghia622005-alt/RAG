@@ -1,0 +1,19 @@
+{
+  "decision": "APPROVE",
+  "actor": "root Director",
+  "date": "2026-11-26",
+  "scope": "Unusedcloudpathretired,localpipeline restored,generatedjunkremovedwithdata/runtimepreserved",
+  "qa_sha256": "19946f25e0dc2dbec4ad4e56961066dd1084411aedc4d0c32566471d4e32a822",
+  "generated_files_removed": 10939,
+  "generated_bytes_removed": 225220004,
+  "regenerated_files_removed_after_tests": 13,
+  "retired_cloud_files": 9,
+  "regression_tests_passed": 189,
+  "protected_hashes_unchanged": 15,
+  "cloud_backup": "checkpoints/zip_models_offline_20261125.tar.gz",
+  "secret_file_private_location": "checkpoints/private/zip-models.env",
+  "notes": [
+    "Pythonbytecodecanregenerateonuse",
+    "No inference/cloudrequests or broad modelqualityclaims"
+  ]
+}

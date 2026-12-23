@@ -1,0 +1,107 @@
+{
+  "task_id": "article_scope_routing_20261112",
+  "title": "Route explicit Article queries to whole-Article chunks and Clause queries to clause chunks",
+  "owner": "hierarchical_chunk_worker + root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Match requested retrieval granularity without dropping accepted content or source provenance",
+  "scope": [
+    "Virtual parent chunk assembled from accepted indexed children for explicitArticle withoutClause",
+    "SpecificClause returns only itsmatchingchunks, notintro/otherclauses",
+    "Preserve evidence checks and wire answer context to selectedgranularity",
+    "No corpus,index,embedding or frozenbenchmark rewrites"
+  ],
+  "inputs": [
+    "User latest Article/Clause routing instruction",
+    "Existing accepted6405chunk corpus and6415vectors",
+    "ExistingwholeArticleperClauseanswerpipeline",
+    "User confirmed one fullArticle chunk fed to model in one request whencontextfits"
+  ],
+  "expected_outputs": [
+    "Scope-aware retrieval hierarchy",
+    "WholeArticle sourcevalidation/modelcontext",
+    "Targetedtests andactualcorpusproof",
+    "Documentation/taskQA"
+  ],
+  "acceptance_criteria": [
+    "Article45 returns1fullArticleview containingall9childchunks once",
+    "Khoản2 Điều45 returnsonlytargetclausechunks",
+    "HousingLawArticle1 parentincludesintro+clauses1/2;Clause2onlydoesnotreturnClause1",
+    "No document/version/source_unit merge",
+    "Exactsource_spans/text/hashchecks preserved; parents syntheticnotnewvectors",
+    "WholeArticle modelcontext respects userclarified preference; splitonlywhencontextrequires iffullcontext selected",
+    "Legacyfinite search/semantic routing unchanged; no artifact rerun/fakeQA"
+  ],
+  "dependencies": [
+    "Current acceptedindex",
+    "IndependentQA"
+  ],
+  "allowed_tools": [
+    "LocalPython",
+    "Worker",
+    "IndependentQA",
+    "LocalDocker finiteverificationifneeded"
+  ],
+  "allowed_paths": [
+    "src/retrieval/legal_retriever.py",
+    "src/generation/legal_answer.py",
+    "src/generation/detailed_pipeline.py",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints",
+    "src/generation/qwen38_client.py",
+    "scripts/chat_legal.py"
+  ],
+  "attempt_count": 2,
+  "budget_limit": "No paidinference;max3repaircycles",
+  "artifacts": [
+    "checkpoints/article_scope_before_20261112.tar.gz",
+    "data/reports/article_scope_routing_hashes_20261112.json",
+    "data/reports/article_scope_article45_v13_20261112.json",
+    "data/reports/article_scope_article45_v13_20261112_audit.jsonl",
+    "checkpoints/article_scope_v13_before_detail_20261112.tar.gz",
+    "data/reports/article_scope_v13_hashes_20261112.json",
+    "data/reports/article_scope_article45_v14_20261112.json",
+    "data/reports/article_scope_article45_v14_20261112_audit.jsonl",
+    "data/reports/article_scope_routing_qa_20261112.md",
+    "data/reports/article_scope_package_qa_20261113.json",
+    "checkpoints/article_scope_v14_20261113.tar.gz",
+    "data/reports/article_scope_package_manifest_20261113.json"
+  ],
+  "test_evidence": [
+    "Workerbaseline10retrievalcoverage testsPASS",
+    "Worker18retrievaltestsPASS;independentfullcorpus1791parents/6405children/6415vectors reconstructionPASS",
+    "Rootfull148testsPASS7.175s;independent148PASS8.227s;sourcehashmanifest9filesmatch",
+    "RealofflineArticle45=1parent9members1context8headers4096;Clause2=1clause1context1024;HousingArticle1=1parent3members2headers",
+    "v13 native: 1 parent / 9 members / 1 request / 8 paragraphs; certificate alternatives shortened in K1/K4, retained as review evidence",
+    "v14 full148testsPASS7.954s; native1parent9members1request8paragraphs; input1879/output1180/budget4096; total267.496s",
+    "Replaycachehit:0generation;claimsidentical;total2.165609s; independentfinalQA PASS with limits"
+  ],
+  "risks": [
+    "A wholeArticle chunk does not itself prove legal completeness or currentvalidity",
+    "LargerArticle mayrequire lossless contextsplitting"
+  ],
+  "last_update": "2026-11-13T00:36:59.471732+00:00",
+  "status_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "at": "2026-11-13T00:35:58.182852+00:00",
+      "evidence": "data/reports/article_scope_routing_qa_20261112.md"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/leader",
+      "at": "2026-11-13T00:35:58.182852+00:00",
+      "reason": "Independent QA PASS; package verification before Director decision"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/director",
+      "at": "2026-11-13T00:36:59.471732+00:00",
+      "decision": "APPROVE",
+      "reason": "User-authorized local change; independent source/routing QA and package verification PASS with statedlimits"
+    }
+  ]
+}

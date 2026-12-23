@@ -1,0 +1,18 @@
+{
+  "answers": {
+    "sha256": "d3505ffa0a8184220fe9700aa45dbd2a5077cbf952f9010c3bc71c0dee70f4af",
+    "captured_rows": 30
+  },
+  "request_attempts": {
+    "sha256": "1175fc4baf905337ab3a3cc61724ba4f39103842d5499d58a36ca8248d52b0d3",
+    "captured_rows": 31
+  },
+  "generation_debug": {
+    "sha256": "031d4634eb8c8d96555ed7b31c8d7c346a0557e2991eea13cf63541181322cf3",
+    "captured_rows": 30
+  },
+  "retrieval": {
+    "sha256": "cae982f9f938ecad7b6a383f87da6f29f0dbe1f3de0228ad43bce2873a6a13e0",
+    "captured_rows": 50
+  }
+}

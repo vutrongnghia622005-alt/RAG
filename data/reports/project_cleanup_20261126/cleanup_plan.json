@@ -1,0 +1,31 @@
+{
+  "retire_cloud_files": [
+    "src/generation/zip_cloud_client.py",
+    "src/retrieval/voyage_legal.py",
+    "scripts/zip_legal.py",
+    "compose.zip-models.yaml",
+    "md/README_ZIP_MODELS.md",
+    "models/zip_models.env.example",
+    "tests/test_zip_cloud_client.py",
+    "tests/test_voyage_legal.py",
+    "tests/test_zip_legal.py"
+  ],
+  "verified_restore_archive": "checkpoints/zip_models_offline_20261125.tar.gz",
+  "archive_sha256": "10782139b628f77e9d0394a78d08696a9a9302467cc1a42fe977ccc5d24c9ebd",
+  "restore_local_pipeline_from": "checkpoints/zip_models_before_20261125.tar.gz",
+  "preserve_secret_file_by_move": {
+    "from": ".env.zip-models",
+    "to": "checkpoints/private/zip-models.env"
+  },
+  "junk_policy": "Regular .pyc/.pyo/.DS_Store/Thumbs.db; no symlinks; exclude git and HuggingFace blobs. Re-creatable only.",
+  "preserve": [
+    "source datasets/PDF/DOC/XLSX",
+    "allcorpus/manifests/indexes",
+    "modelweights/HuggingFacecache",
+    "virtualenvironmentpackage source/binaries",
+    "allhistoricalreports/benchmarks/checkpoints",
+    "KH002userdocuments"
+  ],
+  "estimated_junk_files": 10939,
+  "estimated_junk_bytes": 225220004
+}

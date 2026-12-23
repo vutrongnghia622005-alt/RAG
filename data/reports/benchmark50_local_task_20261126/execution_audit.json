@@ -1,0 +1,31 @@
+{
+  "questions": 50,
+  "physical_attempts": 48,
+  "diagnostics_requests": 48,
+  "raw_finish_reasons": {
+    "stop": 46,
+    "length": 2
+  },
+  "raw_usage": {
+    "prompt_tokens": 23083,
+    "completion_tokens": 9932,
+    "total_tokens": 33015
+  },
+  "usage_missing_requests": [],
+  "cached_prompt_tokens": 9232,
+  "requests_with_cached_prompt_tokens": 32,
+  "answer_status_counts": {
+    "needs_human_review": 41,
+    "retrieval_only": 2,
+    "partial_review": 2,
+    "temporal_verification_required": 4,
+    "needs_clarification": 1
+  },
+  "comparison_to_20261120_awake_v2_changed_question_ids": {
+    "status": [],
+    "gate_status": [],
+    "review_draft": [],
+    "claims": [],
+    "review_parts": []
+  }
+}

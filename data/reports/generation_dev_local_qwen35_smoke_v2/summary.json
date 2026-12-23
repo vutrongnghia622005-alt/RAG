@@ -1,0 +1,49 @@
+{
+  "status": "DEV_SMOKE_NEEDS_HUMAN_REVIEW",
+  "questions": 6,
+  "gate_counts": {
+    "answerable": 3,
+    "insufficient_evidence": 2,
+    "temporal_verification_required": 1
+  },
+  "model_requests": 3,
+  "answer_status_counts": {
+    "needs_human_review": 3,
+    "insufficient_evidence": 2,
+    "temporal_verification_required": 1
+  },
+  "gold_used_for_gate": false,
+  "retrieval_execution": "frozen_B_replay",
+  "blocked_negative_questions": 2,
+  "negative_questions": 2,
+  "allowed_questions_missing_gold_groups": 0,
+  "latency_seconds": {
+    "context": {
+      "count": 3,
+      "p50": 0.0234,
+      "p95": 0.1244
+    },
+    "generation": {
+      "count": 3,
+      "p50": 32.303,
+      "p95": 57.3679
+    },
+    "citation_check": {
+      "count": 3,
+      "p50": 0.0001,
+      "p95": 0.0002
+    },
+    "answer_pipeline": {
+      "count": 6,
+      "p50": 10.2519,
+      "p95": 53.3118
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1542,
+    "completion_tokens": 393,
+    "total_tokens": 1935
+  },
+  "semantic_quality": "not_verified",
+  "test_generation": "not_run"
+}

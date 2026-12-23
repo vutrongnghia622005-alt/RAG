@@ -1,0 +1,15 @@
+{
+  "evaluation/benchmark_current_50.py": "5d5b68f8655c7da22ba7b07b2d65f1a68ed2ef1cc588d2f4ec9a89519ea1b3f3",
+  "tests/test_current_benchmark_50.py": "0bb348f41c4091fbabb96d93a36c8584ba429f2fc28d49c4723d61c2ed272c42",
+  "evaluation/legal_benchmark_50.jsonl": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+  "src/generation/detailed_pipeline.py": "aae7c97739446d8e8a579f97c33a32c3d8e363375299b414801028206c50af8a",
+  "src/generation/legal_answer.py": "0fa91579f006c2be3a1570fabd5d998d0833be0c811c55c958b01be7df21093b",
+  "src/generation/legal_pipeline.py": "953780404d4c0a783ee73feb261c811011cd46cfd361fb866c91fe5e841b7adc",
+  "src/retrieval/legal_retriever.py": "3b2efdf521ed35235f3b2018df2ee77a2a8730757d3c38d5c3063b63e8298106",
+  "src/retrieval/legal_filters.py": "a0462e0e48ccb0e59b871c42a28f0f0eb37e5847f366a8a7f7686077421887b2",
+  "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+  "data/processed/chunks_legal.jsonl": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl": "b30c6207c3f8aeffaddb75fcaa52a7d23a51a018fd8181cc19016a794a2f23b5",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy": "e283246f5028a97b96f69e9975502224288d17d8ab0918f08bb530dca401a4b9"
+}

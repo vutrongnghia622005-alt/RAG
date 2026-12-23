@@ -1,0 +1,10 @@
+{
+  "run_id": "legal_benchmark_50_20261119_current_v2",
+  "answers": 50,
+  "visible_in_web": true,
+  "available_runs": [
+    "legal_benchmark_50_20261110_v1",
+    "legal_benchmark_50_20261119_current_v2"
+  ],
+  "url": "http://127.0.0.1:8765/#benchmark"
+}

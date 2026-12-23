@@ -1,0 +1,242 @@
+{
+  "status": "ok",
+  "reason": null,
+  "filters": {
+    "status": "ok",
+    "document_numbers": [],
+    "document_id": null,
+    "named_document_ids": [],
+    "document_kind": null,
+    "version_id": null,
+    "article_numbers": [
+      "9"
+    ],
+    "clause": "1",
+    "as_of_date": null
+  },
+  "scope": {
+    "status": "ok"
+  },
+  "corpus_version": "legal_f64d025715f6b133",
+  "model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "rrf_k": 60,
+  "dense": [],
+  "bm25": [],
+  "results": [
+    {
+      "chunk_id": "land_law_2024_article_9_1__clause_1",
+      "vector_index": 4507,
+      "score": 3.0,
+      "branch": "conditional_reference",
+      "metadata": {
+        "appendix_of": null,
+        "document_id": "land_law_2024",
+        "document_number": "31/2024/QH15",
+        "document_number_candidates": [
+          {
+            "file_id": "file_2558044082ee7681",
+            "value": "31/2024/QH15"
+          },
+          {
+            "file_id": "file_651797458d2399fd",
+            "value": "31/2024/QH15"
+          },
+          {
+            "file_id": "file_6f679f5043ac94fe",
+            "value": "31/2024/QH15"
+          }
+        ],
+        "document_type": null,
+        "downloaded_at": null,
+        "effective_from": null,
+        "effective_to": null,
+        "file_ids": [
+          "file_2558044082ee7681",
+          "file_651797458d2399fd",
+          "file_6f679f5043ac94fe"
+        ],
+        "issued_date": null,
+        "legal_status": null,
+        "quality_status": "accepted",
+        "source_url": null,
+        "title": null,
+        "verification_status": "owner_attested_source_text_and_boundary_article_status_unverified",
+        "version_id": "source_original_unverified",
+        "acceptance_scope": "source_text_and_chunk_boundary_only",
+        "article_legal_status": "unverified",
+        "article_number": "9",
+        "article_title": "Phân loại đất",
+        "chunk_id": "land_law_2024_article_9_1__clause_1",
+        "chunk_type": "clause_candidate",
+        "clause": "1",
+        "embedding_char_end": 134,
+        "embedding_char_start": 0,
+        "owner_attestation_id": "owner_confirmed_all_6398_remaining_chunks_2026-10-24",
+        "passage_count": 1,
+        "passage_index": 0,
+        "point": null,
+        "resolved_review_reason": null,
+        "review_reason": null,
+        "source_chunk_index": 4497,
+        "source_spans": [
+          {
+            "clean_char_end": 300,
+            "clean_char_start": 166,
+            "file_id": "file_2558044082ee7681",
+            "page_number": 10,
+            "page_number_basis": "pdf_physical"
+          }
+        ],
+        "source_unit_id": "land_law_2024_article_9_1",
+        "text": "1. Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất\nnông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng.\n",
+        "token_count": 48,
+        "vector_index": 4507,
+        "display_title": "Luật số 31/2024/QH15",
+        "source_files": [
+          {
+            "archive_entry_name": null,
+            "byte_size": 1338272,
+            "document_id": "land_law_2024",
+            "file_id": "file_2558044082ee7681",
+            "original_filename": "Luật đất đai 2024.pdf",
+            "page_count": 94,
+            "part_id": "file_2558044082ee7681",
+            "raw_relative_path": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+            "read_method": "pdfplumber_or_vision_ocr",
+            "sha256": "2558044082ee768192a311aee548eb9fae4daada546013aa5181eb91c8842637",
+            "source_kind": "extracted_directory_no_zip_present",
+            "source_relative_path": "luật đất đai năm 2024/Luật đất đai 2024.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "chunk_id": "housing_law_2023_article_9_1__clause_1",
+      "vector_index": 3508,
+      "score": 1.0,
+      "branch": "conditional_reference",
+      "metadata": {
+        "appendix_of": null,
+        "document_id": "housing_law_2023",
+        "document_number": "27/2023/QH15",
+        "document_number_candidates": [
+          {
+            "file_id": "file_c647b16e5570e74a",
+            "value": "27/2023/QH15"
+          },
+          {
+            "file_id": "file_04e0f3730aa2e1f3",
+            "value": "27/2023/QH15"
+          }
+        ],
+        "document_type": null,
+        "downloaded_at": null,
+        "effective_from": null,
+        "effective_to": null,
+        "file_ids": [
+          "file_c647b16e5570e74a",
+          "file_04e0f3730aa2e1f3"
+        ],
+        "issued_date": null,
+        "legal_status": null,
+        "quality_status": "accepted",
+        "source_url": null,
+        "title": null,
+        "verification_status": "owner_attested_source_text_and_boundary_article_status_unverified",
+        "version_id": "source_original_unverified",
+        "acceptance_scope": "source_text_and_chunk_boundary_only",
+        "article_legal_status": "unverified",
+        "article_number": "9",
+        "article_title": "Công nhận quyền sở hữu nhà ở",
+        "chunk_id": "housing_law_2023_article_9_1__clause_1",
+        "chunk_type": "clause_candidate",
+        "clause": "1",
+        "embedding_char_end": 533,
+        "embedding_char_start": 0,
+        "owner_attestation_id": "owner_confirmed_all_6398_remaining_chunks_2026-10-24",
+        "passage_count": 1,
+        "passage_index": 0,
+        "point": null,
+        "resolved_review_reason": null,
+        "review_reason": null,
+        "source_chunk_index": 3498,
+        "source_spans": [
+          {
+            "clean_char_end": 609,
+            "clean_char_start": 76,
+            "file_id": "file_c647b16e5570e74a",
+            "page_number": 9,
+            "page_number_basis": "pdf_physical"
+          }
+        ],
+        "source_unit_id": "housing_law_2023_article_9_1",
+        "text": "1. Tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8\ncủa Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà\nở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và\ntài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường\nhợp nhà ở thuộc tài sản công.\nNhà ở được ghi nhận quyền sở hữu trong Giấy chứng nhận phải là nhà ở có\nsẵn. Trình tự, thủ tục cấp Giấy chứng nhận cho chủ sở hữu nhà ở được thực hiện\ntheo quy định của pháp luật về đất đai.\n",
+        "token_count": 161,
+        "vector_index": 3508,
+        "display_title": "Luật số 27/2023/QH15",
+        "source_files": [
+          {
+            "archive_entry_name": null,
+            "byte_size": 1369519,
+            "document_id": "housing_law_2023",
+            "file_id": "file_c647b16e5570e74a",
+            "original_filename": "luat nhà ơ(08-01-2024).pdf",
+            "page_count": 94,
+            "part_id": "file_c647b16e5570e74a",
+            "raw_relative_path": "data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf",
+            "read_method": "pdfplumber_or_vision_ocr",
+            "sha256": "c647b16e5570e74ade61f6fc23128f8d878a81d979753f95160579cb5a3fb907",
+            "source_kind": "extracted_directory_no_zip_present",
+            "source_relative_path": "Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf"
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": {
+    "retrieval": 0.5497818680014461
+  },
+  "retrieval_route": "conditional_reference",
+  "query_embedding_cache": "not_used",
+  "configuration": "B",
+  "search_query": "Theo khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, đất được phân nhóm ra sao?",
+  "coverage": {
+    "algorithm": "source_backed_reference_scope",
+    "hard_cap": null,
+    "ranking_pool_count": 2,
+    "selected_chunk_ids": [
+      "land_law_2024_article_9_1__clause_1",
+      "housing_law_2023_article_9_1__clause_1"
+    ],
+    "source_child_ids": [
+      "land_law_2024_article_9_1__clause_1",
+      "housing_law_2023_article_9_1__clause_1"
+    ],
+    "source_child_count": 2,
+    "selected_chunk_count": 2,
+    "missing_reference_pairs": [],
+    "semantic_completeness_guaranteed": false
+  },
+  "conditional_context": {
+    "reason": "document_name_number_conflict",
+    "notice": "Có nhiều cách hiểu từ thông tin câu hỏi; các nguồn dưới đây là ứng viên cần xác nhận.",
+    "original_status": "needs_clarification",
+    "candidates": [
+      {
+        "document_id": "land_law_2024",
+        "document_number": "31/2024/QH15",
+        "article_number": "9",
+        "clause": "1",
+        "version_id": "source_original_unverified"
+      },
+      {
+        "document_id": "housing_law_2023",
+        "document_number": "27/2023/QH15",
+        "article_number": "9",
+        "clause": "1",
+        "version_id": "source_original_unverified"
+      }
+    ],
+    "not_a_definitive_resolution": true
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "mode": "preflight",
+  "cases": 50,
+  "rounds": 1,
+  "arms": {
+    "C": {
+      "n": 50,
+      "statuses": {
+        "prepared": 40,
+        "blocked": 10
+      },
+      "blocked": 10,
+      "errors": {},
+      "completed_generation_ms": {
+        "n": 0
+      },
+      "first_content_ms": {
+        "n": 0
+      },
+      "literal_ms": {
+        "n": 0
+      },
+      "quality": {
+        "selected_gold_group_coverage": {
+          "n": 45,
+          "mean": 0.889,
+          "p50": 1.0,
+          "p95": 1.0
+        },
+        "cited_gold_source_group_coverage_proxy": {
+          "n": 0
+        },
+        "required_phrase_coverage_proxy": {
+          "n": 0
+        },
+        "citation_structure_pass": {
+          "n": 0
+        },
+        "expected_behavior_pass": {
+          "n": 50,
+          "mean": 1,
+          "p50": 1,
+          "p95": 1
+        },
+        "automatic_score_100": {
+          "n": 0
+        }
+      }
+    }
+  },
+  "runs": 50,
+  "index": {
+    "model_id": "google/embeddinggemma-2",
+    "model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+    "query_prefix": "task: search result | query: ",
+    "document_prefix": "title: none | text: ",
+    "dimension": 768,
+    "l2_normalized": true,
+    "dtype": "float32",
+    "source_chunk_count": 6405,
+    "vector_count": 6415,
+    "corpus_version": "legal_f64d025715f6b133"
+  },
+  "model": "kimi-k3.1-pro-highspeed",
+  "answer_cache": false,
+  "semantic_support": "not_verified",
+  "dataset_sha256": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+  "parallel_groups": 2,
+  "measured": 50,
+  "pairs": {},
+  "groups": {
+    "article": {
+      "arms": {
+        "C": {
+          "n": 1,
+          "statuses": {
+            "blocked": 1
+          },
+          "blocked": 1,
+          "errors": {},
+          "completed_generation_ms": {
+            "n": 0
+          },
+          "first_content_ms": {
+            "n": 0
+          },
+          "literal_ms": {
+            "n": 0
+          },
+          "quality": {
+            "selected_gold_group_coverage": {
+              "n": 0
+            },
+            "cited_gold_source_group_coverage_proxy": {
+              "n": 0
+            },
+            "required_phrase_coverage_proxy": {
+              "n": 0
+            },
+            "citation_structure_pass": {
+              "n": 0
+            },
+            "expected_behavior_pass": {
+              "n": 1,
+              "mean": 1,
+              "p50": 1,
+              "p95": 1
+            },
+            "automatic_score_100": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "pairs": {}
+    },
+    "clause": {
+      "arms": {
+        "C": {
+          "n": 39,
+          "statuses": {
+            "prepared": 35,
+            "blocked": 4
+          },
+          "blocked": 4,
+          "errors": {},
+          "completed_generation_ms": {
+            "n": 0
+          },
+          "first_content_ms": {
+            "n": 0
+          },
+          "literal_ms": {
+            "n": 0
+          },
+          "quality": {
+            "selected_gold_group_coverage": {
+              "n": 35,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0
+            },
+            "cited_gold_source_group_coverage_proxy": {
+              "n": 0
+            },
+            "required_phrase_coverage_proxy": {
+              "n": 0
+            },
+            "citation_structure_pass": {
+              "n": 0
+            },
+            "expected_behavior_pass": {
+              "n": 39,
+              "mean": 1,
+              "p50": 1,
+              "p95": 1
+            },
+            "automatic_score_100": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "pairs": {}
+    },
+    "semantic": {
+      "arms": {},
+      "pairs": {}
+    },
+    "multi": {
+      "arms": {
+        "C": {
+          "n": 5,
+          "statuses": {
+            "prepared": 5
+          },
+          "blocked": 0,
+          "errors": {},
+          "completed_generation_ms": {
+            "n": 0
+          },
+          "first_content_ms": {
+            "n": 0
+          },
+          "literal_ms": {
+            "n": 0
+          },
+          "quality": {
+            "selected_gold_group_coverage": {
+              "n": 5,
+              "mean": 1.0,
+              "p50": 1.0,
+              "p95": 1.0
+            },
+            "cited_gold_source_group_coverage_proxy": {
+              "n": 0
+            },
+            "required_phrase_coverage_proxy": {
+              "n": 0
+            },
+            "citation_structure_pass": {
+              "n": 0
+            },
+            "expected_behavior_pass": {
+              "n": 5,
+              "mean": 1,
+              "p50": 1,
+              "p95": 1
+            },
+            "automatic_score_100": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "pairs": {}
+    },
+    "validity": {
+      "arms": {
+        "C": {
+          "n": 5,
+          "statuses": {
+            "blocked": 5
+          },
+          "blocked": 5,
+          "errors": {},
+          "completed_generation_ms": {
+            "n": 0
+          },
+          "first_content_ms": {
+            "n": 0
+          },
+          "literal_ms": {
+            "n": 0
+          },
+          "quality": {
+            "selected_gold_group_coverage": {
+              "n": 5,
+              "mean": 0.0,
+              "p50": 0.0,
+              "p95": 0.0
+            },
+            "cited_gold_source_group_coverage_proxy": {
+              "n": 0
+            },
+            "required_phrase_coverage_proxy": {
+              "n": 0
+            },
+            "citation_structure_pass": {
+              "n": 0
+            },
+            "expected_behavior_pass": {
+              "n": 5,
+              "mean": 1,
+              "p50": 1,
+              "p95": 1
+            },
+            "automatic_score_100": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "pairs": {}
+    }
+  }
+}

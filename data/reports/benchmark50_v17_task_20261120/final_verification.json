@@ -1,0 +1,56 @@
+{
+  "verdict": "PASS scoped measurement/source-trace controls; not semantic approval",
+  "questions": 50,
+  "model_cases": 45,
+  "requests": 48,
+  "finish_reasons": {
+    "stop": 46,
+    "length": 2
+  },
+  "statuses": {
+    "needs_human_review": 41,
+    "retrieval_only": 2,
+    "partial_review": 2,
+    "temporal_verification_required": 4,
+    "needs_clarification": 1
+  },
+  "usage": {
+    "prompt_tokens": 23083,
+    "completion_tokens": 9932,
+    "total_tokens": 33015
+  },
+  "unknown_usage_requests": 0,
+  "timeouts": 0,
+  "server_cached_prompt_tokens": 9232,
+  "requests_with_server_cached_prompt_tokens": 32,
+  "reconstructed_contexts": 48,
+  "structurally_checked_claims": 63,
+  "exact_source_quote_references": 84,
+  "all_score_rows_recomputed": 50,
+  "summary_metrics_recomputed": true,
+  "latency": {
+    "fresh_retrieval": {
+      "count": 50,
+      "p50": 0.0172,
+      "p95": 0.0304
+    },
+    "generation": {
+      "count": 45,
+      "p50": 36.5988,
+      "p95": 110.6479
+    },
+    "staged_total": {
+      "count": 50,
+      "p50": 33.8884,
+      "p95": 110.5722
+    }
+  },
+  "positive_proxy_mean": 93.75,
+  "historical_mixed_proxy_mean": 83.0,
+  "conditional_controls_pass": 5,
+  "run_input_hashes_matched": 22,
+  "freeze_hashes_matched": 22,
+  "historical_report_hashes_matched": 30,
+  "prefix30_unchanged": true,
+  "counter": "Saved input counts keyed by reconstructed message digest; no endpoint calls. Counts independently compared to saved raw prompt usage."
+}

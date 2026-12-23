@@ -1,0 +1,26 @@
+{
+  "same_top5_set": 50,
+  "changed_order_count": 19,
+  "changed_order_question_ids": [
+    "benchmark50_001",
+    "benchmark50_002",
+    "benchmark50_006",
+    "benchmark50_008",
+    "benchmark50_010",
+    "benchmark50_011",
+    "benchmark50_013",
+    "benchmark50_014",
+    "benchmark50_017",
+    "benchmark50_019",
+    "benchmark50_020",
+    "benchmark50_026",
+    "benchmark50_029",
+    "benchmark50_030",
+    "benchmark50_031",
+    "benchmark50_032",
+    "benchmark50_033",
+    "benchmark50_034",
+    "benchmark50_035"
+  ],
+  "note": "Exact lookup uses corpus order and score=null, not cosine rank; generation quality for all50 has not been rerun."
+}

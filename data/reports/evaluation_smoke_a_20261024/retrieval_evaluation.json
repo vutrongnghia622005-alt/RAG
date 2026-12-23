@@ -1,0 +1,30 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_NOT_ACCEPTANCE",
+  "gold": "evaluation/gold_questions_draft.jsonl",
+  "corpus_version": "legal_f64d025715f6b133",
+  "split": "dev",
+  "selected_question_ids": [
+    "legal_dev_001",
+    "legal_dev_002",
+    "legal_dev_003"
+  ],
+  "unreviewed_labels": 3,
+  "configurations": {
+    "A": {
+      "questions": 3,
+      "answerable": 3,
+      "statuses": {
+        "ok": 3
+      },
+      "hit_at_5": 1.0,
+      "recall_at_20": 1.0,
+      "mrr_at_10": 1.0,
+      "evidence_coverage_at_5": 1.0,
+      "all_evidence_hit_at_5": null,
+      "latency_median_seconds": 0.0133,
+      "latency_p95_seconds": 0.3937,
+      "errors": []
+    }
+  },
+  "reranker_license": null
+}

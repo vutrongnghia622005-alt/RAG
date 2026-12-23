@@ -1,0 +1,70 @@
+{
+  "status": "TECHNICAL_BENCHMARK_QA_PASS",
+  "human_legal_acceptance": "NOT_VERIFIED",
+  "artifacts": [
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/benchmark_report.md",
+      "sha256": "7fcf3fe427df2fb17382ed782db02daf25f8436f21d8d6b47615264011c1ab17"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/scores_50_with_ai_review.csv",
+      "sha256": "c2a9e5969706e54706c74ba6ffab236258bcad0ecb9a77f036aa2f70c19f24dc"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/scores_50_with_ai_review.md",
+      "sha256": "ccf52361967e6ce061c26707ee44773230bf9c42d81372fa8503efa87dc6b435"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/scores_50.csv",
+      "sha256": "bf5981c22f68dbeb9954c449614562d724a708ca8427e006e05d7202a8a77d7f"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/summary.json",
+      "sha256": "1f570c47a7ecb70bf3fd80f10eb2556f89ab82f54dde3548ee18d52a7576207c"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/ai_review_summary.json",
+      "sha256": "7e5ad1d0e92804e3fb5650dd15541ce55aae73f944d98e506a068e4c1cc2f0ca"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/run_manifest.json",
+      "sha256": "d331de123722ffa45ad762de55fee71bc65b13888e7d6293e054a788eea52329"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/retrieval.jsonl",
+      "sha256": "d2a756d4d6cee4ae8d62a8e912bc7b39b3050df88b89e9df27130bf0ccf37c2e"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/answers.jsonl",
+      "sha256": "c140fd7f6ee86d5b5d7eb60305f48dfed77af52ec33321bfcb7cab891b5263f3"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/independent_ai_content_review.jsonl",
+      "sha256": "ca020091524b21b232dcd684173b985cfe4b00ba26d93d841bf378f6d2012325"
+    },
+    {
+      "path": "data/reports/legal_benchmark_50_20261110_v1/qa_report.md",
+      "sha256": "c905819382171398f8b52e6920b54d276348d054b8272088c0a94f4924b04315"
+    },
+    {
+      "path": "evaluation/legal_benchmark_50.jsonl",
+      "sha256": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3"
+    },
+    {
+      "path": "evaluation/legal_benchmark_50.md",
+      "sha256": "2729f41c0aa949e4494e9f458734d516cb4c5d935d21ead647c7e80aebb52d8f"
+    },
+    {
+      "path": "scripts/run_benchmark_50.sh",
+      "sha256": "e30b1c48a18dc03ffeb7cf3670466b4e6a4ab57297a18287a5348e9e1389d69f"
+    },
+    {
+      "path": "evaluation/benchmark_legal_50.py",
+      "sha256": "e1ec16f47819ff4fc551719f98371ecc8c29c30446e21d637f36d56d87e24792"
+    },
+    {
+      "path": "evaluation/merge_benchmark_50_review.py",
+      "sha256": "e19e1e4dd38a7e4208f45908553441a6dc33dd6354df35e58c03c4caf7af2fce"
+    }
+  ]
+}

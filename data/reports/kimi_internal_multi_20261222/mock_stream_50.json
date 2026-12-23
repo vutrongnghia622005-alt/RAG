@@ -1,0 +1,313 @@
+{
+  "mode": "httpx_mock_transport",
+  "dataset_sha256": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+  "api_calls": 0,
+  "semantic_support": "not_verified",
+  "fixture": "first_50_chars_of_first_direct_source_per_group",
+  "counts": {
+    "pass": 40,
+    "blocked": 10
+  },
+  "rows": [
+    {
+      "id": "benchmark50_001",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_002",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_003",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_004",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_005",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_006",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_007",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_008",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_009",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_010",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_011",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_012",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_013",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_014",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_015",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_016",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_017",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_018",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_019",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_020",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_021",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_022",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_023",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_024",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_025",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_026",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_027",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_028",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_029",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_030",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_031",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_032",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_033",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_034",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_035",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_036",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_037",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_038",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_039",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_040",
+      "gate": "answerable",
+      "mock_status": "pass",
+      "mock_calls": 1
+    },
+    {
+      "id": "benchmark50_041",
+      "gate": "temporal_verification_required",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_042",
+      "gate": "temporal_verification_required",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_043",
+      "gate": "temporal_verification_required",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_044",
+      "gate": "temporal_verification_required",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_045",
+      "gate": "temporal_verification_required",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_046",
+      "gate": "needs_clarification",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_047",
+      "gate": "needs_clarification",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_048",
+      "gate": "needs_clarification",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_049",
+      "gate": "needs_clarification",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    },
+    {
+      "id": "benchmark50_050",
+      "gate": "needs_clarification",
+      "mock_status": "blocked",
+      "mock_calls": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "case": "groq_choice_nonobject",
+    "outcome": "QwenClientError:cloud_response_invalid"
+  },
+  {
+    "case": "groq_choice_string",
+    "outcome": "QwenClientError:cloud_response_invalid"
+  },
+  {
+    "case": "gemini_nonobject_usage_metadata_pipeline",
+    "outcome": "retrieval_only"
+  },
+  {
+    "case": "full_passage_lineage",
+    "accepted_chunks": 6405,
+    "passages": 6458,
+    "groups": 153,
+    "outcome": "PASS exact source text/interval partitions"
+  },
+  {
+    "case": "orphan_resume_rejected_without_call",
+    "outcome": "PASS"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "task_id": "retrieval_speed_20261111",
+  "title": "Reduce terminal retrieval cold-start latency",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Faster exact legal-reference questions and repeated semantic queries, with measured stage timings",
+  "scope": [
+    "opt-in exact-reference retrieval",
+    "query-vector disk cache",
+    "CLI timing display",
+    "fresh measurements and retrieval regression checks"
+  ],
+  "inputs": [
+    "baseline retrieval93.39s/queryembedding89.73s/dense0.010s",
+    "existing local CPU runtime"
+  ],
+  "expected_outputs": [
+    "optimizedCLI",
+    "tests",
+    "speed before/after report"
+  ],
+  "acceptance_criteria": [
+    "exact eligible query does not load encoder",
+    "all source and date filters preserved",
+    "semantic repeat cache avoids model load",
+    "query cache keyed by encoder revision and prefix",
+    "baseline corpus/index unchanged",
+    "no default benchmark scoring changes",
+    "real before/after measurements"
+  ],
+  "dependencies": [
+    "Docker",
+    "existing frozen corpus and model cache"
+  ],
+  "allowed_tools": [
+    "local Python",
+    "Docker",
+    "Worker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "src/retrieval",
+    "src/generation/legal_pipeline.py",
+    "scripts/answer_legal_question.py",
+    "scripts/chat_legal.py",
+    "tests",
+    "md",
+    "data/reports",
+    "checkpoints",
+    ".cache/legal_query_vectors"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "data/reports/retrieval_speed_20261111.md",
+    "data/reports/retrieval_speed_qa_20261111.md",
+    "scripts/profile_retrieval_speed.py",
+    "checkpoints/retrieval_speed_before_20261111.tar.gz"
+  ],
+  "test_evidence": [
+    "50/50 unittest tests passed; independently verified by local_rag_qa",
+    "50/50 retrieval states and Top-5 source sets match frozen baseline",
+    "exact question total: 93.3917s before, 1.2235s after",
+    "fresh-process semantic cache hit: 0.7950s total; no encoder load",
+    "end-to-end sample: 38.8081s total; retrieval 0.7674s; generation wait 36.9663s"
+  ],
+  "risks": [
+    "Qwen CPU generation remains a separate bottleneck",
+    "new semantic queries still require a cold encoder",
+    "Exact lookup changed source ordering for 19/50 questions; full generation quality was not rerun"
+  ],
+  "last_update": "2026-11-11T13:20:47.214943+07:00",
+  "history": [
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "initial task contract and before snapshot"
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "stable implementation, real profiles, tests"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "local_rag_qa",
+      "at": "2026-11-11T13:20:47.214943+07:00",
+      "evidence": "independent 50 tests and artifact consistency PASS"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T13:20:47.214943+07:00",
+      "evidence": "handoff accepted; technical scope submitted"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T13:20:47.214943+07:00",
+      "decision": "APPROVE",
+      "scope": "local retrieval speed optimization only",
+      "reason": "Measured speed improvement, source set checks and independent QA passed; remaining generation limitations disclosed"
+    }
+  ]
+}

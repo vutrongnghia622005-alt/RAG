@@ -1,0 +1,21 @@
+# Independent awake-v2 final QA
+
+**PASS for benchmark measurement integrity and source/conditional routing controls, with documented answer defects. This is not legal-quality approval.** No QA inference, endpoint calls, test reruns, or product/result edits were performed.
+
+All 50 ordered IDs, four checkpoint sidecars, and the retained first-30 bytes reconcile. There are 45 model-facing questions and **48 unique actual requests**: 46 stop responses and two output-length failures (Q003/Q019, 1,024 tokens each). Results: **41 drafts, two partial reviews (Q037/Q039), two retrieval-only failures, four temporal blocks and Q045 clarification**. All returned request usage is present: **23,083 input + 9,932 output = 33,015 tokens**. No timeout or unknown usage occurs in v2. V1’s four original checkpoint hashes remain unchanged and separate; its timeout usage remains unknown.
+
+All 22 frozen/run-input hashes and 30 protected November-19 benchmark hashes match. Source reconstruction validates accepted metadata, actual raw-file hashes, page offsets, exact text and Article-parent members. Offline planning re-creates all 48 context/schema/grammar/source-mapping contracts and source-excerpt budgets, including Q049’s whole Article in one call and each conditional candidate in an isolated call. Saved input counts were injected by reconstructed message digest and matched to raw usage; no tokenizer endpoint was used. Structural replay checks 63 claims and 84 exact quote references, including partial outputs. These checks do not establish semantic entailment.
+
+Every CSV score and summary metric was independently recomputed using unchanged gold only after generation. All 40 positive cases retrieve every gold evidence group. Positive proxy mean is **93.75**; mixed historical mean is **83.0**. Of 40 positives, 36 produce full structural drafts. Historical negative behavior matches four of ten labels: five now intentionally take conditional paths, while Q045’s explicit date is incorrectly treated as conflicting with “current.” All human score/reviewer fields remain blank. Parent-child and cited-group coverage are source proxies, not accuracy.
+
+Generation request-wall latency, including failures and accumulated conditional calls, is **median 36.5988 s / p95 110.6479 s, n=45 questions**; staged median/p95 is 33.8884/110.5722 s, n=50. The saved power window contains no sleep event during generation (11:24:32–12:02:02 ICT), and caffeinate assertions were active. Application answer/query caches are disabled. Server prompt-prefix reuse remains: **9,232 cached prompt tokens across 32 requests**. This is not a uniformly cold-prompt benchmark.
+
+Concrete content and diagnostic limits retained without repair:
+
+- **Q016:** says `27/2014/QH12` instead of source `27/2023/QH15`; omits the expressly requested existing-house requirement despite a 90 proxy score.
+- **Q026:** answers only 30%; omits construction progress, 70% before handover and the specified foreign-invested seller’s 50% cap. Its short exact quote does not substantiate 30% by itself.
+- **Q037:** combines both clauses but cites only S1. **Q039:** omits Article 60. Both remain partial; no citation insertion or full-success relabeling occurred.
+- **Q036–Q040:** `missing_requested_section_count=2` even for Q036/Q038/Q040 with both cited IDs and an empty missing-chunk list. This header-oriented diagnostic is inconsistent for comparisons. Frozen scoring uses actual citations/group mappings instead.
+- **Q047 S1:** omits responsive social-housing payment terms (progress/project ratio, 30%/70%/95%). Its S2 branch includes 30%/70%/50% and progress. **Q050 S2:** truthful but brief and does not explain the question/source mismatch. **Q040:** adds a universal-expiry interpretation beyond the short prohibition provided.
+
+All five conditional cases pass scoped labels, source isolation, request-count and assembly controls; no new semantic gold or accuracy score was invented. Q048 retains the actors, actions, 30% and 250 limits; Q049 answers self-construction from its full parent. Prior Q009 boundary details and Q028’s correct law number/full list were confirmed. Content inspection is a limited AI source-based sample, not exhaustive semantic review or verification of current legal validity.

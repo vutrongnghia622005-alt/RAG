@@ -1,0 +1,76 @@
+{
+  "valid": true,
+  "input_tokens": 77,
+  "request_body": {
+    "model": "legal-qwen35-4b-q4",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Chỉ trả JSON {\"paragraphs\":[\"Khoản 1: ...\",\"Khoản 2: ...\"]}. Mỗi đoạn một câu ngắn, theo đúng thứ tự. Đây là dữ liệu kiểm thử giả."
+      },
+      {
+        "role": "user",
+        "content": "Khoản 1: nội dung thứ nhất. Khoản 2: nội dung thứ hai."
+      }
+    ],
+    "max_tokens": 128,
+    "temperature": 0,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "grammar": "root ::= \"{\" ws \"\\\"paragraphs\\\"\" ws \":\" ws \"[\" ws paragraph-0 \",\" ws paragraph-1 \"]\" ws \"}\" ws\nchar ::= [^\"\\\\\\x7F\\x00-\\x1F] | [\\\\] ([\"\\\\/bfnrt] | \"u\" [0-9a-fA-F]{4})\nws ::= [ \\t\\n\\r]{0,8}\nparagraph-0 ::= \"\\\"Khoản 1: \" char+ \"\\\"\" ws\nparagraph-1 ::= \"\\\"Khoản 2: \" char+ \"\\\"\" ws\n"
+  },
+  "result": {
+    "model": "legal-qwen35-4b-q4",
+    "answer": "{\"paragraphs\":[\"Khoản 1: nội dung thứ nhất.\",\"Khoản 2: nội dung thứ hai.\"]}",
+    "usage": {
+      "completion_tokens": 26,
+      "prompt_tokens": 77,
+      "total_tokens": 103,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 9.024745400005486,
+    "provider_model_revision": null,
+    "system_fingerprint": "b12242-3b4d6ab3f",
+    "raw_payload": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"paragraphs\":[\"Khoản 1: nội dung thứ nhất.\",\"Khoản 2: nội dung thứ hai.\"]}"
+          }
+        }
+      ],
+      "created": 1794476604,
+      "model": "legal-qwen35-4b-q4",
+      "system_fingerprint": "b12242-3b4d6ab3f",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 77,
+        "total_tokens": 103,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-SlphGhpJkVIddH5WzJUTbG5LDjTQjmrY",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 77,
+        "prompt_ms": 3757.558,
+        "prompt_per_token_ms": 48.799454545454545,
+        "prompt_per_second": 20.492032325249536,
+        "predicted_n": 26,
+        "predicted_ms": 5261.187,
+        "predicted_per_token_ms": 210.44747999999998,
+        "predicted_per_second": 4.751779398831481
+      }
+    },
+    "request_sha256": "efae7c6102248f149cf63b35c26f00f44513e3232955a409465963a06b1629a1"
+  }
+}

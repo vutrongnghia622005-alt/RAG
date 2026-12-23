@@ -1,0 +1,47 @@
+{
+  "status": "DEVELOPMENT_CURRENT_PIPELINE_NOT_LEGAL_ACCEPTANCE",
+  "questions": 50,
+  "answerable_questions": 40,
+  "negative_questions": 10,
+  "model_requests": 48,
+  "answer_status_counts": {
+    "needs_human_review": 25,
+    "retrieval_only": 20,
+    "temporal_verification_required": 4,
+    "needs_clarification": 1
+  },
+  "selected_gold_recall_mean": 1.0,
+  "all_selected_gold_groups": 40,
+  "served_structural_drafts": 25,
+  "negative_behavior_pass": 4,
+  "mean_automatic_score_positive": 73.0,
+  "mean_automatic_score_all": 66.4,
+  "usage": {
+    "prompt_tokens": 12454,
+    "completion_tokens": 6388,
+    "total_tokens": 18842
+  },
+  "latency_seconds": {
+    "fresh_retrieval": {
+      "count": 50,
+      "p50": 0.018,
+      "p95": 0.0283
+    },
+    "generation": {
+      "count": 45,
+      "p50": 80.2752,
+      "p95": 1752.5524
+    },
+    "staged_total": {
+      "count": 50,
+      "p50": 51.7865,
+      "p95": 1676.8216
+    }
+  },
+  "generation_latency_definition": "generation_request_total wall time including failed attempts; fallback to generation if absent",
+  "answer_cache": false,
+  "gold_used_for_gate_or_prompt": false,
+  "human_reviewed": 0,
+  "semantic_quality": "needs_independent_source_review",
+  "legal_validity": "unverified"
+}

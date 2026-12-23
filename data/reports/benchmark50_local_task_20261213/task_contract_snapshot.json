@@ -1,0 +1,126 @@
+{
+  "task_id": "benchmark50_local_20261213",
+  "title": "Fresh 50-question local benchmark",
+  "owner": "root operator; independent article_final_qa",
+  "priority": "high",
+  "status": "APPROVAL_PENDING",
+  "goal": "Run all 50 questions afresh and deliver actual answers, gold references, scores, token usage and timing.",
+  "scope": [
+    "Same frozen 22 inputs as 26 November; no code/gold/model tuning.",
+    "Fresh staged retrieval B and detailed v17 generation; no application answer/query cache. Server prompt KV reuse remains enabled.",
+    "Local only; no cloud/paid calls or private key reads.",
+    "Keep all failures; no orphan retry or answer cherry-picking.",
+    "Temporary caffeinate only; idle model pause for retrieval memory, restore in finally."
+  ],
+  "inputs": [
+    "evaluation/legal_benchmark_50.jsonl",
+    "data/manifests/corpus_manifest.json",
+    "data/processed/chunks_legal.jsonl",
+    "data/interim/pages_clean.jsonl",
+    "data/manifests/files.jsonl",
+    "data/processed/documents.jsonl",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy",
+    "models/local_qwen35_manifest.json",
+    "evaluation/benchmark_legal_50.py",
+    "src/generation/legal_answer.py",
+    "src/generation/legal_pipeline.py",
+    "src/generation/qwen38_client.py",
+    "src/retrieval/legal_retriever.py",
+    "src/retrieval/hybrid_retriever.py",
+    "src/retrieval/legal_filters.py",
+    "evaluation/benchmark_current_50.py",
+    "src/generation/detailed_pipeline.py",
+    "scripts/answer_legal_question.py",
+    "src/services/legal_service.py",
+    "evaluation/evaluate_legal_answers.py"
+  ],
+  "expected_outputs": [
+    "50 retrieval records and 50 answers",
+    "Actual request ledger, raw debug, CSV scores and readable answers",
+    "Independent measurement QA and evidence package"
+  ],
+  "acceptance_criteria": [
+    "50 ordered unique question IDs",
+    "Raw/public usage and actual requests reconcile",
+    "Scores/timing recomputed; failures retained",
+    "Frozen inputs unchanged",
+    "Report proxy and source limitations; no legal-accuracy claim"
+  ],
+  "dependencies": [
+    "Docker Desktop and existing local images/model"
+  ],
+  "allowed_tools": [
+    "Python",
+    "local Docker",
+    "shell",
+    "existing independent QA"
+  ],
+  "allowed_paths": [
+    "data/reports/benchmark50_local_task_20261213",
+    "data/reports/legal_benchmark_50_20261213_local_v17",
+    "checkpoints"
+  ],
+  "attempt_count": 1,
+  "budget_limit": "One fresh full run; no paid calls; maximum 3 report repair rounds.",
+  "artifacts": [
+    "freeze_hashes.json",
+    "source_snapshot.tar.gz",
+    "run_awake.py",
+    "build_review.py",
+    "execution_audit.json",
+    "sleep_window.json",
+    "runtime_after.json",
+    "data/reports/legal_benchmark_50_20261213_local_v17/result_overview.md",
+    "data/reports/legal_benchmark_50_20261213_local_v17/answers_50.md",
+    "data/reports/legal_benchmark_50_20261213_local_v17/scores_50.csv"
+  ],
+  "test_evidence": [
+    "python3 -B -m unittest tests.test_current_benchmark_50 -q: 8 PASS, 0.408 seconds",
+    "All 22 input hashes match previous run",
+    "50 ordered answers, 48 unique fresh raw response IDs, 33,015 tokens and no timeout/unknown usage",
+    "No reported Sleep/Wake/DarkWake during run; local web/model post-run healthy/idle"
+  ],
+  "risks": [
+    "Lid-close sleep is not prevented by caffeinate.",
+    "Proxy scores do not prove legal correctness or current validity.",
+    "Known output truncation, incomplete answers and date parsing defects remain."
+  ],
+  "instruction_note": "No current AGENTS.md was found in workspace or ancestor paths; no file was recreated. Prior saved operating safeguards retained for this run.",
+  "last_update": "2026-12-13T10:28:13.440501+00:00",
+  "verification_skill": "verify-and-stop: focused benchmark checks; no product edits or tuning",
+  "readiness_qa": {
+    "status": "PASS",
+    "report": "data/reports/benchmark50_local_task_20261213/readiness_qa.md",
+    "sha256": "f4beed512b2170f21b7173495c607202857a9deabcfed9530df6e74b54fc150f"
+  },
+  "qa_result": {
+    "status": "PASS_MEASUREMENT_ONLY",
+    "report": "data/reports/benchmark50_local_task_20261213/final_qa.md",
+    "sha256": "d19d5c0e7333a38b975041dc45a6c887e7aad8bb8dbd90926889993d7c4b7167"
+  },
+  "state_history": [
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root operator",
+      "evidence": "readiness QA and fresh local wrapper logs"
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root Leader",
+      "evidence": "50 answers,48 requests and all postrun reports"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "at_utc": "2026-12-13T10:28:13.440501+00:00",
+      "evidence": "d19d5c0e7333a38b975041dc45a6c887e7aad8bb8dbd90926889993d7c4b7167"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader",
+      "at_utc": "2026-12-13T10:28:13.440501+00:00"
+    }
+  ]
+}

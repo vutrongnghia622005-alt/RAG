@@ -1,0 +1,61 @@
+{
+  "accepted_chunk_count": 7,
+  "blockers": [],
+  "cleaning_report_sha256": "5337626b5344ecc759cd67eb660b58d1b25ad5b99d5794b3b811e826df836733",
+  "corpus_input_sha256": "55c94b9adfdff9b334f5ce38388ea94999384a3b2ef196b19aa330d707f05acc",
+  "corpus_sha256": "acd6b575ce55738011644a419e9e0721b8595e8081c8cf7bf76ea366bf4fe083",
+  "corpus_version": "legal_acd6b575ce557380",
+  "documents_sha256": "70ccc6f6e7be7f38a0d87b097d9244e9133657337f397f2dcc3a90cb9bd9060d",
+  "files_manifest_sha256": "cf6f0e2ac2af468acce36bdc0afb80ca35686dcbd8ce04bee918ed18d52b6ae1",
+  "index_entries": [
+    {
+      "chunk_id": "amendment_law_43_2024_article_1_1__clause_1",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 0,
+      "version_id": "source_original_unverified"
+    },
+    {
+      "chunk_id": "amendment_law_43_2024_article_1_1__clause_2",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 1,
+      "version_id": "source_original_unverified"
+    },
+    {
+      "chunk_id": "amendment_law_43_2024_article_1_1__clause_3",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 2,
+      "version_id": "source_original_unverified"
+    },
+    {
+      "chunk_id": "amendment_law_43_2024_article_1_1__clause_4",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 3,
+      "version_id": "source_original_unverified"
+    },
+    {
+      "chunk_id": "amendment_law_43_2024_article_2_1__article",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 4,
+      "version_id": "source_original_unverified"
+    },
+    {
+      "chunk_id": "amendment_law_43_2024_article_3_1__article",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 5,
+      "version_id": "source_original_unverified"
+    },
+    {
+      "chunk_id": "amendment_law_43_2024_article_4_1__article",
+      "document_id": "amendment_law_43_2024",
+      "vector_index": 6,
+      "version_id": "source_original_unverified"
+    }
+  ],
+  "indexable": true,
+  "interim_candidate_count": 6405,
+  "ordering": "accepted chunks in chunks_legal.jsonl line order; no sorting",
+  "pages_clean_sha256": "e777e9710e17d93363e2588dde8b25a73519bf3b0fa5804b05a6dcffb21904ff",
+  "rejected_input_count": 0,
+  "rejection_reasons": {},
+  "status": "READY_FOR_CV02"
+}

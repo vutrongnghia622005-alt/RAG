@@ -1,0 +1,91 @@
+{
+  "task_id": "conditional_isolation_20261120",
+  "title": "Isolate model context for ambiguous legal branches",
+  "owner": "root implementation / independent article_final_qa",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Prevent source-branch mixing observed in v16 native conflict output",
+  "scope": [
+    "Conditional detailed contexts and safe assembly only",
+    "Candidate-scoped question removes contradictory original document labels",
+    "Reject nested conditional branches and unsupported document identifiers",
+    "Keep exact whole-Article and Clause policy; no corpus/gold/weights changes"
+  ],
+  "inputs": [
+    "conditional_reasoning_20261119 v16 source and native failure",
+    "User instruction to answer source-supported ambiguity"
+  ],
+  "expected_outputs": [
+    "v17 planner and validator",
+    "Regression/full test evidence",
+    "Fresh native conditional/conflict/reasoning probes",
+    "Independent QA, final report, checkpoint"
+  ],
+  "acceptance_criteria": [
+    "Each conditional request sees only its selected full candidate source and scoped document identity",
+    "Conditional branches are assembled without a mixed-source synthesis request",
+    "Malformed/wrong-document/nested-branch text cannot become a complete accepted draft",
+    "Whole Article remains one context if it fits",
+    "No-source/temporal/source-integrity gates preserved",
+    "Fresh native conflict has separate truthful document scopes and no nested foreign branch",
+    "No claim of fine-tuning or universal legal accuracy"
+  ],
+  "dependencies": [
+    "Pinned local Qwen",
+    "Independent QA"
+  ],
+  "allowed_tools": [
+    "Python/shell",
+    "Local Docker",
+    "QA agent"
+  ],
+  "allowed_paths": [
+    "src/generation/detailed_pipeline.py",
+    "src/generation/legal_pipeline.py",
+    "tests/test_conditional_reasoning.py",
+    "md/README_LOCAL_RAG.md",
+    "tests",
+    "data/reports/conditional_isolation_20261120",
+    "data/reports/conditional_reasoning_20261119",
+    "checkpoints"
+  ],
+  "attempt_count": 1,
+  "budget_limit": "No paid calls; maximum3 repair cycles; no full50 rerun",
+  "artifacts": [
+    "director_scope.json",
+    "baseline_hashes.json",
+    "checkpoints/conditional_isolation_before_20261120.tar.gz"
+  ],
+  "test_evidence": [
+    "full_tests.log",
+    "ten_question_context_proof.json",
+    "native_results.md",
+    "native_summary.json",
+    "native_audit.jsonl",
+    "verification_hashes.json"
+  ],
+  "risks": [
+    "Lexical recovery and model interpretation remain imperfect; need human review"
+  ],
+  "last_update": "2026-11-19T20:58:54.036660+00:00",
+  "state_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "independent article_final_qa",
+      "time": "2026-11-19T20:58:54.036660+00:00",
+      "evidence": "data/reports/conditional_isolation_20261120/final_qa.md"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader role",
+      "time": "2026-11-19T20:58:54.036660+00:00"
+    },
+    {
+      "status": "DONE",
+      "actor": "root Director role",
+      "time": "2026-11-19T20:58:54.036660+00:00",
+      "evidence": "data/reports/conditional_isolation_20261120/director_decision.json"
+    }
+  ],
+  "final_scope": "Delivered v17 isolated conditional answers and explicit-reference reasoning controls; model interpretation remains reviewed draft"
+}

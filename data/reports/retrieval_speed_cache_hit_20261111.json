@@ -1,0 +1,59 @@
+{
+  "question_id": "local_125088dcc778",
+  "question": "Trong Luật Đất đai 31/2024/QH15, tìm điều nói về sở hữu đất đai.",
+  "status": "answerable",
+  "gate_status": "answerable",
+  "reason": null,
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "evidence": [
+    {
+      "citation_id": "S1",
+      "chunk_id": "land_law_2024_article_12_1__article",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "12",
+      "clause": null,
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "article_candidate",
+      "source_unit_id": "land_law_2024_article_12_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 12,
+          "clean_char_start": 1038,
+          "clean_char_end": 1229
+        }
+      ],
+      "text": "Điều 12. Sở hữu đất đai\nĐất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất\nquản lý. Nhà nước trao quyền sử dụng đất cho người sử dụng đất theo quy định\ncủa Luật này.\n"
+    }
+  ],
+  "rejected": [],
+  "generation_requests": 0,
+  "elapsed_seconds": {
+    "query_embedding": 0.002625086999614723,
+    "dense": 0.003537494998454349,
+    "retrieval_initialization": 0.6817131620009604,
+    "retrieval": 0.7050311070015596,
+    "evidence_validation": 0.03040205000070273,
+    "answer_pipeline": 0.032136150999576785,
+    "total": 0.7949529930010613
+  },
+  "semantic_support": "not_verified",
+  "runtime": {
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377"
+  },
+  "retrieval_model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "index_manifest_sha256": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "presentation": "Kết quả tra cứu",
+  "retrieval_route": "dense",
+  "query_embedding_cache": "hit"
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "First30 only; technical trace/citation checks are not semantic completeness acceptance",
+  "questions": 30,
+  "attempts": 30,
+  "statuses": {
+    "needs_human_review": 28,
+    "retrieval_only": 2
+  },
+  "raw_finish_reasons": {
+    "stop": 28,
+    "length": 2
+  },
+  "usage": {
+    "prompt_tokens": 13814,
+    "completion_tokens": 6856,
+    "total_tokens": 20670
+  },
+  "unknown_usage_requests": 0,
+  "timeouts": 0,
+  "server_cached_prompt_tokens": 7787,
+  "requests_with_server_cached_prompt_tokens": 27,
+  "validated_claims": 39,
+  "exact_source_quote_references": 55,
+  "reconstructed_context_schema_grammar_source_contracts": 30,
+  "live_manifest_input_hashes_matched": 22,
+  "length_failures": [
+    "benchmark50_003",
+    "benchmark50_019"
+  ],
+  "counter": "Saved actual input counts injected; no tokenizer endpoint or inference. Count consistency checked against raw usage."
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "question_id": "benchmark50_036",
+    "question": "Đối chiếu khoản 1 Điều 9 và khoản 1 Điều 26 Luật Đất đai 31/2024/QH15, những nhóm đất nào được phân loại và khi nào người sử dụng đất có quyền được cấp Giấy chứng nhận?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "9",
+        "clause": "1",
+        "document_number": "31/2024/QH15"
+      },
+      {
+        "article_number": "26",
+        "clause": "1",
+        "document_number": "31/2024/QH15"
+      }
+    ],
+    "conditional": false,
+    "sources": [
+      {
+        "chunk_id": "land_law_2024_article_9_1__clause_1",
+        "document_number": "31/2024/QH15",
+        "article": "9",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "land_law_2024_article_26_1__clause_1",
+        "document_number": "31/2024/QH15",
+        "article": "26",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_037",
+    "question": "Đối chiếu khoản 1 Điều 12 và khoản 1 Điều 19 Luật Nhà ở 27/2023/QH15, thời điểm xác lập quyền sở hữu khi tự xây dựng nhà ở khác với giới hạn số lượng nhà của đối tượng nước ngoài như thế nào?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "12",
+        "clause": "1",
+        "document_number": "27/2023/QH15"
+      },
+      {
+        "article_number": "19",
+        "clause": "1",
+        "document_number": "27/2023/QH15"
+      }
+    ],
+    "conditional": false,
+    "sources": [
+      {
+        "chunk_id": "housing_law_2023_article_12_1__clause_1",
+        "document_number": "27/2023/QH15",
+        "article": "12",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "housing_law_2023_article_19_1__clause_1",
+        "document_number": "27/2023/QH15",
+        "article": "19",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_038",
+    "question": "Đối chiếu khoản 1 Điều 25 và khoản 1 Điều 46 Luật Kinh doanh bất động sản 29/2023/QH15, giới hạn thanh toán nhà hình thành trong tương lai và các nội dung chính của hợp đồng phải được xác định ra sao?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "25",
+        "clause": "1",
+        "document_number": "29/2023/QH15"
+      },
+      {
+        "article_number": "46",
+        "clause": "1",
+        "document_number": "29/2023/QH15"
+      }
+    ],
+    "conditional": false,
+    "sources": [
+      {
+        "chunk_id": "real_estate_law_2023_article_25_1__clause_1",
+        "document_number": "29/2023/QH15",
+        "article": "25",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "real_estate_law_2023_article_46_1__clause_1",
+        "document_number": "29/2023/QH15",
+        "article": "46",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_039",
+    "question": "Đối chiếu khoản 1 Điều 55 và khoản 1 Điều 60 Nghị định 101/2024/NĐ-CP, dịch vụ trực tuyến về đất đai được thực hiện qua đâu và yêu cầu cung cấp dữ liệu theo hình thức trực tiếp phải làm thế nào?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "55",
+        "clause": "1",
+        "document_number": "101/2024/NĐ-CP"
+      },
+      {
+        "article_number": "60",
+        "clause": "1",
+        "document_number": "101/2024/NĐ-CP"
+      }
+    ],
+    "conditional": false,
+    "sources": [
+      {
+        "chunk_id": "decree_101_2024_article_55_1__clause_1",
+        "document_number": "101/2024/NĐ-CP",
+        "article": "55",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "decree_101_2024_article_60_1__clause_1",
+        "document_number": "101/2024/NĐ-CP",
+        "article": "60",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_040",
+    "question": "Đối chiếu khoản 1 Điều 28 và khoản 1 Điều 32 Nghị định 96/2024/NĐ-CP, điểm thi tối thiểu của người xin chứng chỉ môi giới và quyền hành nghề sau khi chứng chỉ hết hạn được quy định thế nào?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "28",
+        "clause": "1",
+        "document_number": "96/2024/NĐ-CP"
+      },
+      {
+        "article_number": "32",
+        "clause": "1",
+        "document_number": "96/2024/NĐ-CP"
+      }
+    ],
+    "conditional": false,
+    "sources": [
+      {
+        "chunk_id": "decree_96_2024_article_28_1__clause_1",
+        "document_number": "96/2024/NĐ-CP",
+        "article": "28",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "decree_96_2024_article_32_1__clause_1",
+        "document_number": "96/2024/NĐ-CP",
+        "article": "32",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_046",
+    "question": "Khoản 1 Điều 9 chia đất đai thành những nhóm nào?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "9",
+        "clause": "1"
+      }
+    ],
+    "conditional": true,
+    "sources": [
+      {
+        "chunk_id": "land_law_2024_article_9_1__clause_1",
+        "document_number": "31/2024/QH15",
+        "article": "9",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_047",
+    "question": "Khoản 1 về thanh toán nhà ở hình thành trong tương lai áp dụng như thế nào?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [],
+    "conditional": true,
+    "sources": [
+      {
+        "chunk_id": "housing_law_2023_article_89_1__clause_1",
+        "document_number": "27/2023/QH15",
+        "article": "89",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "real_estate_law_2023_article_25_1__clause_1",
+        "document_number": "29/2023/QH15",
+        "article": "25",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "real_estate_law_2023_article_46_1__clause_1",
+        "document_number": "29/2023/QH15",
+        "article": "46",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_048",
+    "question": "Khoản 1 Điều 19 giới hạn số lượng nhà ở của người nước ngoài ra sao?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "19",
+        "clause": "1"
+      }
+    ],
+    "conditional": true,
+    "sources": [
+      {
+        "chunk_id": "housing_law_2023_article_19_1__clause_1",
+        "document_number": "27/2023/QH15",
+        "article": "19",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_049",
+    "question": "Theo Điều 12, thời điểm xác lập quyền sở hữu khi tự xây dựng nhà ở là khi nào?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [],
+    "conditional": true,
+    "sources": [
+      {
+        "chunk_id": "housing_law_2023_article_12_1__article_parent_f0af470b50f9",
+        "document_number": "27/2023/QH15",
+        "article": "12",
+        "clause": null
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "question_id": "benchmark50_050",
+    "question": "Theo khoản 1 Điều 9 Luật Đất đai 27/2023/QH15, đất được phân nhóm ra sao?",
+    "retrieval_status": "ok",
+    "gate": "answerable",
+    "pairs": [
+      {
+        "article_number": "9",
+        "clause": "1"
+      }
+    ],
+    "conditional": true,
+    "sources": [
+      {
+        "chunk_id": "land_law_2024_article_9_1__clause_1",
+        "document_number": "31/2024/QH15",
+        "article": "9",
+        "clause": "1"
+      },
+      {
+        "chunk_id": "housing_law_2023_article_9_1__clause_1",
+        "document_number": "27/2023/QH15",
+        "article": "9",
+        "clause": "1"
+      }
+    ],
+    "rejected": []
+  }
+]

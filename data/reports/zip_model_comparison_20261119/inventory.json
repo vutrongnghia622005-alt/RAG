@@ -1,0 +1,518 @@
+{
+  "archive_sha256": "9848882a1da06569752363457eb8a8aa7e1fbb2569a562db4304909012212d04",
+  "archive_bytes": 217500,
+  "extracted_root": "/tmp/group_project_zip_review_20261119",
+  "entries": [
+    {
+      "path": "Group_Project-main/.env",
+      "bytes": 472,
+      "sha256": "9a63fddaa5d23530e462ea96f59c2790a2126bd66d898777cf065974e5adf53b",
+      "review": "credential names only; values withheld",
+      "variable_names": [
+        "GEMINI_API_KEYS",
+        "VOYAGE_API_KEYS",
+        "COHERE_API_KEYS",
+        "GROQ_API_KEYS",
+        "OPENROUTER_API_KEYS"
+      ]
+    },
+    {
+      "path": "Group_Project-main/.vscode/settings.json",
+      "bytes": 42,
+      "sha256": "b99ea08c25385f933018823c04e619726a4a280339ba84c5c93e9043a7358639",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/Requirements.txt",
+      "bytes": 342,
+      "sha256": "cd8d0448cd4b2c3e0d05da29e402e186188c95ae12bf97185cf12ac04ffdbdba",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/configs/.env.example",
+      "bytes": 449,
+      "sha256": "3372c4b5c17088fda3810aa89704170ee168488f8ac9e4b982a0256082fcbbb9",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/configs/settings.yaml",
+      "bytes": 1931,
+      "sha256": "44c8e2b4b39d0d5ed604c75b55104e432f7fbcc8fa43c95b5861db44a9cf9f50",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_059c59c70e6dcd49c3fd.json",
+      "bytes": 3367,
+      "sha256": "514aac56e72dcc973f4b460316c7831c16d89a4ea1a5b4034f1b47ed0441f884",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_28ab655a62b7f51f5312.json",
+      "bytes": 3300,
+      "sha256": "0c68a0557319067d53224f8a55a880656720fd140d099106065e9612e60d83db",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_2aabde6d7f4d654830ae.json",
+      "bytes": 3325,
+      "sha256": "500bf3700133d3545b9ec2c2d1ddb9cc961e2223c69e3603292f3edfaf31ec37",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_2ad383322e4a367d31a1.json",
+      "bytes": 2935,
+      "sha256": "890087c0f585e03e68c84e86e019cb01c6da2b2fc10e773188fb5abe7a94bea0",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_2e95ee526ce62804a014.json",
+      "bytes": 3297,
+      "sha256": "a1ab4dde3932833d95e8c68796fb65460b08277c2f4ebeb9ee794b879507743a",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_460384eece9efc88ff95.json",
+      "bytes": 3299,
+      "sha256": "ddb26c4ad01b0e1d6adf26043c1e7e1f9091117e3a1a048d18672e6a69afdb6c",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_4af22286c2faad78c61a.json",
+      "bytes": 3260,
+      "sha256": "4efc5580d2919cf9aa41f1b6077a5a272ff24d422fbec1d0644d7dcc5836c8b9",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_598168e1fcbf7ab74e05.json",
+      "bytes": 5487,
+      "sha256": "76419e28d5e192a6fab89c49e0626a5f3457a406609b7c8d71199a5e4c83a009",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_624f4b0ac3b5d94f66fe.json",
+      "bytes": 3252,
+      "sha256": "cfad87011830467c5b26c97b6c03f5f914a5627d26e2ea8e884d8171c96e05f5",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_a9926f3a235b1417debf.json",
+      "bytes": 3240,
+      "sha256": "35b9ac4a8db029b8def0ad05141c6a9e7b18d8608492abfc02b1fb6d8df4596d",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_b3967f6d040c6cdd2bc4.json",
+      "bytes": 3084,
+      "sha256": "cc34e001be187eb4106b612bc46926a6fbd70e3837088361ee87e2d4a9984e53",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_ba9ca55963712ba748c7.json",
+      "bytes": 3463,
+      "sha256": "a25a578bdee5cbad8963f0bbea3d431f446d32a7aaa1982d08be0067aa1e4d05",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_d74df2ececfbba2ec8a9.json",
+      "bytes": 3283,
+      "sha256": "45f76d88612da6cbff6a461e70822c4e2b3bb6d3d38da60bf29fddaa20c2f06d",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_da2da8757e64f2dc0072.json",
+      "bytes": 3329,
+      "sha256": "5142efdb4049fcdabe0108d252894c8b0e6ecaf3ea90f5080a4d4cab63e64ad6",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/cache/ret_ea9d296ba92bd5f55c71.json",
+      "bytes": 3296,
+      "sha256": "c2f9253d4dc17e35b26154c622221f7dd90d5f5280f46160bff778102ebcf7f6",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/knowledge_base/legal_chunks.json",
+      "bytes": 9876,
+      "sha256": "02d6492438311417dc67cebdb8540a0513c8eab5d2f940ea51f5281213554962",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/sample_contracts/hop_dong_dat_coc_demo_tv1.txt",
+      "bytes": 2140,
+      "sha256": "a1a7ff60d086cbc6f32e66c2aaa3428f75fa4a8174b399ceecb889cd467f1e8b",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/data/vector_index/vectors_288a47c2efec6cd4.npy",
+      "bytes": 49280,
+      "sha256": "07afca62e36f2b56a8e665392d2d861222efe6255a3b9474118751a5047bb591",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/evaluation/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/evaluation/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 156,
+      "sha256": "ac1a0422cc50d4b0137d4ccda1c546e77cc54ce37756cdf06892185df3d850ba",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/evaluation/__pycache__/benchmark_runner.cpython-313.pyc",
+      "bytes": 13833,
+      "sha256": "b1514467e3fb415ca81ec7a79e7d5e800f1eabb6fef94d233a3c35d09e27f3d8",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/evaluation/benchmark_runner.py",
+      "bytes": 12913,
+      "sha256": "27294809cb187d632b827afe6794e623a8355543580a05664bc7d6e99efa2484",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/evaluation/dataset_50_qa.json",
+      "bytes": 6935,
+      "sha256": "79afb34ab63ef3d57095d8d14530fa1e801a7f9842a80a4d0bbd252c4acc20e4",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/evaluation/reports/benchmark_gemini-4-hydrogen.json",
+      "bytes": 15899,
+      "sha256": "0fb2cb5074c258e8512b4cb43025fb9f18b10cf72547dde08eeac60d834627f3",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/evaluation/reports/benchmark_gemma-4-26B-A4B-it.json",
+      "bytes": 15899,
+      "sha256": "253f0a4595d20c53ed725c7667a5653e2b14c858e5d3a18e072fc826dfc685ef",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/evaluation/reports/benchmark_qwen_qwen3.8-27b.json",
+      "bytes": 15895,
+      "sha256": "d398adca3876457691b49f7a8eedf990787bdc96d983ad7a261e231f6844439b",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 149,
+      "sha256": "1119f7b5d5c39a67e4e10115e4a1e7a8fce239d71962eb8ac1a7d1ca2307fcb5",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/api/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/api/main.py",
+      "bytes": 2302,
+      "sha256": "ae6bd03ee0d34c8f945ba87dc632ca6e96d1a496fbbc5a7d56a866fdb8eb0a5d",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/core/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 154,
+      "sha256": "2d0da35f098108fa3e1834a3ce3864742d3643e9e168203db378ae6bad9c4ebd",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/core/__pycache__/config.cpython-313.pyc",
+      "bytes": 6864,
+      "sha256": "cccbe7315841650e9a8626bae0fd1f027de10d22bf14197266ed1ed131c5d925",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/core/__pycache__/exceptions.cpython-313.pyc",
+      "bytes": 4397,
+      "sha256": "a43021aad03fe1ac20dcf9ae3a23a8f0dc6b6dbd5a040de906d1fdae72b3300b",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/core/__pycache__/key_rotator.cpython-313.pyc",
+      "bytes": 6219,
+      "sha256": "36105611844637d60e189cca9e81d5c742995d694723440bd775ae84320aa40e",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/core/__pycache__/schemas.cpython-313.pyc",
+      "bytes": 8928,
+      "sha256": "4b258bb7d5d9dc171985d517c5b30c55a92a78904caa102b8496562a83797d01",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/core/config.py",
+      "bytes": 3922,
+      "sha256": "d2f411faa18bd08f14eaf78698b31f28e0dd3388792eba888ba489dcf7d97567",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/core/exceptions.py",
+      "bytes": 2577,
+      "sha256": "8539965eb383c2cea0af987d3bdbda1434b6c7bb4d2181f0c5133557afc942e0",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/core/key_rotator.py",
+      "bytes": 4314,
+      "sha256": "d28033bff003ba7bd353f12754cf08c6a76b253fe10ec89dfd4c2ff0a130141a",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/core/schemas.py",
+      "bytes": 6779,
+      "sha256": "507ced427d8465d7d0b3009d5cdfe2e141d355be17ff5d478e9a0b6d45a414e3",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/providers/__pycache__/base.cpython-313.pyc",
+      "bytes": 4101,
+      "sha256": "3accfd060e178bc4d8c96e4449f75b237cac860af15ed690d318dc30e7504f8f",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/providers/__pycache__/factory.cpython-313.pyc",
+      "bytes": 4578,
+      "sha256": "af73c0ee02fbc80fbb01ce6e7ba3e5c7eac25ff96e0c24a20e738486a6567e5d",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/providers/base.py",
+      "bytes": 2470,
+      "sha256": "c98af6f9538af7565498ebc39975071dea37386387dae26029d2a14b9b3f02c1",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/providers/embedders/__pycache__/cloud_embedders.cpython-313.pyc",
+      "bytes": 7907,
+      "sha256": "8ebd1178d46d229b357ce18db46e0d0c370c0052ddcc3104367847f14ffb1262",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/providers/embedders/cloud_embedders.py",
+      "bytes": 4825,
+      "sha256": "e28a9a96128809f01cfbe4846eae02b0e1146c01a8fae9b11bef551d3fa2a953",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/providers/factory.py",
+      "bytes": 3363,
+      "sha256": "ea7a78f49387b4248b343577da191f6b3d7b13b43efda5b0fd4c2bd61f41fcf0",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/providers/llms/__pycache__/cloud_llms.cpython-313.pyc",
+      "bytes": 9431,
+      "sha256": "115b30da8f2a1da266a554147a52d9d2d2119b2a82f4b7cc1c6f06ddc90e974c",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/providers/llms/cloud_llms.py",
+      "bytes": 6693,
+      "sha256": "5334f162a783d797e2a7e8b9da2a6fb4230ccb8acbcafbf1d3590ba42f1c806f",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/providers/rerankers/__pycache__/cloud_rerankers.cpython-313.pyc",
+      "bytes": 7406,
+      "sha256": "d8b128a00f5dba504785531a323e6304ea040e586f1415da661ecf670b669a4b",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/providers/rerankers/cloud_rerankers.py",
+      "bytes": 4910,
+      "sha256": "d63486f100d1edeb697b4feb7b0752926ca5c4a3a94ce7c2bafe7714a4e3011e",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 159,
+      "sha256": "71ee54fa06e87e8bca1f4123074a4cbb9b808eb1fd00c6ff14a5391dd5050812",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__pycache__/fusion.cpython-313.pyc",
+      "bytes": 2392,
+      "sha256": "8461040b55a54cbd58ab762ccb9fcec2df726a29ed5554127382eecfc8adab75",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__pycache__/lexical_search.cpython-313.pyc",
+      "bytes": 3892,
+      "sha256": "f631190cd01788e3013853db3eda1c02276725b04b0ca2aa79b45d14c859b288",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__pycache__/retriever_pipeline.cpython-313.pyc",
+      "bytes": 6658,
+      "sha256": "4f4aac5d267523e0065d6d2c6623759534e2c108359c70acd88e4c6362b1d2a7",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__pycache__/seed_data.cpython-313.pyc",
+      "bytes": 12054,
+      "sha256": "174eb57133d10d23ccfd0b8b70ba897d15c227d4144326480ee349ffef802004",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/__pycache__/vector_store.cpython-313.pyc",
+      "bytes": 5569,
+      "sha256": "854976daf1c93b33d9eb0c0585496f6f37a8e9a862cfbfb4a4e00bb3c64747ec",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/fusion.py",
+      "bytes": 1866,
+      "sha256": "6eaa841ed3474b9f4d744fd2027ff74c1681554f9a0193091fec62bb352e33fd",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/lexical_search.py",
+      "bytes": 2535,
+      "sha256": "b43a7443f9ec4321c658ef9bae00e22d7618987eb3a9daf0601112f41391f785",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/retriever_pipeline.py",
+      "bytes": 4755,
+      "sha256": "79a94b64381ef7389603e3ad3238e32f98faa8a21dcddc4540e144cd2114eac7",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/seed_data.py",
+      "bytes": 14509,
+      "sha256": "f115ba893ce49786caadbb9f9df847a6520d720056b79f0143065fa894144e39",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/retrieval/vector_store.py",
+      "bytes": 3000,
+      "sha256": "2afb2fa0ab3b0206ec23df8b0f325dcf64856fe3dad36400e1bd79a224285fe6",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/services/__pycache__/citation_verifier.cpython-313.pyc",
+      "bytes": 2760,
+      "sha256": "bf251f5192399d27a1d94fcd74967e45c3f54355b62f63f9114c952e76632af5",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/services/__pycache__/contract_audit_service.cpython-313.pyc",
+      "bytes": 14957,
+      "sha256": "71de1dae01bc6cddbe07a517489fb86db40fda9baf33d30965b17389997dbb15",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/services/__pycache__/legal_qa_service.cpython-313.pyc",
+      "bytes": 6029,
+      "sha256": "fec3becdbf76208200087169463c6ab141bac76a7e13aed3dc685f737b62c8e5",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/services/citation_verifier.py",
+      "bytes": 1838,
+      "sha256": "297a99d86454feda4c176dc67e19fe4d6822216ac39db1d93f8ca7a924058beb",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/services/contract_audit_service.py",
+      "bytes": 13472,
+      "sha256": "1c3a7caf05f7415d41f445d80c16f2eb7020cb8f6fe78d0ff41e41baf0f9887d",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/services/legal_qa_service.py",
+      "bytes": 4945,
+      "sha256": "ccfa8bfe3e89e89c29ceeab1dc79f9e905e61505f74a18ef0dfdbc9845ad9699",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/src/services/prompts/__pycache__/legal_prompts.cpython-313.pyc",
+      "bytes": 3305,
+      "sha256": "412c763a981015b25cb35e0b9ec9e7a41a0ab7c8bdd37c24a5686a76ecd64557",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/services/prompts/__pycache__/legal_qa_service.cpython-313.pyc",
+      "bytes": 6037,
+      "sha256": "b7b0fde42563b13abfd261465d7d3322f8b1d8a1ba7d4cd8a0d504c22bfd3aa5",
+      "review": "compiled binary; source available"
+    },
+    {
+      "path": "Group_Project-main/src/services/prompts/legal_prompts.py",
+      "bytes": 2734,
+      "sha256": "6e45a5ef06920e2bb837648636e46564e53d87bfd4e801d84621c41f3c7d3801",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/tests/verify_layer1.py",
+      "bytes": 7173,
+      "sha256": "0a691b312027693d8401d1c7b9c37885a30d034be9cfac611eb2a0e702f5f0bc",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/tests/verify_layer2.py",
+      "bytes": 3029,
+      "sha256": "618c3a40d65ffafcd8b9982562da55aef97a27beb22f43bf09e85dec62da809c",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/tests/verify_layer3.py",
+      "bytes": 2342,
+      "sha256": "db2036bc7ee1bb3144c5eacf6bbe4714690cbb8237f5287d9d8c0ec289bb3b7c",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/tests/verify_layer4.py",
+      "bytes": 3371,
+      "sha256": "597dca55c7b7a3633e125385a1380a6faed8d46d77317e79038935046aeadf07",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/tests/verify_layer5.py",
+      "bytes": 1675,
+      "sha256": "3b44547f02011fd16da2c6dee7e5bf5c21969d430ccf00573b2f0b3770502b0f",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/ui/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review": "extracted for read-only review"
+    },
+    {
+      "path": "Group_Project-main/ui/app.py",
+      "bytes": 15007,
+      "sha256": "d399c65a448484ab09607f09aa48019f34c5cff026747f90015acaf9c8b35385",
+      "review": "extracted for read-only review"
+    }
+  ]
+}

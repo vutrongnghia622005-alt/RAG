@@ -1,0 +1,10 @@
+{
+  "status": "unfrozen",
+  "configuration": null,
+  "corpus_version": "legal_f64d025715f6b133",
+  "gold_sha256": null,
+  "dev_report_path": null,
+  "dev_report_sha256": null,
+  "rrf_k": 60,
+  "note": "Use scripts/freeze_legal_retrieval.py after all gold labels are approved and a full reviewed DEV run exists. TEST refuses this template."
+}

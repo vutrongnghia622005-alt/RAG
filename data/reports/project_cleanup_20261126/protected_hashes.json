@@ -1,0 +1,17 @@
+{
+  "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+  "src/generation/legal_answer.py": "0fa91579f006c2be3a1570fabd5d998d0833be0c811c55c958b01be7df21093b",
+  "src/generation/legal_pipeline.py": "953780404d4c0a783ee73feb261c811011cd46cfd361fb866c91fe5e841b7adc",
+  "src/retrieval/legal_retriever.py": "3b2efdf521ed35235f3b2018df2ee77a2a8730757d3c38d5c3063b63e8298106",
+  "src/retrieval/hybrid_retriever.py": "baa694fe3b6d5af72216f3136b56168a19b0b201f63b7aa268b98e2165433d6b",
+  "src/services/legal_service.py": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e",
+  "scripts/local_rag.sh": "b0510924a03d225344a255e005e83b78ca6bd906dace7e04a4c2139dfd25fadc",
+  "compose.local-rag.yaml": "97f8d4fcf3a7f8774a473e945841ee76868b465f982626a82822afd5f33778bd",
+  "data/processed/chunks_legal.jsonl": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+  "data/processed/documents.jsonl": "70ccc6f6e7be7f38a0d87b097d9244e9133657337f397f2dcc3a90cb9bd9060d",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy": "e283246f5028a97b96f69e9975502224288d17d8ab0918f08bb530dca401a4b9",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl": "b30c6207c3f8aeffaddb75fcaa52a7d23a51a018fd8181cc19016a794a2f23b5",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "evaluation/legal_benchmark_50.jsonl": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+  "models/Qwen3.5-4B-Q4_K_M.gguf": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+}

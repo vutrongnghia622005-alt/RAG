@@ -1,0 +1,194 @@
+{
+  "question_id": "return_local_20261126",
+  "question": "Theo khoản 2 Điều 45 Luật Đất đai 31/2024/QH15, ngoài Luật Đất đai còn phải tuân theo những luật nào?",
+  "status": "needs_human_review",
+  "gate_status": "answerable",
+  "reason": null,
+  "detailed": true,
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "evidence": [
+    {
+      "citation_id": "S1",
+      "chunk_id": "land_law_2024_article_45_1__clause_2",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "2",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 41,
+          "clean_char_start": 495,
+          "clean_char_end": 746
+        }
+      ],
+      "text": "2. Trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ\nthuật trong dự án bất động sản thì ngoài các điều kiện quy định tại khoản 1 Điều\nnày còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động\nsản, Luật Nhà ở.\n"
+    }
+  ],
+  "rejected": [],
+  "generation_requests": 1,
+  "semantic_support": "not_verified",
+  "answer_cache": "disabled",
+  "elapsed_seconds": {
+    "exact_reference": 0.0014310180000052242,
+    "context": 0.8906507570000031,
+    "generation": 48.583998432,
+    "generation_request_total": 48.592398497000005,
+    "answer_pipeline": 49.497197379
+  },
+  "coverage": {
+    "selected_result_count": 1,
+    "selected_chunk_ids": [
+      "land_law_2024_article_45_1__clause_2"
+    ],
+    "validated_chunk_ids": [
+      "land_law_2024_article_45_1__clause_2"
+    ],
+    "selected_chunk_count": 1,
+    "validated_chunk_count": 1,
+    "processed_chunk_ids": [
+      "land_law_2024_article_45_1__clause_2"
+    ],
+    "processed_excerpt_ids": [
+      "land_law_2024_article_45_1__clause_2@0:251"
+    ],
+    "failed_excerpt_ids": [],
+    "processed_chunk_count": 1,
+    "failed_chunk_ids": [],
+    "planned_batch_count": 1,
+    "planned_excerpt_count": 1,
+    "processed_batch_count": 1,
+    "failed_batch_ids": [],
+    "unprocessed_chunk_ids": [],
+    "source_processing_complete": true,
+    "answer_complete": true,
+    "semantic_coverage": "not_verified",
+    "format_verified": true,
+    "processing_definition": "All planned excerpts received a structurally valid response; semantic coverage remains unverified.",
+    "cited_chunk_ids": [
+      "land_law_2024_article_45_1__clause_2"
+    ],
+    "uncited_chunk_ids": []
+  },
+  "model": "legal-qwen35-4b-q4",
+  "output_token_budget": 1024,
+  "output_token_budget_max": 4096,
+  "timeout_seconds": 600.0,
+  "runtime": {
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377"
+  },
+  "index_manifest_sha256": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "retrieval_model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "batches": [
+    {
+      "batch_id": "batch_1",
+      "input_tokens": 446,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": null,
+      "source_mapping_sha256": null,
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "551914eaf5ead747802e381eac70fadeeb406e42cdeb348495f1eb0e2f1e9c01",
+      "response_schema_sha256": "7f7fed62381e85a468e403dc52ab618d7ed2dc07e0f228e13a9acc21a9c0ca21",
+      "response_grammar_sha256": "fe571a58b3c453fc4c731c11fe74104912e9800fce116493992da8f38918257e",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_2@0:251",
+          "citation_id": "S1",
+          "chunk_id": "land_law_2024_article_45_1__clause_2",
+          "char_start": 0,
+          "char_end": 251
+        }
+      ],
+      "used_citations": [
+        "S1"
+      ]
+    }
+  ],
+  "requested_output_token_budget": 1024,
+  "answer_groups": [],
+  "model_context_level": "clause",
+  "input_tokens": 446,
+  "context_sha256": "719bc48341cc9f6ad67b36a116453fd3b122567b633188bee2be8b014f183c11",
+  "usage": {
+    "prompt_tokens": 446,
+    "completion_tokens": 106,
+    "total_tokens": 552
+  },
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S1"
+    ]
+  },
+  "presentation": "Bản giải thích chi tiết chờ duyệt nội dung",
+  "review_draft": "Theo khoản 2 Điều 45 Luật Đất đai 2024, trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, ngoài các điều kiện quy định tại khoản 1 Điều này, còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động sản và Luật Nhà ở. [S1]",
+  "claims": [
+    {
+      "text": "Theo khoản 2 Điều 45 Luật Đất đai 2024, trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, ngoài các điều kiện quy định tại khoản 1 Điều này, còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động sản và Luật Nhà ở.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "quote": "2. Trường hợp chủ đầu tư chuyển nhượng"
+        }
+      ]
+    }
+  ],
+  "_diagnostics": [
+    {
+      "request_id": "batch_1",
+      "raw_answer": "{\"claims\":[{\"text\":\"Theo khoản 2 Điều 45 Luật Đất đai 2024, trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, ngoài các điều kiện quy định tại khoản 1 Điều này, còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động sản và Luật Nhà ở.\",\"sources\":[{\"citation_id\":\"S1\",\"quote\":\"2. Trường hợp chủ đầu tư chuyển nhượng\"}]}] }",
+      "raw_payload": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"claims\":[{\"text\":\"Theo khoản 2 Điều 45 Luật Đất đai 2024, trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, ngoài các điều kiện quy định tại khoản 1 Điều này, còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động sản và Luật Nhà ở.\",\"sources\":[{\"citation_id\":\"S1\",\"quote\":\"2. Trường hợp chủ đầu tư chuyển nhượng\"}]}] }"
+            }
+          }
+        ],
+        "created": 1795688895,
+        "model": "legal-qwen35-4b-q4",
+        "system_fingerprint": "b12242-3b4d6ab3f",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 106,
+          "prompt_tokens": 446,
+          "total_tokens": 552,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-YQmpDNdHw5bWhkmzHlUoIIuX5tQrfOHl",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 446,
+          "prompt_ms": 25966.425,
+          "prompt_per_token_ms": 58.22068385650224,
+          "prompt_per_second": 17.176026349410826,
+          "predicted_n": 106,
+          "predicted_ms": 22560.622,
+          "predicted_per_token_ms": 214.86306666666667,
+          "predicted_per_second": 4.654127000576492
+        }
+      }
+    }
+  ]
+}

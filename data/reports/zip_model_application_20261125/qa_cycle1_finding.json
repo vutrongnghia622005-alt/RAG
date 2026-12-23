@@ -1,0 +1,13 @@
+{
+  "id": "ZIP-QA-001",
+  "severity": "P2",
+  "initial_verdict": "FAIL",
+  "source_sha256": "b018277943b9eb3470e80939aaa39a5c156eac658d73471c6a51430f9625523f",
+  "location": "src/generation/detailed_pipeline.py:657",
+  "trigger": "Gemini raw payload usageMetadata=[unexpected], mocked provider transport",
+  "observed_initial_error": "AttributeError: list object has no attribute get",
+  "effect": "Client correctly rejects invalid usage; pipeline error normalization then crashes instead of returning retrieval_only with retained diagnostics.",
+  "repair_cycle": 2,
+  "recheck": "PASS: same fake transport probe now returns retrieval_only; dedicated integration regression also passes.",
+  "live_vendor_calls": 0
+}

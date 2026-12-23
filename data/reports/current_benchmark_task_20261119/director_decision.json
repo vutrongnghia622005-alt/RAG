@@ -1,0 +1,29 @@
+{
+  "task_id": "current_benchmark_50_20261119",
+  "decision": "APPROVE",
+  "status": "DONE",
+  "at_utc": "2026-11-19T14:51:44.604905+00:00",
+  "scope": "50-case currentpipelinebenchmark and verified report; content defects retained, not modelquality approval",
+  "result_dir": "data/reports/legal_benchmark_50_20261119_current_v2",
+  "counts": {
+    "cases": 50,
+    "model_requests": 35,
+    "structured_drafts": 34,
+    "length_failure": 1,
+    "multi_evidence_blocked": 5,
+    "expected_negative_blocked": 10
+  },
+  "positive_proxy_score": 89.0,
+  "independent_qa": "qa.md",
+  "package_qa": "package_qa.json",
+  "checkpoint": "checkpoints/current_benchmark_50_20261119.tar.gz",
+  "checkpoint_sha256": "c7bc5f7a4e7fd5e792c137f5d1a92ee2f17b0d1cc2d922daad013d87653c0bf1",
+  "package_state": "Archive task is APPROVAL_PENDING before final package QA; external decision/live task finalize DONE; measured outputs unchanged",
+  "limits": [
+    "Q009/Q026/Q028contentfindings;partialsemanticreviewonly",
+    "5multievidencequestionsblockedbyparent/clauseandcoveragegates",
+    "Timingcorrectedpostreportwithoriginalspreserved",
+    "Separatev1orphanrequestexcluded;noinplacereplay",
+    "No currentlegalvalidityacceptance"
+  ]
+}

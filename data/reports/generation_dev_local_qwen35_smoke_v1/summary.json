@@ -1,0 +1,17 @@
+{
+  "status": "DEV_SMOKE_NEEDS_HUMAN_REVIEW",
+  "questions": 6,
+  "gate_counts": {
+    "answerable": 3,
+    "insufficient_evidence": 2,
+    "temporal_verification_required": 1
+  },
+  "model_requests": 3,
+  "answer_status_counts": {
+    "needs_human_review": 3,
+    "insufficient_evidence": 2,
+    "temporal_verification_required": 1
+  },
+  "semantic_quality": "not_verified",
+  "test_generation": "not_run"
+}

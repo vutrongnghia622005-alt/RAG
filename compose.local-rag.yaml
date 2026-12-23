@@ -1,0 +1,95 @@
+name: legal-rag-local
+
+services:
+  qwen:
+    image: ${LLAMA_SERVER_IMAGE:?Run scripts/local_rag.sh prepare first}
+    platform: linux/amd64
+    container_name: legal-qwen-local
+    networks: [local]
+    volumes:
+      - ./models:/models:ro
+    command:
+      - -m
+      - /models/Qwen3.5-4B-Q4_K_M.gguf
+      - --alias
+      - legal-qwen35-4b-q4
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - -ngl
+      - "0"
+      - -c
+      - "8192"
+      - -np
+      - "1"
+      - -t
+      - "4"
+      - -tb
+      - "4"
+      - -b
+      - "256"
+      - -ub
+      - "128"
+      - --jinja
+      - --reasoning
+      - "off"
+      - --skip-chat-parsing
+      - --cache-ram
+      - "0"
+      - --no-context-shift
+
+  app:
+    image: ${APPLICATION_IMAGE:?Run scripts/local_rag.sh prepare first}
+    platform: linux/amd64
+    profiles: [tools]
+    networks: [local]
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    environment:
+      HF_HOME: /workspace/.cache/huggingface
+      HF_HUB_OFFLINE: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+      RAG_QWEN_BASE_URL: http://legal-qwen-local:8080/v1
+      RAG_QWEN_MODEL: legal-qwen35-4b-q4
+      RAG_QWEN_CONTEXT_TOKENS: "8192"
+      RAG_QWEN_TIMEOUT_SECONDS: "120"
+    entrypoint: [python]
+
+  web:
+    image: ${APPLICATION_IMAGE:?Run scripts/local_rag.sh prepare first}
+    platform: linux/amd64
+    profiles: [web]
+    networks: [local, frontend]
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      DIALUAT_ARM: A
+      HF_HOME: /workspace/.cache/huggingface
+      HF_HUB_OFFLINE: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+      RAG_QWEN_BASE_URL: http://legal-qwen-local:8080/v1
+      RAG_QWEN_MODEL: legal-qwen35-4b-q4
+      RAG_QWEN_CONTEXT_TOKENS: "8192"
+      RAG_QWEN_TIMEOUT_SECONDS: "120"
+    entrypoint: [python, -m, scripts.serve_legal, --host, "0.0.0.0"]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/v1/health', timeout=4)"]
+      interval: 20s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+
+networks:
+  local:
+    name: legal-rag-local
+    driver: bridge
+    internal: true
+  frontend:
+    driver: bridge

@@ -1,0 +1,15 @@
+{
+  "pipeline": "current detailed CLI core; web adapter/UI overhead excluded by staged measurement",
+  "retrieval": "fresh search_for_answer B; no fixed result count; parentArticle/Clause scope retained",
+  "generation": "new local Qwen outputs; answer_cache_dir=None; model prompt KV cache not explicitly cleared between valid questions",
+  "dataset": "Same frozen50:35singleclause,5multiarticle,5temporal,5clarification; temporaldatekeptaswritten",
+  "v1_instrumentation_failure": "Separatev1onecompletedserverrequestlostbeforeanswercheckpoint; preserveorphan,excludevalidv2metrics,do notresumev1",
+  "paid_external_calls": 0,
+  "qa": "Runner readiness independentlyPASS; finalresultsQApending",
+  "model_configuration": {
+    "model": "legal-qwen35-4b-q4",
+    "context_tokens": 8192,
+    "detailed_output_range": "1024-4096 per request, reduced by available context",
+    "detailed_timeout_seconds": 600
+  }
+}

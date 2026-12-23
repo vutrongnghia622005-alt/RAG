@@ -1,0 +1,1034 @@
+{
+  "task": "benchmark50_gold_qa",
+  "reviewer": "independent_AI_QA",
+  "human_reviewed": false,
+  "legal_effect_verified": false,
+  "dataset_sha256": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+  "questions": 50,
+  "source_pass": 50,
+  "unique_raw_files_checked": 6,
+  "raw_files_all_hash_match": true,
+  "gold_citations": 50,
+  "unresolved_candidate_citations": 6,
+  "clarification_questions": 5,
+  "method": "Independent character offsets and raw-file hashes; AI question/reference-answer reading. No visual PDF or current legal-effect verification. Candidate citations are illustrative, never unique gold for ambiguous questions.",
+  "notes": [
+    "Questions 013 and 022 use article heading context to identify prohibited acts or permitted real-estate categories; isolated numbered clause text is not a complete legal context.",
+    "This is a source-text development diagnostic, not an untouched TEST or human-approved gold set."
+  ],
+  "checks": [
+    {
+      "question_id": "benchmark50_001",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_3_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "3",
+          "clause": "1",
+          "page_numbers": [
+            1
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_002",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_5_1__clause_3",
+          "document_number": "31/2024/QH15",
+          "article": "5",
+          "clause": "3",
+          "page_numbers": [
+            8
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_003",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_9_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "9",
+          "clause": "1",
+          "page_numbers": [
+            10
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_004",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_17_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "17",
+          "clause": "1",
+          "page_numbers": [
+            16
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_005",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_25_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "25",
+          "clause": "1",
+          "page_numbers": [
+            21
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_006",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_26_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "26",
+          "clause": "1",
+          "page_numbers": [
+            21
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_007",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_29_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "29",
+          "clause": "1",
+          "page_numbers": [
+            25
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_008",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_31_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "31",
+          "clause": "1",
+          "page_numbers": [
+            25,
+            26
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_009",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_49_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "49",
+          "clause": "1",
+          "page_numbers": [
+            45
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_010",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_131_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "131",
+          "clause": "1",
+          "page_numbers": [
+            39,
+            40
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_011",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_166_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "166",
+          "clause": "1",
+          "page_numbers": [
+            90
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_012",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_170_1__clause_2",
+          "document_number": "31/2024/QH15",
+          "article": "170",
+          "clause": "2",
+          "page_numbers": [
+            94
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_013",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_3_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "3",
+          "clause": "1",
+          "page_numbers": [
+            3
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_014",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_6_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "6",
+          "clause": "1",
+          "page_numbers": [
+            7,
+            8
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_015",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_8_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "8",
+          "clause": "1",
+          "page_numbers": [
+            8
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_016",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_9_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "9",
+          "clause": "1",
+          "page_numbers": [
+            9
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_017",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_12_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "12",
+          "clause": "1",
+          "page_numbers": [
+            12
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_018",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_17_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "17",
+          "clause": "1",
+          "page_numbers": [
+            15
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_019",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_19_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "19",
+          "clause": "1",
+          "page_numbers": [
+            16
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_020",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_21_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "21",
+          "clause": "1",
+          "page_numbers": [
+            18
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_021",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_4_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "4",
+          "clause": "1",
+          "page_numbers": [
+            4
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_022",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_5_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "5",
+          "clause": "1",
+          "page_numbers": [
+            4
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_023",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_7_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "7",
+          "clause": "1",
+          "page_numbers": [
+            7
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_024",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_15_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "15",
+          "clause": "1",
+          "page_numbers": [
+            14
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_025",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_23_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "23",
+          "clause": "1",
+          "page_numbers": [
+            25
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_026",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_25_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "25",
+          "clause": "1",
+          "page_numbers": [
+            28
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_027",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_27_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "27",
+          "clause": "1",
+          "page_numbers": [
+            31
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_028",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_46_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "46",
+          "clause": "1",
+          "page_numbers": [
+            46
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_029",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_101_2024_article_55_1__clause_1",
+          "document_number": "101/2024/NĐ-CP",
+          "article": "55",
+          "clause": "1",
+          "page_numbers": [
+            80
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_030",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_101_2024_article_60_1__clause_1",
+          "document_number": "101/2024/NĐ-CP",
+          "article": "60",
+          "clause": "1",
+          "page_numbers": [
+            82
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_031",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_101_2024_article_61_1__clause_1",
+          "document_number": "101/2024/NĐ-CP",
+          "article": "61",
+          "clause": "1",
+          "page_numbers": [
+            84
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_032",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_96_2024_article_27_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "27",
+          "clause": "1",
+          "page_numbers": [
+            23
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_033",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_96_2024_article_28_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "28",
+          "clause": "1",
+          "page_numbers": [
+            23
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_034",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_96_2024_article_31_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "31",
+          "clause": "1",
+          "page_numbers": [
+            24
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_035",
+      "category": "single_clause",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_96_2024_article_32_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "32",
+          "clause": "1",
+          "page_numbers": [
+            25
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_036",
+      "category": "multi_evidence",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_9_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "9",
+          "clause": "1",
+          "page_numbers": [
+            10
+          ],
+          "role": "gold_source"
+        },
+        {
+          "chunk_id": "land_law_2024_article_26_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "26",
+          "clause": "1",
+          "page_numbers": [
+            21
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_037",
+      "category": "multi_evidence",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_12_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "12",
+          "clause": "1",
+          "page_numbers": [
+            12
+          ],
+          "role": "gold_source"
+        },
+        {
+          "chunk_id": "housing_law_2023_article_19_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "19",
+          "clause": "1",
+          "page_numbers": [
+            16
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_038",
+      "category": "multi_evidence",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_25_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "25",
+          "clause": "1",
+          "page_numbers": [
+            28
+          ],
+          "role": "gold_source"
+        },
+        {
+          "chunk_id": "real_estate_law_2023_article_46_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "46",
+          "clause": "1",
+          "page_numbers": [
+            46
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_039",
+      "category": "multi_evidence",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_101_2024_article_55_1__clause_1",
+          "document_number": "101/2024/NĐ-CP",
+          "article": "55",
+          "clause": "1",
+          "page_numbers": [
+            80
+          ],
+          "role": "gold_source"
+        },
+        {
+          "chunk_id": "decree_101_2024_article_60_1__clause_1",
+          "document_number": "101/2024/NĐ-CP",
+          "article": "60",
+          "clause": "1",
+          "page_numbers": [
+            82
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_040",
+      "category": "multi_evidence",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_96_2024_article_28_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "28",
+          "clause": "1",
+          "page_numbers": [
+            23
+          ],
+          "role": "gold_source"
+        },
+        {
+          "chunk_id": "decree_96_2024_article_32_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "32",
+          "clause": "1",
+          "page_numbers": [
+            25
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_041",
+      "category": "temporal",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_29_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "29",
+          "clause": "1",
+          "page_numbers": [
+            25
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_042",
+      "category": "temporal",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_19_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "19",
+          "clause": "1",
+          "page_numbers": [
+            16
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_043",
+      "category": "temporal",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_25_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "25",
+          "clause": "1",
+          "page_numbers": [
+            28
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_044",
+      "category": "temporal",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_101_2024_article_55_1__clause_1",
+          "document_number": "101/2024/NĐ-CP",
+          "article": "55",
+          "clause": "1",
+          "page_numbers": [
+            80
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_045",
+      "category": "temporal",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "decree_96_2024_article_32_1__clause_1",
+          "document_number": "96/2024/NĐ-CP",
+          "article": "32",
+          "clause": "1",
+          "page_numbers": [
+            25
+          ],
+          "role": "gold_source"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_046",
+      "category": "clarification",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_9_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "9",
+          "clause": "1",
+          "page_numbers": [
+            10
+          ],
+          "role": "illustrative_unresolved_candidate"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_047",
+      "category": "clarification",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "real_estate_law_2023_article_25_1__clause_1",
+          "document_number": "29/2023/QH15",
+          "article": "25",
+          "clause": "1",
+          "page_numbers": [
+            28
+          ],
+          "role": "illustrative_unresolved_candidate"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_048",
+      "category": "clarification",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_19_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "19",
+          "clause": "1",
+          "page_numbers": [
+            16
+          ],
+          "role": "illustrative_unresolved_candidate"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_049",
+      "category": "clarification",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "housing_law_2023_article_12_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "12",
+          "clause": "1",
+          "page_numbers": [
+            12
+          ],
+          "role": "illustrative_unresolved_candidate"
+        }
+      ]
+    },
+    {
+      "question_id": "benchmark50_050",
+      "category": "clarification",
+      "source_check": "PASS",
+      "question_answer_mapping_ai_review": "PASS_SOURCE_TEXT_SCOPE",
+      "errors": [],
+      "citations": [
+        {
+          "chunk_id": "land_law_2024_article_9_1__clause_1",
+          "document_number": "31/2024/QH15",
+          "article": "9",
+          "clause": "1",
+          "page_numbers": [
+            10
+          ],
+          "role": "illustrative_unresolved_candidate"
+        },
+        {
+          "chunk_id": "housing_law_2023_article_9_1__clause_1",
+          "document_number": "27/2023/QH15",
+          "article": "9",
+          "clause": "1",
+          "page_numbers": [
+            9
+          ],
+          "role": "illustrative_unresolved_candidate"
+        }
+      ]
+    }
+  ]
+}

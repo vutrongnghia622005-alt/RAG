@@ -1,0 +1,48 @@
+{
+  "status": "needs_human_review",
+  "generation_requests": 1,
+  "model_context_level": "article",
+  "answer_cache": "miss",
+  "usage": {
+    "prompt_tokens": 1879,
+    "completion_tokens": 1180,
+    "total_tokens": 3059
+  },
+  "elapsed_seconds": {
+    "exact_reference": 0.0008801429939921945,
+    "retrieval_initialization": 0.5652977919962723,
+    "retrieval": 0.5843639289960265,
+    "context": 0.09653521899599582,
+    "answer_cache": 0.0009047339990502223,
+    "generation": 266.7004079899925,
+    "generation_request_total": 266.7034895399993,
+    "answer_pipeline": 266.8581236280006,
+    "total": 267.4963652489969
+  },
+  "input_tokens": 1879,
+  "output_token_budget": 4096,
+  "answer_output_token_budget": 4096,
+  "source_count": 1,
+  "child_count": 9,
+  "claims": 8,
+  "result_sha256": "a461cf62610fc509a62f407fd6dff31f57def4785267efeb2cf505b69355f2bf",
+  "code_hash_manifest": "article_scope_routing_hashes_20261112.json",
+  "semantic_review": "IndependentQA PASS with limits: exactsourcefidelityofrecordedv14, notcurrentlegalvalidity or futureanswerquality",
+  "benchmark50_rerun": false,
+  "cache_replay": {
+    "answer_cache": "hit",
+    "generation_requests": 0,
+    "elapsed_seconds": {
+      "exact_reference": 0.0008350869757123291,
+      "retrieval_initialization": 1.659388471976854,
+      "retrieval": 1.6782241059991065,
+      "context": 0.36600752201047726,
+      "answer_cache": 0.0016987299895845354,
+      "generation": 0,
+      "generation_request_total": 0,
+      "answer_pipeline": 0.4292134330025874,
+      "total": 2.165608840994537
+    },
+    "claims_identical": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "src/generation/detailed_pipeline.py": "f1dac3bf58dcc31a5fcf0841c1228407db88fcbdf0617b18275bcf097c462f05",
+  "src/generation/legal_pipeline.py": "c73df398e33695b67ef83f6850e43382cbc836fadcbc78f99bbb2f977e68b8d6",
+  "tests/test_conditional_reasoning.py": "09a83fa66d2d48db8acc154e6005da8d6557356e20491cc7175551c857a9ff1c",
+  "md/README_LOCAL_RAG.md": "67a37b3c770e7cdf35d67970fcdfbc881d1eda3812dd9c9151366527263cb244"
+}

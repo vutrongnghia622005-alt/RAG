@@ -1,0 +1,61 @@
+{
+  "status": "REVIEWED_EVALUATION",
+  "gold": "evaluation/gold_dev_060_recovery.jsonl",
+  "gold_sha256": "406dcc23918608aea499aa3c966ac4707ee7721fc4882dddb87383fcf4e10efc",
+  "corpus_version": "legal_f64d025715f6b133",
+  "split": "dev",
+  "selected_question_ids": [
+    "legal_dev_060"
+  ],
+  "unreviewed_labels": 0,
+  "configurations": {
+    "D": {
+      "questions": 1,
+      "answerable": 0,
+      "statuses": {
+        "ok": 1
+      },
+      "hit_at_5": null,
+      "recall_at_20": null,
+      "mrr_at_10": null,
+      "evidence_coverage_at_5": null,
+      "all_evidence_hit_at_5": null,
+      "latency_median_seconds": 230.6391,
+      "latency_p95_seconds": 230.6391,
+      "stage_latency_seconds": {
+        "query_embedding": {
+          "median": 23.8635,
+          "p95": 23.8635,
+          "measured_questions": 1
+        },
+        "dense": {
+          "median": 0.0201,
+          "p95": 0.0201,
+          "measured_questions": 1
+        },
+        "bm25": {
+          "median": 0.8396,
+          "p95": 0.8396,
+          "measured_questions": 1
+        },
+        "rrf": {
+          "median": 0.0003,
+          "p95": 0.0003,
+          "measured_questions": 1
+        },
+        "rerank": {
+          "median": 204.5608,
+          "p95": 204.5608,
+          "measured_questions": 1
+        }
+      },
+      "source_validity": {
+        "valid_results": 20,
+        "total_results": 20,
+        "rate": 1.0
+      },
+      "errors": []
+    }
+  },
+  "reranker_license": "CC BY-NC 4.0"
+}

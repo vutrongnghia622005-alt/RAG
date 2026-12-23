@@ -1,0 +1,501 @@
+{
+  "status": "DRAFT_DIAGNOSTIC_NOT_ACCEPTANCE",
+  "gold": "evaluation/gold_questions_draft.jsonl",
+  "corpus_version": "legal_f64d025715f6b133",
+  "split": "dev",
+  "selected_question_ids": [
+    "legal_dev_001",
+    "legal_dev_002",
+    "legal_dev_003",
+    "legal_dev_004",
+    "legal_dev_005",
+    "legal_dev_006",
+    "legal_dev_007",
+    "legal_dev_008",
+    "legal_dev_009",
+    "legal_dev_010",
+    "legal_dev_011",
+    "legal_dev_012",
+    "legal_dev_013",
+    "legal_dev_014",
+    "legal_dev_015",
+    "legal_dev_016",
+    "legal_dev_017",
+    "legal_dev_018",
+    "legal_dev_019",
+    "legal_dev_020",
+    "legal_dev_021",
+    "legal_dev_022",
+    "legal_dev_023",
+    "legal_dev_024",
+    "legal_dev_025",
+    "legal_dev_026",
+    "legal_dev_027",
+    "legal_dev_028",
+    "legal_dev_029",
+    "legal_dev_030",
+    "legal_dev_031",
+    "legal_dev_032",
+    "legal_dev_033",
+    "legal_dev_034",
+    "legal_dev_035",
+    "legal_dev_036",
+    "legal_dev_037",
+    "legal_dev_038",
+    "legal_dev_039",
+    "legal_dev_040",
+    "legal_dev_041",
+    "legal_dev_042",
+    "legal_dev_043",
+    "legal_dev_044",
+    "legal_dev_045",
+    "legal_dev_046",
+    "legal_dev_047",
+    "legal_dev_048",
+    "legal_dev_049",
+    "legal_dev_050",
+    "legal_dev_051",
+    "legal_dev_052",
+    "legal_dev_053",
+    "legal_dev_054",
+    "legal_dev_055",
+    "legal_dev_056",
+    "legal_dev_057",
+    "legal_dev_058",
+    "legal_dev_059",
+    "legal_dev_060"
+  ],
+  "unreviewed_labels": 60,
+  "configurations": {
+    "A": {
+      "questions": 60,
+      "answerable": 51,
+      "statuses": {
+        "ok": 55,
+        "temporal_verification_required": 5
+      },
+      "hit_at_5": 0.7254901960784313,
+      "recall_at_20": 0.8627450980392157,
+      "mrr_at_10": 0.6240896358543417,
+      "evidence_coverage_at_5": 0.7254901960784313,
+      "all_evidence_hit_at_5": 1,
+      "latency_median_seconds": 0.0228,
+      "latency_p95_seconds": 0.0428,
+      "errors": [
+        {
+          "question_id": "legal_dev_013",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_12_1__article"
+          ],
+          "top5": [
+            "land_law_2024_article_31_1__clause_6",
+            "land_law_2024_article_14_1__intro",
+            "land_law_2024_article_240_1__clause_1",
+            "land_law_2024_article_1_1__article",
+            "land_law_2024_article_236_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_015",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_26_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_90_1__clause_2",
+            "land_law_2024_article_259_1__clause_1",
+            "land_law_2024_article_3_1__clause_25",
+            "land_law_2024_article_31_1__clause_6",
+            "land_law_2024_article_240_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_026",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_20_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_15_1__intro",
+            "real_estate_law_2023_article_3_1__clause_1",
+            "real_estate_law_2023_article_16_1__clause_1",
+            "real_estate_law_2023_article_51_1__clause_1",
+            "real_estate_law_2023_article_23_1__clause_4"
+          ]
+        },
+        {
+          "question_id": "legal_dev_028",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_10_1__intro"
+          ],
+          "top5": [
+            "civil_code_2015_article_404_1__clause_1",
+            "civil_code_2015_article_434_1__clause_3",
+            "decree_102_2024_article_7_1__clause_1",
+            "decree_102_2024_article_7_1__clause_3",
+            "land_law_2024_article_10_1__clause_2"
+          ]
+        },
+        {
+          "question_id": "legal_dev_029",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_15_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_187_1__clause_1",
+            "land_law_2024_article_139_1__clause_2",
+            "decree_102_2024_article_62_1__clause_2",
+            "land_law_2024_article_117_1__article",
+            "land_law_2024_article_139_1__clause_3"
+          ]
+        },
+        {
+          "question_id": "legal_dev_030",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_17_1__intro"
+          ],
+          "top5": [
+            "civil_code_2015_article_416_1__clause_1",
+            "civil_code_2015_article_131_1__clause_2",
+            "land_law_2024_article_158_1__clause_1",
+            "resolution_254_2025_article_6_1__clause_1",
+            "land_law_2024_article_188_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_031",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "housing_law_2023_article_9_1__intro"
+          ],
+          "top5": [
+            "civil_code_2015_article_251_1__article",
+            "civil_code_2015_article_250_1__article",
+            "housing_law_2023_article_2_1__clause_11",
+            "housing_law_2023_article_2_1__clause_20",
+            "housing_law_2023_article_9_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_032",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "housing_law_2023_article_13_1__intro"
+          ],
+          "top5": [
+            "housing_law_2023_article_125_1__clause_1",
+            "housing_law_2023_article_126_1__clause_4",
+            "housing_law_2023_article_70_1__clause_5",
+            "housing_law_2023_article_72_1__clause_2",
+            "land_law_2024_article_111_1__clause_5"
+          ]
+        },
+        {
+          "question_id": "legal_dev_035",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_11_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_83_1__clause_2",
+            "real_estate_law_2023_article_36_1__article",
+            "decree_96_2024_article_7_1__clause_1",
+            "real_estate_law_2023_article_4_1__clause_2",
+            "real_estate_law_2023_article_11_1__clause_6"
+          ]
+        },
+        {
+          "question_id": "legal_dev_036",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_23_1__intro"
+          ],
+          "top5": [
+            "housing_law_2023_article_60_1__clause_1",
+            "housing_law_2023_article_87_1__clause_4",
+            "housing_law_2023_article_123_1__clause_2",
+            "housing_law_2023_article_88_1__intro",
+            "real_estate_law_2023_article_13_1__clause_3"
+          ]
+        },
+        {
+          "question_id": "legal_dev_046",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_102_2024_appendix_article_1_1__article"
+          ],
+          "top5": [
+            "decree_102_2024_appendix_article_2_1__article",
+            "decree_102_2024_article_28_1__clause_2",
+            "land_law_2024_article_88_1__clause_2",
+            "land_law_2024_article_88_1__intro",
+            "decree_102_2024_article_40_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_047",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_102_2024_appendix_article_1_2__article"
+          ],
+          "top5": [
+            "land_law_2024_article_88_1__clause_2",
+            "decree_102_2024_article_40_1__clause_1",
+            "decree_102_2024_article_28_1__clause_2",
+            "decree_102_2024_appendix_article_2_1__article",
+            "decree_102_2024_article_37_1__intro"
+          ]
+        },
+        {
+          "question_id": "legal_dev_048",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_102_2024_appendix_article_1_6__article"
+          ],
+          "top5": [
+            "decree_102_2024_appendix_article_2_4__article",
+            "resolution_254_2025_article_5_1__clause_4",
+            "land_law_2024_article_123_1__clause_2",
+            "decree_102_2024_article_45_1__article",
+            "decree_102_2024_article_44_1__article"
+          ]
+        },
+        {
+          "question_id": "legal_dev_051",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_96_2024_article_2_5__article"
+          ],
+          "top5": [
+            "decree_96_2024_article_12_5__article",
+            "decree_96_2024_article_19_3__article",
+            "decree_96_2024_article_17_10__article",
+            "decree_96_2024_article_19_2__article",
+            "housing_law_2023_article_170_1__clause_2"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "questions": 60,
+      "answerable": 51,
+      "statuses": {
+        "ok": 55,
+        "temporal_verification_required": 5
+      },
+      "hit_at_5": 0.9215686274509803,
+      "recall_at_20": 0.9411764705882353,
+      "mrr_at_10": 0.7290849673202614,
+      "evidence_coverage_at_5": 0.9215686274509803,
+      "all_evidence_hit_at_5": 1,
+      "latency_median_seconds": 0.1383,
+      "latency_p95_seconds": 0.1774,
+      "errors": [
+        {
+          "question_id": "legal_dev_029",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_15_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_81_1__clause_6",
+            "land_law_2024_article_90_1__clause_1",
+            "land_law_2024_article_17_1__clause_1",
+            "decree_102_2024_article_6_1__clause_1",
+            "land_law_2024_article_94_1__clause_6"
+          ]
+        },
+        {
+          "question_id": "legal_dev_034",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_10_1__intro"
+          ],
+          "top5": [
+            "housing_law_2023_article_92_1__clause_1",
+            "real_estate_law_2023_article_15_1__intro",
+            "real_estate_law_2023_article_16_1__intro",
+            "real_estate_law_2023_article_12_1__intro",
+            "housing_law_2023_article_36_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_036",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_23_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_25_1__clause_1",
+            "real_estate_law_2023_article_13_1__clause_3",
+            "housing_law_2023_article_37_1__clause_4",
+            "real_estate_law_2023_article_34_1__clause_2",
+            "real_estate_law_2023_article_13_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_048",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_102_2024_appendix_article_1_6__article"
+          ],
+          "top5": [
+            "land_law_2024_article_121_1__intro",
+            "decree_102_2024_appendix_article_3_4__article",
+            "land_law_2024_article_227_1__clause_6",
+            "land_law_2024_article_121_1__clause_4",
+            "land_law_2024_article_121_1__clause_3"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "questions": 60,
+      "answerable": 51,
+      "statuses": {
+        "ok": 55,
+        "temporal_verification_required": 5
+      },
+      "hit_at_5": 0.8235294117647058,
+      "recall_at_20": 0.9607843137254902,
+      "mrr_at_10": 0.7466697790227202,
+      "evidence_coverage_at_5": 0.8235294117647058,
+      "all_evidence_hit_at_5": 1,
+      "latency_median_seconds": 0.1476,
+      "latency_p95_seconds": 0.1964,
+      "errors": [
+        {
+          "question_id": "legal_dev_015",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_26_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_3_1__clause_25",
+            "land_law_2024_article_259_1__clause_1",
+            "land_law_2024_article_6_1__clause_6",
+            "land_law_2024_article_31_1__intro",
+            "land_law_2024_article_90_1__clause_2"
+          ]
+        },
+        {
+          "question_id": "legal_dev_028",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_10_1__intro"
+          ],
+          "top5": [
+            "decree_102_2024_article_7_1__clause_1",
+            "land_law_2024_article_10_1__clause_2",
+            "decree_102_2024_article_7_1__intro",
+            "land_law_2024_article_10_1__clause_1",
+            "decree_102_2024_article_7_1__clause_2"
+          ]
+        },
+        {
+          "question_id": "legal_dev_029",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "land_law_2024_article_15_1__intro"
+          ],
+          "top5": [
+            "land_law_2024_article_111_1__clause_11",
+            "land_law_2024_article_187_1__clause_1",
+            "land_law_2024_article_81_1__clause_6",
+            "land_law_2024_article_139_1__clause_2",
+            "land_law_2024_article_90_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_031",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "housing_law_2023_article_9_1__intro"
+          ],
+          "top5": [
+            "housing_law_2023_article_9_1__clause_1",
+            "housing_law_2023_article_131_1__clause_1",
+            "housing_law_2023_article_187_1__clause_2",
+            "decree_101_2024_article_18_1__clause_8",
+            "civil_code_2015_article_251_1__article"
+          ]
+        },
+        {
+          "question_id": "legal_dev_034",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_10_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_15_1__intro",
+            "housing_law_2023_article_63_1__clause_1",
+            "housing_law_2023_article_92_1__clause_1",
+            "land_law_2024_article_209_1__clause_1",
+            "decree_96_2024_article_12_1__article"
+          ]
+        },
+        {
+          "question_id": "legal_dev_035",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_11_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_4_1__clause_2",
+            "real_estate_law_2023_article_83_1__clause_2",
+            "real_estate_law_2023_article_11_1__clause_6",
+            "real_estate_law_2023_article_14_1__clause_2",
+            "real_estate_law_2023_article_29_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_036",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_23_1__intro"
+          ],
+          "top5": [
+            "real_estate_law_2023_article_13_1__clause_3",
+            "real_estate_law_2023_article_23_1__clause_2",
+            "real_estate_law_2023_article_13_1__intro",
+            "housing_law_2023_article_60_1__clause_1",
+            "real_estate_law_2023_article_25_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_048",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_102_2024_appendix_article_1_6__article"
+          ],
+          "top5": [
+            "decree_102_2024_appendix_article_3_4__article",
+            "land_law_2024_article_227_1__intro",
+            "decree_102_2024_article_66_1__clause_2",
+            "land_law_2024_article_123_1__intro",
+            "decree_102_2024_appendix_article_3_5__article"
+          ]
+        },
+        {
+          "question_id": "legal_dev_051",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_96_2024_article_2_5__article"
+          ],
+          "top5": [
+            "decree_96_2024_article_2_13__article",
+            "decree_96_2024_article_19_3__article",
+            "decree_96_2024_article_2_4__article",
+            "housing_law_2023_article_170_1__clause_2",
+            "civil_code_2015_article_473_1__intro"
+          ]
+        }
+      ]
+    }
+  },
+  "reranker_license": null
+}

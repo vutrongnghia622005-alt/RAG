@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "Actual contract form POST/job/render with generate=false and one explicit source reference; no model generation; no contract added to browser history.",
+  "result": {
+    "findings": 1,
+    "sources": 1,
+    "busy": "false",
+    "error": "",
+    "historyCount": 0
+  },
+  "events": []
+}

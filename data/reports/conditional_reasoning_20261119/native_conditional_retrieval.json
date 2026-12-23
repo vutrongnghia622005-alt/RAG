@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "reason": null,
+  "filters": {
+    "status": "ok",
+    "document_numbers": [],
+    "document_id": "housing_law_2023",
+    "named_document_ids": [],
+    "document_kind": null,
+    "version_id": null,
+    "article_numbers": [
+      "19"
+    ],
+    "clause": "1",
+    "as_of_date": null
+  },
+  "scope": {
+    "status": "ok"
+  },
+  "corpus_version": "legal_f64d025715f6b133",
+  "model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "rrf_k": 60,
+  "dense": [],
+  "bm25": [],
+  "results": [
+    {
+      "chunk_id": "housing_law_2023_article_19_1__clause_1",
+      "vector_index": 3552,
+      "score": 11.922666172274605,
+      "branch": "conditional_reference",
+      "metadata": {
+        "appendix_of": null,
+        "document_id": "housing_law_2023",
+        "document_number": "27/2023/QH15",
+        "document_number_candidates": [
+          {
+            "file_id": "file_c647b16e5570e74a",
+            "value": "27/2023/QH15"
+          },
+          {
+            "file_id": "file_04e0f3730aa2e1f3",
+            "value": "27/2023/QH15"
+          }
+        ],
+        "document_type": null,
+        "downloaded_at": null,
+        "effective_from": null,
+        "effective_to": null,
+        "file_ids": [
+          "file_c647b16e5570e74a",
+          "file_04e0f3730aa2e1f3"
+        ],
+        "issued_date": null,
+        "legal_status": null,
+        "quality_status": "accepted",
+        "source_url": null,
+        "title": null,
+        "verification_status": "owner_attested_source_text_and_boundary_article_status_unverified",
+        "version_id": "source_original_unverified",
+        "acceptance_scope": "source_text_and_chunk_boundary_only",
+        "article_legal_status": "unverified",
+        "article_number": "19",
+        "article_title": "Số lượng nhà ở mà tổ chức, cá nhân nước ngoài được sở hữu tại",
+        "chunk_id": "housing_law_2023_article_19_1__clause_1",
+        "chunk_type": "clause_candidate",
+        "clause": "1",
+        "embedding_char_end": 417,
+        "embedding_char_start": 0,
+        "owner_attestation_id": "owner_confirmed_all_6398_remaining_chunks_2026-10-24",
+        "passage_count": 1,
+        "passage_index": 0,
+        "point": null,
+        "resolved_review_reason": null,
+        "review_reason": null,
+        "source_chunk_index": 3542,
+        "source_spans": [
+          {
+            "clean_char_end": 1628,
+            "clean_char_start": 1211,
+            "file_id": "file_c647b16e5570e74a",
+            "page_number": 16,
+            "page_number_basis": "pdf_physical"
+          }
+        ],
+        "source_unit_id": "housing_law_2023_article_19_1",
+        "text": "1. Tổ chức, cá nhân nước ngoài quy định tại điểm b và điểm c khoản 1 Điều 17\ncủa Luật này chỉ được mua, thuê mua, nhận tặng cho, nhận thừa kế và sở hữu\nkhông quá 30% số lượng căn hộ trong một tòa nhà chung cư, nếu là nhà ở riêng lẻ\nbao gồm nhà biệt thự, nhà ở liền kề thì trên một khu vực có quy mô về dân số\ntương đương một phường chỉ được mua, thuê mua, nhận tặng cho, nhận thừa kế và\nsở hữu không quá 250 căn nhà.\n",
+        "token_count": 137,
+        "vector_index": 3552,
+        "display_title": "Luật số 27/2023/QH15",
+        "source_files": [
+          {
+            "archive_entry_name": null,
+            "byte_size": 1369519,
+            "document_id": "housing_law_2023",
+            "file_id": "file_c647b16e5570e74a",
+            "original_filename": "luat nhà ơ(08-01-2024).pdf",
+            "page_count": 94,
+            "part_id": "file_c647b16e5570e74a",
+            "raw_relative_path": "data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf",
+            "read_method": "pdfplumber_or_vision_ocr",
+            "sha256": "c647b16e5570e74ade61f6fc23128f8d878a81d979753f95160579cb5a3fb907",
+            "source_kind": "extracted_directory_no_zip_present",
+            "source_relative_path": "Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf"
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": {
+    "retrieval": 3.7470608689982328
+  },
+  "retrieval_route": "conditional_reference",
+  "query_embedding_cache": "not_used",
+  "configuration": "B",
+  "search_query": "Khoản 1 Điều 19 giới hạn số lượng nhà ở của người nước ngoài ra sao?",
+  "coverage": {
+    "algorithm": "source_backed_reference_scope",
+    "hard_cap": null,
+    "ranking_pool_count": 1,
+    "selected_chunk_ids": [
+      "housing_law_2023_article_19_1__clause_1"
+    ],
+    "source_child_ids": [
+      "housing_law_2023_article_19_1__clause_1"
+    ],
+    "source_child_count": 1,
+    "selected_chunk_count": 1,
+    "missing_reference_pairs": [],
+    "semantic_completeness_guaranteed": false
+  },
+  "conditional_context": {
+    "reason": "missing_document",
+    "notice": "Có nhiều cách hiểu từ thông tin câu hỏi; các nguồn dưới đây là ứng viên cần xác nhận.",
+    "original_status": "needs_clarification",
+    "candidates": [
+      {
+        "document_id": "housing_law_2023",
+        "document_number": "27/2023/QH15",
+        "article_number": "19",
+        "clause": "1",
+        "version_id": "source_original_unverified"
+      }
+    ],
+    "not_a_definitive_resolution": true
+  }
+}

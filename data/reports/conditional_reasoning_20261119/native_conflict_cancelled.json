@@ -1,0 +1,9 @@
+{
+  "case": "conflict",
+  "policy": "v15",
+  "status": "cancelled_by_leader",
+  "reason": "Known failed prompt version; excessively long generation after >1108 tokens; no validated answer or exact usage reported",
+  "action": "Stopped only own isolated app-run-2914e4b36826 container; qwen server and web retained; slot checked idle",
+  "exit_code": 137,
+  "timestamp": "2026-11-19T20:37:40.860749+00:00"
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "benchmark50_20261110",
+  "title": "50 legal questions, source answers and live benchmark",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "50 source-linked questions, reproducible chunk/model benchmark and scored table",
+  "scope": [
+    "new development benchmark50",
+    "source-based reference answers",
+    "real B retrieval",
+    "local Qwen3.5 generation through existing gates",
+    "automatic scores and independent AI source review"
+  ],
+  "inputs": [
+    "accepted corpus legal_f64d025715f6b133",
+    "current local runtime"
+  ],
+  "expected_outputs": [
+    "50-question JSONL",
+    "source/answer review CSV",
+    "benchmark script",
+    "50-row results CSV/MD",
+    "logs summary QA"
+  ],
+  "acceptance_criteria": [
+    "50 distinct IDs/questions",
+    "reference quotes reconstruct from original pages",
+    "no gold to retrieval/generation",
+    "fresh B top20 then top5 generation",
+    "blocked questions have0generation",
+    "all50rows scored",
+    "metric denominators explicit",
+    "resume verifies snapshot hashes"
+  ],
+  "dependencies": [
+    "Docker Desktop",
+    "local GGUF and embedding cache"
+  ],
+  "allowed_tools": [
+    "local Python",
+    "Docker",
+    "Worker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "evaluation",
+    "scripts",
+    "tests",
+    "data/reports",
+    "data/review",
+    "md",
+    "checkpoints"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "data/reports/legal_benchmark_50_20261110_v1/benchmark_report.md",
+    "data/reports/legal_benchmark_50_20261110_v1/scores_50_with_ai_review.csv",
+    "data/reports/legal_benchmark_50_20261110_v1/scores_50_with_ai_review.md",
+    "data/reports/legal_benchmark_50_20261110_v1/scores_50.csv",
+    "data/reports/legal_benchmark_50_20261110_v1/summary.json",
+    "data/reports/legal_benchmark_50_20261110_v1/ai_review_summary.json",
+    "data/reports/legal_benchmark_50_20261110_v1/run_manifest.json",
+    "data/reports/legal_benchmark_50_20261110_v1/retrieval.jsonl",
+    "data/reports/legal_benchmark_50_20261110_v1/answers.jsonl",
+    "data/reports/legal_benchmark_50_20261110_v1/independent_ai_content_review.jsonl",
+    "data/reports/legal_benchmark_50_20261110_v1/qa_report.md",
+    "evaluation/legal_benchmark_50.jsonl",
+    "evaluation/legal_benchmark_50.md",
+    "scripts/run_benchmark_50.sh",
+    "evaluation/benchmark_legal_50.py",
+    "evaluation/merge_benchmark_50_review.py"
+  ],
+  "test_evidence": [
+    "35 tests passed.",
+    "Independent source QA passed for all 50 reference mappings.",
+    "All 50 answer and score records were checked.",
+    "Frozen input hashes remain unchanged.",
+    "35 local model requests completed.",
+    "All 50 AI review record hashes match their corresponding answers."
+  ],
+  "risks": [
+    "24 model responses failed exact quotation checks; 5 multi-source questions were blocked by conservative coverage rules.",
+    "Reference labels and AI content scores have not been approved by a human legal reviewer.",
+    "Current legal validity at article and clause level remains unverified."
+  ],
+  "last_update": "2026-11-10",
+  "progress_questions": 50,
+  "source_qa": "PASS 50 source-scoped mappings",
+  "retrieval_complete": 50,
+  "run_directory": "data/reports/legal_benchmark_50_20261110_v1",
+  "reference_dataset_sha256": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+  "model_requests": 35,
+  "director_decision": {
+    "decision": "APPROVE",
+    "scope": "source-based development benchmark and technical handoff",
+    "human_legal_acceptance": "NOT_VERIFIED"
+  }
+}

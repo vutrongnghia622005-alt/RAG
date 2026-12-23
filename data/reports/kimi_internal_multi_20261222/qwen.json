@@ -1,0 +1,47 @@
+{
+  "arm": "A",
+  "corpus_version": "legal_f64d025715f6b133",
+  "generation_requests": 1,
+  "timing": {
+    "first_ms": null,
+    "embed_ms": 0,
+    "retrieve_ms": 19.437577000644524,
+    "rerank_ms": 0,
+    "pack_ms": 481.16621900044265,
+    "llm_ms": 174044.97332699975,
+    "llm_calls": 1,
+    "verify_ms": 6.6943970014108345,
+    "input_tokens": 1059,
+    "output_tokens": 642,
+    "approved_ms": 174554.86962100258,
+    "ms": 174554.86962100258
+  },
+  "model": "legal-qwen35-4b-q4",
+  "status": "needs_human_review",
+  "reason": null,
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  "coverage_warning": null,
+  "answer_cache": "disabled",
+  "usage": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 642,
+    "total_tokens": 1701
+  },
+  "gate_status": "answerable",
+  "id": "multi_apartment_01",
+  "source_ids": [
+    "real_estate_law_2023_article_23_1__clause_5",
+    "real_estate_law_2023_article_25_1__clause_1",
+    "real_estate_law_2023_article_25_1__clause_3"
+  ],
+  "question_file_sha256": "2437474f3e11651bed59f5e6c655615fd5e6a6f0d62fa558c9d47f0865b87443"
+}

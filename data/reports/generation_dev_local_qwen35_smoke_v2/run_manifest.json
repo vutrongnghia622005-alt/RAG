@@ -1,0 +1,44 @@
+{
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "gold_sha256": "afe413c9b30d1be6dcc543395c0ccdc2926fc6f58fba36ffc686359855903179",
+  "retrieval_results_sha256": "45be2b59cce1ba81af93131840637200c2469baaadbe2d75dae078060573f777",
+  "generation_code_sha256": {
+    "src/generation/legal_answer.py": "2d39d7199bdb6e5ecf7be050e18344afefcc2a75ca71b87f1a20af4879ad156d",
+    "src/generation/qwen38_client.py": "3d201872fc9e34fe093c081e6f462f0ffe0ebb91d600ef52dbe099d7caa596e1",
+    "src/generation/legal_pipeline.py": "34c85d748c95f9edf2eb22efa406339c421d17195fe7f332d2c2693a6f843f45",
+    "evaluation/evaluate_legal_answers.py": "c88171ea5d44dfabee7abc24376048f7c62a313a393149fc41e9b61afecea574"
+  },
+  "runtime": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_repository": "unsloth/Qwen3.5-4B-GGUF",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "gguf_file": "models/Qwen3.5-4B-Q4_K_M.gguf",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_bytes": 2740937888,
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "server_image_id": "sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image": "legal-embeddinggemma2:cv02",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377",
+    "platform": "linux/amd64",
+    "context_tokens": 4096,
+    "output_tokens": 384,
+    "safety_tokens": 64,
+    "cpu_threads": 4,
+    "parallel": 1,
+    "thinking": false,
+    "network": "legal-rag-local",
+    "internal": true
+  },
+  "selected_question_ids": [
+    "legal_dev_001",
+    "legal_dev_013",
+    "legal_dev_012",
+    "legal_dev_037",
+    "legal_dev_057",
+    "legal_dev_052"
+  ],
+  "gold_used_for_gate": false,
+  "live": true
+}

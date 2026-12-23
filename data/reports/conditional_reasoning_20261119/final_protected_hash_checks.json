@@ -1,0 +1,26 @@
+{
+  "src/services/legal_service.py": {
+    "expected": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e",
+    "actual": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e"
+  },
+  "evaluation/legal_benchmark_50.jsonl": {
+    "expected": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3",
+    "actual": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3"
+  },
+  "data/processed/chunks_legal.jsonl": {
+    "expected": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+    "actual": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6"
+  },
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": {
+    "expected": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+    "actual": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1"
+  },
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy": {
+    "expected": "e283246f5028a97b96f69e9975502224288d17d8ab0918f08bb530dca401a4b9",
+    "actual": "e283246f5028a97b96f69e9975502224288d17d8ab0918f08bb530dca401a4b9"
+  },
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl": {
+    "expected": "b30c6207c3f8aeffaddb75fcaa52a7d23a51a018fd8181cc19016a794a2f23b5",
+    "actual": "b30c6207c3f8aeffaddb75fcaa52a7d23a51a018fd8181cc19016a794a2f23b5"
+  }
+}

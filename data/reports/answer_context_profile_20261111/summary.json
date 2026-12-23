@@ -1,0 +1,10 @@
+{
+  "samples": 52,
+  "measured_prompts": 37,
+  "original_tokens_total": 25297,
+  "compact_tokens_total": 16621,
+  "reduction_fraction": 0.3429655690398071,
+  "source_text_preserved_prompts": 37,
+  "generation_requests": 0,
+  "scope": "prompt size and text preservation only"
+}

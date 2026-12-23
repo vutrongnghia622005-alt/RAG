@@ -1,0 +1,135 @@
+{
+  "status": "REVIEWED_EVALUATION",
+  "gold": "evaluation/gold_questions_reviewed.jsonl",
+  "gold_sha256": "afe413c9b30d1be6dcc543395c0ccdc2926fc6f58fba36ffc686359855903179",
+  "corpus_version": "legal_f64d025715f6b133",
+  "split": "dev",
+  "selected_question_ids": [
+    "legal_dev_001",
+    "legal_dev_002",
+    "legal_dev_003",
+    "legal_dev_004",
+    "legal_dev_005",
+    "legal_dev_006",
+    "legal_dev_007",
+    "legal_dev_008",
+    "legal_dev_009",
+    "legal_dev_010",
+    "legal_dev_011",
+    "legal_dev_012",
+    "legal_dev_013",
+    "legal_dev_014",
+    "legal_dev_015",
+    "legal_dev_016",
+    "legal_dev_017",
+    "legal_dev_018",
+    "legal_dev_019",
+    "legal_dev_020",
+    "legal_dev_021",
+    "legal_dev_022",
+    "legal_dev_023",
+    "legal_dev_024",
+    "legal_dev_025",
+    "legal_dev_026",
+    "legal_dev_027",
+    "legal_dev_028",
+    "legal_dev_029",
+    "legal_dev_030",
+    "legal_dev_031",
+    "legal_dev_032",
+    "legal_dev_033",
+    "legal_dev_034",
+    "legal_dev_035",
+    "legal_dev_036",
+    "legal_dev_037",
+    "legal_dev_038",
+    "legal_dev_039",
+    "legal_dev_040",
+    "legal_dev_041",
+    "legal_dev_042",
+    "legal_dev_043",
+    "legal_dev_044",
+    "legal_dev_045",
+    "legal_dev_046",
+    "legal_dev_047",
+    "legal_dev_048",
+    "legal_dev_049",
+    "legal_dev_050",
+    "legal_dev_051",
+    "legal_dev_052",
+    "legal_dev_053",
+    "legal_dev_054",
+    "legal_dev_055",
+    "legal_dev_056",
+    "legal_dev_057",
+    "legal_dev_058",
+    "legal_dev_059",
+    "legal_dev_060"
+  ],
+  "unreviewed_labels": 0,
+  "configurations": {
+    "E": {
+      "questions": 60,
+      "answerable": 51,
+      "statuses": {
+        "ok": 55,
+        "temporal_verification_required": 5
+      },
+      "hit_at_5": 0.9607843137254902,
+      "recall_at_20": 0.9607843137254902,
+      "mrr_at_10": 0.7516339869281046,
+      "evidence_coverage_at_5": 0.9607843137254902,
+      "all_evidence_hit_at_5": 1,
+      "latency_median_seconds": 0.1361,
+      "latency_p95_seconds": 0.1858,
+      "stage_latency_seconds": {
+        "query_embedding": {
+          "median": 0.1151,
+          "p95": 0.1681,
+          "measured_questions": 55
+        },
+        "dense": {
+          "median": 0.0027,
+          "p95": 0.0208,
+          "measured_questions": 55
+        }
+      },
+      "source_validity": {
+        "valid_results": 777,
+        "total_results": 777,
+        "rate": 1.0
+      },
+      "errors": [
+        {
+          "question_id": "legal_dev_034",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "real_estate_law_2023_article_10_1__intro"
+          ],
+          "top5": [
+            "housing_law_2023_article_92_1__clause_1",
+            "real_estate_law_2023_article_15_1__intro",
+            "real_estate_law_2023_article_16_1__intro",
+            "real_estate_law_2023_article_12_1__intro",
+            "housing_law_2023_article_36_1__clause_1"
+          ]
+        },
+        {
+          "question_id": "legal_dev_048",
+          "reason": "missing_gold_top5",
+          "gold_chunk_ids": [
+            "decree_102_2024_appendix_article_1_6__article"
+          ],
+          "top5": [
+            "land_law_2024_article_121_1__intro",
+            "decree_102_2024_appendix_article_3_4__article",
+            "land_law_2024_article_227_1__clause_6",
+            "land_law_2024_article_121_1__clause_4",
+            "land_law_2024_article_121_1__clause_3"
+          ]
+        }
+      ]
+    }
+  },
+  "reranker_license": null
+}

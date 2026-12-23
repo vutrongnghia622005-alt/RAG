@@ -1,0 +1,22 @@
+{
+  "baseline_v9_seconds": 492.64170714300417,
+  "v11_rejected_seconds": 619.9242919899989,
+  "v12_uncached_seconds": 373.12566312499985,
+  "v12_generation_seconds": 371.85621644201456,
+  "saved_seconds_vs_v9": 119.51604401800432,
+  "speedup_percent_vs_v9": 24.26023665578748,
+  "v12_cached_seconds": 1.8401108800026122,
+  "v12_model_requests": 8,
+  "v12_synthesis_model_requests": 0,
+  "v11_input_tokens": 5323,
+  "v12_input_tokens": 2629,
+  "input_reduction_percent_vs_v11": 50.61055795603983,
+  "v11_output_tokens": 1790,
+  "v12_output_tokens": 1223,
+  "answer_output_token_budget": 9216,
+  "source_chunks": 9,
+  "clauses": 8,
+  "trial_count": 1,
+  "accuracy_scope": "Independent AI comparison with all8source clauses; not general legal/current-validity approval",
+  "timing_scope": "Single paired question; v9 full source content passed but lacked headings; not a stable production benchmark"
+}

@@ -1,0 +1,343 @@
+{
+  "task_id": "current_benchmark_50_20261119",
+  "reviewer": "/root/article_final_qa",
+  "reviewed_at_utc": "2026-11-19T14:51:18.587257+00:00",
+  "verdict": "PASS",
+  "scope": "Package-only verification; safe temporary extraction, content/hash comparison. No tests, inference, source edits or additional benchmark review.",
+  "archive": "checkpoints/current_benchmark_50_20261119.tar.gz",
+  "archive_bytes": 292827,
+  "archive_sha256": "c7bc5f7a4e7fd5e792c137f5d1a92ee2f17b0d1cc2d922daad013d87653c0bf1",
+  "manifest": "data/reports/current_benchmark_task_20261119/package_manifest.json",
+  "manifest_sha256": "b8d8960b281081addbc89f9a9dc934bd2bacd8366a6b2cdd09c5f71133cd2b69",
+  "members": 51,
+  "checks": {
+    "archive_sha256_matches_expected_and_sidecar": true,
+    "sidecar_filename_matches": true,
+    "archive_bytes_292827": true,
+    "member_count_51": true,
+    "unique_member_paths": true,
+    "exact_manifest_paths": true,
+    "safe_regular_members_only": true,
+    "all_contents_match_manifest_live_and_extraction": true,
+    "inside_outside_manifest_identical": true,
+    "qa_report_original_hash_preserved": true,
+    "packaged_task_approval_pending": true,
+    "both_original_and_corrected_reports_present": true,
+    "separate_v1_failure_evidence_present": true,
+    "no_full_user_audit_or_credential_paths": true
+  },
+  "errors": [],
+  "member_evidence": {
+    "evaluation/benchmark_current_50.py": {
+      "sha256": "5d5b68f8655c7da22ba7b07b2d65f1a68ed2ef1cc588d2f4ec9a89519ea1b3f3",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "tests/test_current_benchmark_50.py": {
+      "sha256": "0bb348f41c4091fbabb96d93a36c8584ba429f2fc28d49c4723d61c2ed272c42",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/baseline_hashes.json": {
+      "sha256": "a9875c0c9160d60267ffe3143486789d0fd74bbc2abd5a9bae8ff27fe23d1a4b",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/correct_report_timing.py": {
+      "sha256": "ec11ec0996e0d3c849ac2ecafe1d991eac1d5c6827470c845856b932a4a81d5f",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/generation_console.log": {
+      "sha256": "904ba93bf3ccdb55706baf812bcaeb315ed706c15553fae76e37d0920bc1a97f",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/generation_v2_console.log": {
+      "sha256": "64a48ded7f42774ba6d5257a7bfd767ae5ed5269117f927b52504cb828b96d49",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/model_restore.log": {
+      "sha256": "958f42455fe8ee954cda10ba3da53721ccec8ac386b3e870b50a381693fa2c92",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/model_restore_v2.log": {
+      "sha256": "156843407ba3e0e4341eaa3751f2cb7ab7a07720d29defef0d2e06a1945bb844",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/prefix_review_v2.md": {
+      "sha256": "64f4b59918cffa45fc9dccc1c472d556656c11e09390204006b3f2a61b99ecb7",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/qa.md": {
+      "sha256": "1720266df362b06b91af2af5ad26e5f70663ee484b351ef853a18375872b897d",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/report_v2_console.log": {
+      "sha256": "066d9e00a891604961c4020680ee98c292c7fe4ffba66a650a8900c54d0a161e",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/retrieval_console.log": {
+      "sha256": "084f24e7f417fdcd80e4e70b58c7da4880bb73cc44971714949ba596ca86ebde",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/retrieval_v2_console.log": {
+      "sha256": "98ac3b5d83e2ef33fc5f4312df161dc4550c8dbbf4c0c65c0d30ca630f856bba",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/runner_review_v1.md": {
+      "sha256": "293c514560bb7d47a7ec7039b87a0e668ed8b4b290ce20a6519c64a5bf8d89e4",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/runner_review_v2.md": {
+      "sha256": "8875645aba8145747d20cae215d84000d2d949081f9d259e4d8811bc6b99adc5",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/task.json": {
+      "sha256": "8e4cff4db7dd463d4539e9ee97f01b9bdbb29e8ca5b974c3ea454fb0711966b3",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/v1_orphan_server_tail.log": {
+      "sha256": "2edee544a344bb654bb66bfc8324e96139d811f49d8166424b273367afc6e85f",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/verification_hashes.json": {
+      "sha256": "7d4f105170ba03c900d076a974c2c5a57270dde7e215eaae8c80df565723b4ae",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/web_visibility.json": {
+      "sha256": "55a8bbffdcf9fe5453db88e6878e620c20b076b677ea46eeb0bfefc78d67c271",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/progress.json": {
+      "sha256": "d8731c808b72b3ffb64786b29108840b1528576ba5051ae78465f36d2a262fb6",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/request_attempts.jsonl": {
+      "sha256": "e03b23dcea4e51f073a30c95a6bbe25ee653717b1ad37472cf01b346f56f2940",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/request_attempts.sha256": {
+      "sha256": "8822963fc1fd0c1d97a7ba99e7cf82a2e6e0ddbe2bc42db1befa00169d44b6ab",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/retrieval.jsonl": {
+      "sha256": "68b0fb3c5b86195efad8c976b05ee488bfa5653f996abbcf73c70da640275960",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/retrieval.sha256": {
+      "sha256": "63f0caa9161ffa70f39d07e030d4e09c5b28617de15945aff7f2b5c2f4dba510",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/run_failure.json": {
+      "sha256": "79d28f0ca72f7a6b9b4bcf700dc33c98dd7b5027a9b51642713ee7722aa7b811",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/run_manifest.json": {
+      "sha256": "b16a96022fefc164d3b5b410c0b27edab975c265a43e761d45671a5e2320c47f",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v1/source_snapshot.tar.gz": {
+      "sha256": "6c86dff3c0b79b4f8cb166b76cc75586d442b208cdeb7201906ed437de48bca2",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/answers.jsonl": {
+      "sha256": "b674fc72a3de0df7414fd9c9b7bbf6789ac9a6e7dbc17f8942804b711c884fa0",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/answers.sha256": {
+      "sha256": "ab58a1947b84fbea4276e2cdcb298dd7b84ed1c80d461b39cf725039c0cc9fab",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/artifact_hashes.json": {
+      "sha256": "d5306f939a505359f9385057d660e578e6dedc77b15fe2331ead0b97e0d8c495",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/benchmark_report.md": {
+      "sha256": "5e1dfd58627c3300817db24cb02f7b05989f71527343940b124df2d1fcbf4972",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/case_notes.md": {
+      "sha256": "0b851995f25e1a1df368061461cfb164a78839b41888543423d987a4187e5169",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/generation_debug.jsonl": {
+      "sha256": "0f020241e3e9d2b63f32526075e3fa9024f120e5a7fd24f99285ffe71441796c",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/generation_debug.sha256": {
+      "sha256": "fba943dc9f8596816fe0f016e75f613d0f06a8a592aaec40d103f9348fbc5f0d",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/progress.json": {
+      "sha256": "d37a1a602dfbea0b4df502ed41fe100bd43625d2bf89a73c03bfdb389897ee1e",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/report_original/benchmark_report.md": {
+      "sha256": "ef2f5abb83f2e6a2395d16b9da979d11a2615ae6a4585863380995c4b7a353b5",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/report_original/scores_50.csv": {
+      "sha256": "a9bb79fef6dfbd5165b702c856954bde228c32e4aa351b5bea3d6417e4cc2cce",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/report_original/scores_50.md": {
+      "sha256": "ef2f5abb83f2e6a2395d16b9da979d11a2615ae6a4585863380995c4b7a353b5",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/report_original/summary.json": {
+      "sha256": "469bb42b57d001a4c7893839b3772fd88458f63f3b0bf30b0f9bb2d597fa2c4a",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/request_attempts.jsonl": {
+      "sha256": "c5b9d5e4d4127284f530ac2683ee1e3de9dd57ac918785e9861d721aeae9f35b",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/request_attempts.sha256": {
+      "sha256": "678eac2ed6a67b522f2205c0a5011b8467cd68949535996aba95b08657aabacf",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/retrieval.jsonl": {
+      "sha256": "4f92de780662a02228f9360deed4f97cacf91d7332824818c0670646abc1bd5f",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/retrieval.sha256": {
+      "sha256": "3817f4db5abde04f40790478fb908af3bca3d6d895668a9c4b7b59995d490773",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/run_context.json": {
+      "sha256": "9cce0b78f392f32de6963e58fcd06178e1b453c344c33d5fcbb50d7fc8ee00d7",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/run_manifest.json": {
+      "sha256": "98b4f1960c1be19ad10599d78667afa78348f58d7eda295b7433d6c7383cdc1e",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/scores_50.csv": {
+      "sha256": "7c0c17d57c79a725a5c8f81348396ef78049f3a74fb15a17425b8163ccd4f0e7",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/scores_50.md": {
+      "sha256": "5e1dfd58627c3300817db24cb02f7b05989f71527343940b124df2d1fcbf4972",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/source_snapshot.tar.gz": {
+      "sha256": "08566ca1970ae95df01d93c26bbb22da030c08cb450ce07abaf661645082dd5a",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/summary.json": {
+      "sha256": "97969f09eb029a15cb8a569bb89bc612333b7465ac9f72a2d73609fb5ae8cd92",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/legal_benchmark_50_20261119_current_v2/timing_correction.json": {
+      "sha256": "60f5442af5e80ffec724a622ad2b0ee5fb73e3c8b08bc8de8f1fc4087a0ac3a4",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    },
+    "data/reports/current_benchmark_task_20261119/package_manifest.json": {
+      "sha256": "b8d8960b281081addbc89f9a9dc934bd2bacd8366a6b2cdd09c5f71133cd2b69",
+      "manifest_match": true,
+      "live_match": true,
+      "extracted_match": true
+    }
+  },
+  "limits": [
+    "Targeted source/result snapshot; requires existing corpus/index/model/runtime.",
+    "Historical verification manifest describes its own reviewed snapshot; current package manifest tracks packaged administrative task status.",
+    "Packaged task APPROVAL_PENDING is deliberate. Final Director decision is outside archive and separate from integrity QA."
+  ]
+}

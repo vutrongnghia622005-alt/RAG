@@ -1,0 +1,12 @@
+{
+  "src/retrieval/legal_retriever.py": "cd267cb810a2122f907e5c3db02f09b49688792c06c5962ebe8ca870c06ef383",
+  "src/generation/legal_answer.py": "2a39308a26c3647e737476932965ed1eaf67c4cc25dcfa2b2e312d527737ea8a",
+  "src/generation/detailed_pipeline.py": "2a4a313a8d4cde92bd59ee6d493a8aef7d74b4847dcb7c9ced5ba29d0a2d1252",
+  "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+  "scripts/chat_legal.py": "7d572a80b31310e6e5df27961960d009084e19adb8adcf72adabc8bb27956c12",
+  "tests/test_retrieval_coverage.py": "20adb95a6803b750eab6e1dabe1370e52cdcbb6cc6098e94d1a70fccee203286",
+  "tests/test_article_scope.py": "399e6abd68fe661008ec9e9e9bc1243eb15c2fbb1d30c4f2b6395a1b8abaf90c",
+  "tests/test_local_generation.py": "42d821e4b2d020d8e3d93c8be6d6e6a94622193d355f7d372e3ce422d3a224d0",
+  "tests/test_terminal_chat.py": "ad7f949b7e49ad2fca5e58b3b46e0ecdace282cf2626543290700bab18ec8c62",
+  "md/README_LOCAL_RAG.md": "b459c523ab0ee900a071e2f56c9b3dc55cf5ca5c1002d5249b5a8402e948ae5f"
+}

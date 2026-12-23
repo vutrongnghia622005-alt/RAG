@@ -1,0 +1,27 @@
+{
+  "scope": "One real UI request; no mock answer",
+  "question": "Khoản 1 Điều 5 Luật Đất đai 31/2024/QH15 quy định gì? Cho tôi một câu giải thích ngắn gọn và trích dẫn nguồn cho khoản này.",
+  "status": "needs_human_review",
+  "requests": 0,
+  "model": "legal-qwen35-4b-q4",
+  "usage": {},
+  "elapsed_seconds": {
+    "exact_reference": 0.0013298070000473672,
+    "retrieval_initialization": 0.920769670000027,
+    "retrieval": 0.9466502000000219,
+    "context": 0.03776409300007799,
+    "answer_cache": 0.001759557000013956,
+    "generation": 0,
+    "generation_request_total": 0,
+    "answer_pipeline": 0.050427640999942014,
+    "total": 1.0821146010000575
+  },
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S1"
+    ]
+  }
+}

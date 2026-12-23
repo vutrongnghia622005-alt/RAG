@@ -1,0 +1,80 @@
+{
+  "cache_paths": [
+    ".cache/legal_answers/f1c9e1ab8836eeff9c6b3d14ee38737bccc14dd3545de3c5469aa6ffb98c9322.json"
+  ],
+  "part_count": 8,
+  "model_metrics": [
+    {
+      "request_id": "batch_1",
+      "input_tokens": 580,
+      "output_tokens": 306,
+      "cached_tokens": 0,
+      "prefill_ms": 21989.171,
+      "decode_ms": 60797.663,
+      "decode_tokens_per_second": 5.016640195528568
+    },
+    {
+      "request_id": "batch_2",
+      "input_tokens": 216,
+      "output_tokens": 69,
+      "cached_tokens": 0,
+      "prefill_ms": 7340.628,
+      "decode_ms": 12618.713,
+      "decode_tokens_per_second": 5.388822140578045
+    },
+    {
+      "request_id": "batch_3",
+      "input_tokens": 381,
+      "output_tokens": 221,
+      "cached_tokens": 0,
+      "prefill_ms": 15252.98,
+      "decode_ms": 49876.225,
+      "decode_tokens_per_second": 4.41091923055524
+    },
+    {
+      "request_id": "batch_4",
+      "input_tokens": 307,
+      "output_tokens": 123,
+      "cached_tokens": 0,
+      "prefill_ms": 14104.081,
+      "decode_ms": 23491.7,
+      "decode_tokens_per_second": 5.193323599398936
+    },
+    {
+      "request_id": "batch_5",
+      "input_tokens": 226,
+      "output_tokens": 79,
+      "cached_tokens": 0,
+      "prefill_ms": 8627.612,
+      "decode_ms": 16099.008,
+      "decode_tokens_per_second": 4.845019022290069
+    },
+    {
+      "request_id": "batch_6",
+      "input_tokens": 259,
+      "output_tokens": 109,
+      "cached_tokens": 0,
+      "prefill_ms": 10036.167,
+      "decode_ms": 20889.245,
+      "decode_tokens_per_second": 5.170124626332833
+    },
+    {
+      "request_id": "batch_7",
+      "input_tokens": 254,
+      "output_tokens": 103,
+      "cached_tokens": 0,
+      "prefill_ms": 9997.39,
+      "decode_ms": 22065.451,
+      "decode_tokens_per_second": 4.622611158049749
+    },
+    {
+      "request_id": "batch_8",
+      "input_tokens": 406,
+      "output_tokens": 213,
+      "cached_tokens": 0,
+      "prefill_ms": 20484.533,
+      "decode_ms": 58075.353,
+      "decode_tokens_per_second": 3.650429813142935
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "policy": "all_selected_sources_v17_isolated_assumptions",
+  "attempt": "20261213_local",
+  "prior_attempt": "legal_benchmark_50_20261126_local_v17",
+  "execution_change": "Temporary caffeinate -i -s for this process only; cannot prevent lid-close sleep",
+  "core_gold_or_model_changed": false,
+  "answer_cache": false,
+  "query_cache": false,
+  "gold_in_prompt_or_gate": false,
+  "paid_external_calls": 0,
+  "timing": "staged wall time; OS sleep events must still be checked before interpreting latency",
+  "started_generation_utc": "2026-12-13T09:32:19.057359+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "ABORTED_EVALUATION_INSTRUMENTATION_ERROR",
+  "reason": "TypeError list diagnostics unpacked as mapping before answerscheckpoint",
+  "completed_answer_records": 0,
+  "orphan_attempts": 1,
+  "model_response_observed": "finish stop,140completiontokens inserverlog; textnotpersisted byrunner",
+  "policy": "Do not resume or count as completed benchmark. Preserveoriginalsnapshot andstartv2afterevaluation-onlyfix."
+}

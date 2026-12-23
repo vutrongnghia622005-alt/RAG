@@ -1,0 +1,14 @@
+{
+  "src/retrieval/hybrid_retriever.py": "baa694fe3b6d5af72216f3136b56168a19b0b201f63b7aa268b98e2165433d6b",
+  "src/retrieval/legal_retriever.py": "77b226a80f8722d7b448beb72b17b841bca9b969bfaf424d6fe7f4dfbc79ad38",
+  "src/generation/legal_answer.py": "fc8b98977c6e22042969d4545af90f157c6de0a84f9ecd3af8918ba55d8689ce",
+  "src/generation/legal_pipeline.py": "9b88159fc86c3d139974350a3eb6c5c15b814c3b7db53db0902d5279ee150b92",
+  "src/generation/qwen38_client.py": "c79626501418cb97a48bdff0e2afa83adf17e121748e205e9659c599c94cfab8",
+  "src/generation/detailed_pipeline.py": "50209255db83cacf692a6fdfccc76b00f776e774f6c0457842a567720702aa3e",
+  "scripts/answer_legal_question.py": "8043cd856bbcd30ff7dbdbe41a17b4af66197347ea07ba61e74c0d5d7996092a",
+  "scripts/chat_legal.py": "397615def7f20211e08d1dbb3dfd4c780b06c7864b8252e0b94fd9478fc52b26",
+  "tests/test_retrieval_coverage.py": "2eda6ec92d7583d4498b03dc5c2847685b1fac6a420aeb2b391920c5c8ccff8c",
+  "tests/test_detailed_generation.py": "b05ce5c1b1cefda05534c11615fc8abec0b122453aa29183af8b807c6a8290ec",
+  "tests/test_terminal_chat.py": "862cb3a9b6a251dfbc9efa5f340701da5f4ea94a4c6dd5e331f1792a116774c1",
+  "md/README_LOCAL_RAG.md": "effd9bae192a4aae011c18b1ed883af8488a9e86766dcd2dc67d9e6198a8f14e"
+}

@@ -1,0 +1,8 @@
+{
+  "decision": "REVISE",
+  "actor": "root Director role",
+  "time": "2026-11-19T20:45:12.653449+00:00",
+  "reason": "Three repair cycles reached; native source isolation still fails despite technical checks. Change approach and split a bounded follow-up task instead of another prompt-only retry.",
+  "new_approach": "One full candidate source per model request, candidate-scoped question, deterministic paragraph assembly; reject foreign conditional headers or unsupported known document labels. Generic reasoning and retrieval gates unchanged.",
+  "authorization": "Existing user request to answer supported ambiguous and reasoning questions; local reversible implementation and local inference only."
+}

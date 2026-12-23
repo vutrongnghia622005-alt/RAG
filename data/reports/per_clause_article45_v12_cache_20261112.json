@@ -1,0 +1,729 @@
+{
+  "question_id": "per_clause_article45_v12_cache_20261112",
+  "question": "heo toàn bộ Điều 45 Luật Đất đai 31/2024/QH15, người sử dụng đất cần đáp ứng những điều kiện nào để chuyển nhượng, tặng cho, thế chấp hoặc góp vốn bằng quyền sử dụng đất? Hãy giải thích điều kiện chung, điều kiện bổ sung cho từng trường hợp và các trường hợp không được nhận chuyển nhượng, nhận tặng cho; nêu rõ ngoại lệ và căn cứ từng khoản.",
+  "status": "needs_human_review",
+  "gate_status": "answerable",
+  "reason": null,
+  "detailed": true,
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "evidence": [
+    {
+      "citation_id": "S1",
+      "chunk_id": "land_law_2024_article_45_1__intro",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": null,
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "article_intro",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 40,
+          "clean_char_start": 1022,
+          "clean_char_end": 1243
+        }
+      ],
+      "text": "Điều 45. Điều kiện thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê,\ncho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền\nsử dụng đất; nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất\n"
+    },
+    {
+      "citation_id": "S2",
+      "chunk_id": "land_law_2024_article_45_1__clause_1",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "1",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 40,
+          "clean_char_start": 1243,
+          "clean_char_end": 1960
+        },
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 41,
+          "clean_char_start": 0,
+          "clean_char_end": 495
+        }
+      ],
+      "text": "1. Người sử dụng đất được thực hiện các quyền chuyển đổi, chuyển nhượng,\ncho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn\nbằng quyền sử dụng đất khi có đủ các điều kiện sau đây:\na) Có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận quyền sở\nhữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng đất,\nquyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận quyền\nsử dụng đất, quyền sở hữu tài sản gắn liền với đất, trừ trường hợp thừa kế quyền sử\ndụng đất, chuyển đổi đất nông nghiệp khi dồn điền, đổi thửa, tặng cho quyền sử\ndụng đất cho Nhà nước, cộng đồng dân cư và trường hợp quy định tại khoản 7\nĐiều 124 và điểm a khoản 4 Điều 127 của Luật này;\nCÔNG BÁO/Số 363 + 364/Ngày 01-3-2024 43\nb) Đất không có tranh chấp hoặc tranh chấp đã được giải quyết bởi cơ quan\nnhà nước có thẩm quyền, bản án, quyết định của Tòa án, quyết định hoặc phán\nquyết của Trọng tài đã có hiệu lực pháp luật;\nc) Quyền sử dụng đất không bị kê biên, áp dụng biện pháp khác để bảo đảm thi\nhành án theo quy định của pháp luật thi hành án dân sự;\nd) Trong thời hạn sử dụng đất;\nđ) Quyền sử dụng đất không bị áp dụng biện pháp khẩn cấp tạm thời theo quy\nđịnh của pháp luật.\n"
+    },
+    {
+      "citation_id": "S3",
+      "chunk_id": "land_law_2024_article_45_1__clause_2",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "2",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 41,
+          "clean_char_start": 495,
+          "clean_char_end": 746
+        }
+      ],
+      "text": "2. Trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ\nthuật trong dự án bất động sản thì ngoài các điều kiện quy định tại khoản 1 Điều\nnày còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động\nsản, Luật Nhà ở.\n"
+    },
+    {
+      "citation_id": "S4",
+      "chunk_id": "land_law_2024_article_45_1__clause_3",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "3",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 41,
+          "clean_char_start": 746,
+          "clean_char_end": 1588
+        }
+      ],
+      "text": "3. Người sử dụng đất khi thực hiện các quyền chuyển đổi, chuyển nhượng, cho\nthuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng\nquyền sử dụng đất thì ngoài các điều kiện quy định tại khoản 1 Điều này còn phải\nđáp ứng các điều kiện theo các trường hợp sau đây:\na) Đối với trường hợp mua, bán tài sản gắn liền với đất, quyền thuê trong hợp\nđồng thuê đất được Nhà nước cho thuê thu tiền thuê đất hằng năm thì phải đáp ứng\nđiều kiện quy định tại Điều 46 của Luật này;\nb) Đối với trường hợp chuyển đổi quyền sử dụng đất nông nghiệp thì phải đáp\nứng điều kiện quy định tại Điều 47 của Luật này;\nc) Đối với trường hợp thực hiện quyền sử dụng đất của cá nhân là người dân\ntộc thiểu số được giao đất, cho thuê đất theo quy định tại khoản 3 Điều 16 của\nLuật này thì phải đáp ứng điều kiện quy định tại Điều 48 của Luật này.\n"
+    },
+    {
+      "citation_id": "S5",
+      "chunk_id": "land_law_2024_article_45_1__clause_4",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "4",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 41,
+          "clean_char_start": 1588,
+          "clean_char_end": 2076
+        },
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 42,
+          "clean_char_start": 0,
+          "clean_char_end": 40
+        }
+      ],
+      "text": "4. Trường hợp nhận thừa kế quyền sử dụng đất thì người nhận thừa kế được\nthực hiện quyền khi có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận\nquyền sở hữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng\nđất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận\nquyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc đủ điều kiện để cấp\nGiấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo\nquy định của Luật này.\n44 CÔNG BÁO/Số 363 + 364/Ngày 01-3-2024\n"
+    },
+    {
+      "citation_id": "S6",
+      "chunk_id": "land_law_2024_article_45_1__clause_5",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "5",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 42,
+          "clean_char_start": 40,
+          "clean_char_end": 341
+        }
+      ],
+      "text": "5. Trường hợp người sử dụng đất được chậm thực hiện nghĩa vụ tài chính hoặc\nđược ghi nợ nghĩa vụ tài chính thì phải thực hiện xong nghĩa vụ tài chính trước khi\nthực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, tặng cho\nquyền sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng đất.\n"
+    },
+    {
+      "citation_id": "S7",
+      "chunk_id": "land_law_2024_article_45_1__clause_6",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "6",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 42,
+          "clean_char_start": 341,
+          "clean_char_end": 725
+        }
+      ],
+      "text": "6. Tổ chức kinh tế được nhận chuyển nhượng quyền sử dụng đất nông nghiệp\nphải có phương án sử dụng đất nông nghiệp được Ủy ban nhân dân cấp huyện chấp\nthuận. Phương án sử dụng đất nông nghiệp phải có các nội dung chính sau đây:\na) Địa điểm, diện tích, mục đích sử dụng đất;\nb) Kế hoạch sản xuất, kinh doanh nông nghiệp;\nc) Vốn đầu tư;\nd) Thời hạn sử dụng đất;\nđ) Tiến độ sử dụng đất.\n"
+    },
+    {
+      "citation_id": "S8",
+      "chunk_id": "land_law_2024_article_45_1__clause_7",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "7",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 42,
+          "clean_char_start": 725,
+          "clean_char_end": 1120
+        }
+      ],
+      "text": "7. Cá nhân không trực tiếp sản xuất nông nghiệp nhận chuyển nhượng, nhận\ntặng cho quyền sử dụng đất trồng lúa quá hạn mức quy định tại Điều 176 của Luật\nnày thì phải thành lập tổ chức kinh tế và có phương án sử dụng đất trồng lúa bao\ngồm các nội dung theo quy định tại khoản 6 Điều này và được Ủy ban nhân dân\ncấp huyện phê duyệt, trừ trường hợp người nhận tặng cho là người thuộc hàng\nthừa kế.\n"
+    },
+    {
+      "citation_id": "S9",
+      "chunk_id": "land_law_2024_article_45_1__clause_8",
+      "document_id": "land_law_2024",
+      "document_number": "31/2024/QH15",
+      "title": "Luật số 31/2024/QH15",
+      "article": "45",
+      "clause": "8",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "land_law_2024_article_45_1",
+      "source_spans": [
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 42,
+          "clean_char_start": 1120,
+          "clean_char_end": 1724
+        },
+        {
+          "file_id": "file_2558044082ee7681",
+          "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+          "page": 43,
+          "clean_char_start": 0,
+          "clean_char_end": 289
+        }
+      ],
+      "text": "8. Các trường hợp không được nhận chuyển nhượng, nhận tặng cho quyền sử\ndụng đất quy định như sau:\na) Tổ chức kinh tế không được nhận chuyển nhượng quyền sử dụng đất rừng\nphòng hộ, đất rừng đặc dụng của cá nhân, trừ trường hợp được chuyển mục đích sử\ndụng đất theo quy hoạch, kế hoạch sử dụng đất đã được cơ quan có thẩm quyền\nphê duyệt;\nb) Cá nhân không sinh sống trong khu vực rừng phòng hộ, rừng đặc dụng thì\nkhông được nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất ở và đất khác\ntrong khu vực rừng phòng hộ, trong phân khu bảo vệ nghiêm ngặt, phân khu phục\nhồi sinh thái thuộc rừng đặc dụng đó;\nCÔNG BÁO/Số 363 + 364/Ngày 01-3-2024 45\nc) Tổ chức, cá nhân, cộng đồng dân cư, tổ chức tôn giáo, tổ chức tôn giáo trực\nthuộc, người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư\nnước ngoài mà pháp luật không cho phép nhận chuyển nhượng, nhận tặng cho\nquyền sử dụng đất.\n"
+    }
+  ],
+  "rejected": [],
+  "generation_requests": 0,
+  "semantic_support": "not_verified",
+  "answer_cache": "hit",
+  "elapsed_seconds": {
+    "exact_reference": 0.002321025007404387,
+    "retrieval_initialization": 1.363446784002008,
+    "retrieval": 1.3950741440057755,
+    "context": 0.22538861000793986,
+    "answer_cache": 0.005290047003654763,
+    "generation": 0,
+    "generation_request_total": 0,
+    "answer_pipeline": 0.3233955499890726,
+    "total": 1.8401108800026122
+  },
+  "coverage": {
+    "selected_result_count": 9,
+    "selected_chunk_ids": [
+      "land_law_2024_article_45_1__intro",
+      "land_law_2024_article_45_1__clause_1",
+      "land_law_2024_article_45_1__clause_2",
+      "land_law_2024_article_45_1__clause_3",
+      "land_law_2024_article_45_1__clause_4",
+      "land_law_2024_article_45_1__clause_5",
+      "land_law_2024_article_45_1__clause_6",
+      "land_law_2024_article_45_1__clause_7",
+      "land_law_2024_article_45_1__clause_8"
+    ],
+    "validated_chunk_ids": [
+      "land_law_2024_article_45_1__intro",
+      "land_law_2024_article_45_1__clause_1",
+      "land_law_2024_article_45_1__clause_2",
+      "land_law_2024_article_45_1__clause_3",
+      "land_law_2024_article_45_1__clause_4",
+      "land_law_2024_article_45_1__clause_5",
+      "land_law_2024_article_45_1__clause_6",
+      "land_law_2024_article_45_1__clause_7",
+      "land_law_2024_article_45_1__clause_8"
+    ],
+    "selected_chunk_count": 9,
+    "validated_chunk_count": 9,
+    "processed_chunk_ids": [
+      "land_law_2024_article_45_1__intro",
+      "land_law_2024_article_45_1__clause_1",
+      "land_law_2024_article_45_1__clause_2",
+      "land_law_2024_article_45_1__clause_3",
+      "land_law_2024_article_45_1__clause_4",
+      "land_law_2024_article_45_1__clause_5",
+      "land_law_2024_article_45_1__clause_6",
+      "land_law_2024_article_45_1__clause_7",
+      "land_law_2024_article_45_1__clause_8"
+    ],
+    "processed_excerpt_ids": [
+      "land_law_2024_article_45_1__clause_1@0:1213",
+      "land_law_2024_article_45_1__intro@0:221",
+      "land_law_2024_article_45_1__clause_2@0:251",
+      "land_law_2024_article_45_1__clause_3@0:842",
+      "land_law_2024_article_45_1__clause_4@0:529",
+      "land_law_2024_article_45_1__clause_5@0:301",
+      "land_law_2024_article_45_1__clause_6@0:384",
+      "land_law_2024_article_45_1__clause_7@0:395",
+      "land_law_2024_article_45_1__clause_8@0:894"
+    ],
+    "failed_excerpt_ids": [],
+    "processed_chunk_count": 9,
+    "failed_chunk_ids": [],
+    "planned_batch_count": 8,
+    "planned_excerpt_count": 9,
+    "processed_batch_count": 8,
+    "failed_batch_ids": [],
+    "unprocessed_chunk_ids": [],
+    "source_processing_complete": true,
+    "answer_complete": true,
+    "semantic_coverage": "not_verified",
+    "format_verified": true,
+    "processing_definition": "All planned excerpts received a structurally valid response; semantic coverage remains unverified.",
+    "required_ids": [
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "missing_requested_chunk_ids": [],
+    "cited_chunk_ids": [
+      "land_law_2024_article_45_1__clause_1",
+      "land_law_2024_article_45_1__clause_2",
+      "land_law_2024_article_45_1__clause_3",
+      "land_law_2024_article_45_1__clause_4",
+      "land_law_2024_article_45_1__clause_5",
+      "land_law_2024_article_45_1__clause_6",
+      "land_law_2024_article_45_1__clause_7",
+      "land_law_2024_article_45_1__clause_8"
+    ],
+    "uncited_chunk_ids": [
+      "land_law_2024_article_45_1__intro"
+    ]
+  },
+  "answer_scope": "retrieved_sources_only",
+  "coverage_verified": false,
+  "model": "legal-qwen35-4b-q4",
+  "output_token_budget": 2048,
+  "output_token_budget_max": 4096,
+  "timeout_seconds": 600.0,
+  "runtime": {
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377"
+  },
+  "index_manifest_sha256": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "retrieval_model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "batches": [
+    {
+      "batch_id": "batch_1",
+      "input_tokens": 580,
+      "requested_output_tokens": 2048,
+      "output_tokens": 2048,
+      "claim_count": 1,
+      "source_mapping_sha256": "9ea5ffd5dd447c33e0aa2b106493216fb13eaf420e45ea96811664bde11aa37d",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "47e0641e68779b7c64c50b748f1c9fa010c43043f9b8d5d527786fd8615e8b35",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "56dc83e58f5c1df9686f8cd89f3e32c0684e80e73c6ceeab8a6578960d40b56c",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_1@0:1213",
+          "citation_id": "S2",
+          "chunk_id": "land_law_2024_article_45_1__clause_1",
+          "char_start": 0,
+          "char_end": 1213
+        },
+        {
+          "excerpt_id": "land_law_2024_article_45_1__intro@0:221",
+          "citation_id": "S1",
+          "chunk_id": "land_law_2024_article_45_1__intro",
+          "char_start": 0,
+          "char_end": 221
+        }
+      ],
+      "used_citations": [
+        "S2"
+      ]
+    },
+    {
+      "batch_id": "batch_2",
+      "input_tokens": 216,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "a0e4f8a51029ecc07e908e8c5dae9f1e69d0b27343e4d52e81b507ae3c76711d",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "09536b67acf9018b3af5d876d43f852bc8140fdb36fb2cddd88ed58dbd8fb613",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "6fdb3b633ca9a671288e04a725921bf0326a245e4bd89fcc7af41210262bdb85",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_2@0:251",
+          "citation_id": "S3",
+          "chunk_id": "land_law_2024_article_45_1__clause_2",
+          "char_start": 0,
+          "char_end": 251
+        }
+      ],
+      "used_citations": [
+        "S3"
+      ]
+    },
+    {
+      "batch_id": "batch_3",
+      "input_tokens": 381,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "c9ded7533a4cadad594a673bb221eb16e87cf072b5efc5fe303c43fcc30057f9",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "abdafe0802c9b1eb4695dd330f8d91131c743dabd4b18fe460f40be112de22ab",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "4eca992b0d676b6ac9b1fbe1103347d1b604fbddc655329ebd2e7d8ab5322258",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_3@0:842",
+          "citation_id": "S4",
+          "chunk_id": "land_law_2024_article_45_1__clause_3",
+          "char_start": 0,
+          "char_end": 842
+        }
+      ],
+      "used_citations": [
+        "S4"
+      ]
+    },
+    {
+      "batch_id": "batch_4",
+      "input_tokens": 307,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "c3786beca61d5c8231323f46f46cccbe93e30f1a486f58120669bf4bb9a609e3",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "77c0ba2ff26cb41c81dc40b83634c97b18cdcafb87c2ffb260d4a517d7eca789",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "6e38d99ce5785eaa05c3c11e9eb5bbf9e6d2f72373a1c4bfc7950c19276a9c00",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_4@0:529",
+          "citation_id": "S5",
+          "chunk_id": "land_law_2024_article_45_1__clause_4",
+          "char_start": 0,
+          "char_end": 529
+        }
+      ],
+      "used_citations": [
+        "S5"
+      ]
+    },
+    {
+      "batch_id": "batch_5",
+      "input_tokens": 226,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "ccaa6f8cfcc2a069b8a6f69382099dc690bbca771fcc57d069eed50f3ca5c7ba",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "6cbd643c4d78f022f3ae574dd34cc98f986776e239f42207f36b362925d41192",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "a9417b692be121d750f56fb4e61cc15827ba1ca7f0eca5aabd39d0dac06c12c4",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_5@0:301",
+          "citation_id": "S6",
+          "chunk_id": "land_law_2024_article_45_1__clause_5",
+          "char_start": 0,
+          "char_end": 301
+        }
+      ],
+      "used_citations": [
+        "S6"
+      ]
+    },
+    {
+      "batch_id": "batch_6",
+      "input_tokens": 259,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "94616ac1bfb8a13f75f27be07e914448a52574e670a2aa9a264ceb09d1c4c265",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "6669b87a83185f2349bbfac707db133c4279aebdbddbc6e2931cd7f7177b11db",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "3fd180afd8152bf1e42b633ebdd690f747dfdfda29c78d5a2fc5a94499c2a97f",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_6@0:384",
+          "citation_id": "S7",
+          "chunk_id": "land_law_2024_article_45_1__clause_6",
+          "char_start": 0,
+          "char_end": 384
+        }
+      ],
+      "used_citations": [
+        "S7"
+      ]
+    },
+    {
+      "batch_id": "batch_7",
+      "input_tokens": 254,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "f64b331b40ff32cf00f7114cd96b664ec0eab4920a3d3fad922940f5eeaadee9",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "833429d9299df23f4c4edc01dcc085bf1d0b8e6a2f0f545ef5ecc9d61c2fd8a0",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "c0562348b0cfdbc0c8003fa39fa1262cacab5980c4b3930545f4919f4466a1d7",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_7@0:395",
+          "citation_id": "S8",
+          "chunk_id": "land_law_2024_article_45_1__clause_7",
+          "char_start": 0,
+          "char_end": 395
+        }
+      ],
+      "used_citations": [
+        "S8"
+      ]
+    },
+    {
+      "batch_id": "batch_8",
+      "input_tokens": 406,
+      "requested_output_tokens": 1024,
+      "output_tokens": 1024,
+      "claim_count": 1,
+      "source_mapping_sha256": "dc8b1aec76d81a5c8c559a0aee9a954bceba051d5179d92f5bf0b02c27212149",
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "1ee36bba20f000e8941109962442d0426f722b2bb3172007073147d95d23df95",
+      "response_schema_sha256": "992b865c07ac253f2e6e3c18019ccc46db2deaa96e89c416861c9a60ef6dcfd6",
+      "response_grammar_sha256": "fb836cbfb49f4491f4dee8e88b41b9cf4557d347302ce1bc1c6ecb23c03dafb4",
+      "excerpts": [
+        {
+          "excerpt_id": "land_law_2024_article_45_1__clause_8@0:894",
+          "citation_id": "S9",
+          "chunk_id": "land_law_2024_article_45_1__clause_8",
+          "char_start": 0,
+          "char_end": 894
+        }
+      ],
+      "used_citations": [
+        "S9"
+      ]
+    }
+  ],
+  "requested_output_token_budget": 2048,
+  "answer_groups": [],
+  "citation_origin": "assigned_from_requested_section",
+  "quote_origin": "source_anchor",
+  "answer_output_token_budget": 9216,
+  "input_tokens": 2629,
+  "context_sha256": "3c9b913f61bbc0e50ae01825565905f569801b59736d05a553e7b6bcdaa73a47",
+  "assembly": {
+    "strategy": "ordered_model_sections",
+    "section_count": 8,
+    "semantic_support": "not_verified",
+    "assembled_sha256": "e89cfd19a8f8e09ca3a215a2bca41e19b4ff4fcb2653569f0b54bbf2ed3577c3",
+    "source_mapping_sha256": "dc6d2f1e46fb94ec04784cba4cf5634d6bbb26f6a4b023946a7566dce64db343"
+  },
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "citation_origin": "assigned_from_requested_section",
+    "quote_origin": "source_anchor"
+  },
+  "presentation": "Bản giải thích chi tiết chờ duyệt nội dung",
+  "review_draft": "Khoản 1: Người sử dụng đất được thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất khi có đủ các điều kiện sau đây: a) Có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất, trừ trường hợp thừa kế quyền sử dụng đất, chuyển đổi đất nông nghiệp khi dồn điền, đổi thửa, tặng cho quyền sử dụng đất cho Nhà nước, cộng đồng dân cư và trường hợp quy định tại khoản 7 Điều 124 và điểm a khoản 4 Điều 127 của Luật này; b) Đất không có tranh chấp hoặc tranh chấp đã được giải quyết bởi cơ quan nhà nước có thẩm quyền, bản án, quyết định của Tòa án, quyết định hoặc phán quyết của Trọng tài đã có hiệu lực pháp luật; c) Quyền sử dụng đất không bị kê biên, áp dụng biện pháp khác để bảo đảm thi hành án theo quy định của pháp luật thi hành án dân sự; d) Trong thời hạn sử dụng đất; đ) Quyền sử dụng đất không bị áp dụng biện pháp khẩn cấp tạm thời theo quy định của pháp luật. [S2]\nKhoản 2: Trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản thì ngoài các điều kiện quy định tại khoản 1 Điều này còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động sản, Luật Nhà ở. [S3]\nKhoản 3: Người sử dụng đất khi thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất thì ngoài các điều kiện quy định tại khoản 1 Điều này còn phải đáp ứng các điều kiện theo các trường hợp sau đây: a) Đối với trường hợp mua, bán tài sản gắn liền với đất, quyền thuê trong hợp đồng thuê đất được Nhà nước cho thuê thu tiền thuê đất hằng năm thì phải đáp ứng điều kiện quy định tại Điều 46 của Luật này; b) Đối với trường hợp chuyển đổi quyền sử dụng đất nông nghiệp thì phải đáp ứng điều kiện quy định tại Điều 47 của Luật này; c) Đối với trường hợp thực hiện quyền sử dụng đất của cá nhân là người dân tộc thiểu số được giao đất, cho thuê đất theo quy định tại khoản 3 Điều 16 của Luật này thì phải đáp ứng điều kiện quy định tại Điều 48 của Luật này. [S4]\nKhoản 4: Trường hợp nhận thừa kế quyền sử dụng đất thì người nhận thừa kế được thực hiện quyền khi có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc đủ điều kiện để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo quy định của Luật này. [S5]\nKhoản 5: Trường hợp người sử dụng đất được chậm thực hiện nghĩa vụ tài chính hoặc được ghi nợ nghĩa vụ tài chính thì phải thực hiện xong nghĩa vụ tài chính trước khi thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, tặng cho quyền sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng đất. [S6]\nKhoản 6: Tổ chức kinh tế được nhận chuyển nhượng quyền sử dụng đất nông nghiệp phải có phương án sử dụng đất nông nghiệp được Ủy ban nhân dân cấp huyện chấp thuận; phương án sử dụng đất nông nghiệp phải có các nội dung chính sau đây: a) Địa điểm, diện tích, mục đích sử dụng đất; b) Kế hoạch sản xuất, kinh doanh nông nghiệp; c) Vốn đầu tư; d) Thời hạn sử dụng đất; đ) Tiến độ sử dụng đất. [S7]\nKhoản 7: Cá nhân không trực tiếp sản xuất nông nghiệp nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất trồng lúa quá hạn mức quy định tại Điều 176 của Luật này thì phải thành lập tổ chức kinh tế và có phương án sử dụng đất trồng lúa bao gồm các nội dung theo quy định tại khoản 6 Điều này và được Ủy ban nhân dân cấp huyện phê duyệt, trừ trường hợp người nhận tặng cho là người thuộc hàng thừa kế. [S8]\nKhoản 8: Các trường hợp không được nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất quy định như sau: a) Tổ chức kinh tế không được nhận chuyển nhượng quyền sử dụng đất rừng phòng hộ, đất rừng đặc dụng của cá nhân, trừ trường hợp được chuyển mục đích sử dụng đất theo quy hoạch, kế hoạch sử dụng đất đã được cơ quan có thẩm quyền phê duyệt; b) Cá nhân không sinh sống trong khu vực rừng phòng hộ, rừng đặc dụng thì không được nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất ở và đất khác trong khu vực rừng phòng hộ, trong phân khu bảo vệ nghiêm ngặt, phân khu phục hồi sinh thái thuộc rừng đặc dụng đó; c) Tổ chức, cá nhân, cộng đồng dân cư, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài mà pháp luật không cho phép nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất. [S9]",
+  "claims": [
+    {
+      "text": "Khoản 1: Người sử dụng đất được thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất khi có đủ các điều kiện sau đây: a) Có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất, trừ trường hợp thừa kế quyền sử dụng đất, chuyển đổi đất nông nghiệp khi dồn điền, đổi thửa, tặng cho quyền sử dụng đất cho Nhà nước, cộng đồng dân cư và trường hợp quy định tại khoản 7 Điều 124 và điểm a khoản 4 Điều 127 của Luật này; b) Đất không có tranh chấp hoặc tranh chấp đã được giải quyết bởi cơ quan nhà nước có thẩm quyền, bản án, quyết định của Tòa án, quyết định hoặc phán quyết của Trọng tài đã có hiệu lực pháp luật; c) Quyền sử dụng đất không bị kê biên, áp dụng biện pháp khác để bảo đảm thi hành án theo quy định của pháp luật thi hành án dân sự; d) Trong thời hạn sử dụng đất; đ) Quyền sử dụng đất không bị áp dụng biện pháp khẩn cấp tạm thời theo quy định của pháp luật.",
+      "sources": [
+        {
+          "citation_id": "S2",
+          "quote": "1. Người sử dụng đất được thực hiện"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 2: Trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản thì ngoài các điều kiện quy định tại khoản 1 Điều này còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động sản, Luật Nhà ở.",
+      "sources": [
+        {
+          "citation_id": "S3",
+          "quote": "2. Trường hợp chủ đầu tư chuyển nhượng"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 3: Người sử dụng đất khi thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn bằng quyền sử dụng đất thì ngoài các điều kiện quy định tại khoản 1 Điều này còn phải đáp ứng các điều kiện theo các trường hợp sau đây: a) Đối với trường hợp mua, bán tài sản gắn liền với đất, quyền thuê trong hợp đồng thuê đất được Nhà nước cho thuê thu tiền thuê đất hằng năm thì phải đáp ứng điều kiện quy định tại Điều 46 của Luật này; b) Đối với trường hợp chuyển đổi quyền sử dụng đất nông nghiệp thì phải đáp ứng điều kiện quy định tại Điều 47 của Luật này; c) Đối với trường hợp thực hiện quyền sử dụng đất của cá nhân là người dân tộc thiểu số được giao đất, cho thuê đất theo quy định tại khoản 3 Điều 16 của Luật này thì phải đáp ứng điều kiện quy định tại Điều 48 của Luật này.",
+      "sources": [
+        {
+          "citation_id": "S4",
+          "quote": "3. Người sử dụng đất khi thực hiện"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 4: Trường hợp nhận thừa kế quyền sử dụng đất thì người nhận thừa kế được thực hiện quyền khi có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc đủ điều kiện để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo quy định của Luật này.",
+      "sources": [
+        {
+          "citation_id": "S5",
+          "quote": "4. Trường hợp nhận thừa kế quyền sử"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 5: Trường hợp người sử dụng đất được chậm thực hiện nghĩa vụ tài chính hoặc được ghi nợ nghĩa vụ tài chính thì phải thực hiện xong nghĩa vụ tài chính trước khi thực hiện các quyền chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, tặng cho quyền sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng đất.",
+      "sources": [
+        {
+          "citation_id": "S6",
+          "quote": "5. Trường hợp người sử dụng đất được"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 6: Tổ chức kinh tế được nhận chuyển nhượng quyền sử dụng đất nông nghiệp phải có phương án sử dụng đất nông nghiệp được Ủy ban nhân dân cấp huyện chấp thuận; phương án sử dụng đất nông nghiệp phải có các nội dung chính sau đây: a) Địa điểm, diện tích, mục đích sử dụng đất; b) Kế hoạch sản xuất, kinh doanh nông nghiệp; c) Vốn đầu tư; d) Thời hạn sử dụng đất; đ) Tiến độ sử dụng đất.",
+      "sources": [
+        {
+          "citation_id": "S7",
+          "quote": "6. Tổ chức kinh tế được nhận chuyển"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 7: Cá nhân không trực tiếp sản xuất nông nghiệp nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất trồng lúa quá hạn mức quy định tại Điều 176 của Luật này thì phải thành lập tổ chức kinh tế và có phương án sử dụng đất trồng lúa bao gồm các nội dung theo quy định tại khoản 6 Điều này và được Ủy ban nhân dân cấp huyện phê duyệt, trừ trường hợp người nhận tặng cho là người thuộc hàng thừa kế.",
+      "sources": [
+        {
+          "citation_id": "S8",
+          "quote": "7. Cá nhân không trực tiếp sản xuất"
+        }
+      ]
+    },
+    {
+      "text": "Khoản 8: Các trường hợp không được nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất quy định như sau: a) Tổ chức kinh tế không được nhận chuyển nhượng quyền sử dụng đất rừng phòng hộ, đất rừng đặc dụng của cá nhân, trừ trường hợp được chuyển mục đích sử dụng đất theo quy hoạch, kế hoạch sử dụng đất đã được cơ quan có thẩm quyền phê duyệt; b) Cá nhân không sinh sống trong khu vực rừng phòng hộ, rừng đặc dụng thì không được nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất ở và đất khác trong khu vực rừng phòng hộ, trong phân khu bảo vệ nghiêm ngặt, phân khu phục hồi sinh thái thuộc rừng đặc dụng đó; c) Tổ chức, cá nhân, cộng đồng dân cư, tổ chức tôn giáo, tổ chức tôn giáo trực thuộc, người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài mà pháp luật không cho phép nhận chuyển nhượng, nhận tặng cho quyền sử dụng đất.",
+      "sources": [
+        {
+          "citation_id": "S9",
+          "quote": "8. Các trường hợp không được nhận chuyển"
+        }
+      ]
+    }
+  ],
+  "usage": {},
+  "retrieval_route": "exact_reference",
+  "query_embedding_cache": "not_used",
+  "retrieval_coverage": {
+    "hard_cap": null,
+    "ranking_pool_count": 9,
+    "algorithm": "all_filtered_explicit_references",
+    "seed_threshold": null,
+    "background_median_score": null,
+    "peak_score": null,
+    "score_spread": null,
+    "contrast_fraction": null,
+    "selection_warning": null,
+    "seed_chunk_ids": [
+      "land_law_2024_article_45_1__intro",
+      "land_law_2024_article_45_1__clause_1",
+      "land_law_2024_article_45_1__clause_2",
+      "land_law_2024_article_45_1__clause_3",
+      "land_law_2024_article_45_1__clause_4",
+      "land_law_2024_article_45_1__clause_5",
+      "land_law_2024_article_45_1__clause_6",
+      "land_law_2024_article_45_1__clause_7",
+      "land_law_2024_article_45_1__clause_8"
+    ],
+    "selected_articles": [
+      {
+        "document_id": "land_law_2024",
+        "version_id": "source_original_unverified",
+        "article_number": "45",
+        "source_unit_id": "land_law_2024_article_45_1"
+      }
+    ],
+    "selected_chunk_ids": [
+      "land_law_2024_article_45_1__intro",
+      "land_law_2024_article_45_1__clause_1",
+      "land_law_2024_article_45_1__clause_2",
+      "land_law_2024_article_45_1__clause_3",
+      "land_law_2024_article_45_1__clause_4",
+      "land_law_2024_article_45_1__clause_5",
+      "land_law_2024_article_45_1__clause_6",
+      "land_law_2024_article_45_1__clause_7",
+      "land_law_2024_article_45_1__clause_8"
+    ],
+    "expand_articles": true,
+    "semantic_completeness_guaranteed": false,
+    "selected_chunk_count": 9,
+    "selected_article_count": 1
+  }
+}

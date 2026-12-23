@@ -1,0 +1,8 @@
+{
+  "src/generation/detailed_pipeline.py": "4932f49c0a95bd41841f7e73fc0dd3cdd77ac4d687af494f7bb603081bc60e90",
+  "src/generation/qwen38_client.py": "8df8dac146b3ab270a7ac3c9c397b03bc2ee8d7f59beee9fe75ed79fd23c1fa7",
+  "scripts/chat_legal.py": "e524d87e931519de23fcce41c134fcf3a815a58931b2f36023014bcb36f0622e",
+  "tests/test_detailed_generation.py": "fc9a10efae5ff08ac2d0d7f9e6ea6a25d808a344dc954206045a4b576dbf0afd",
+  "tests/test_terminal_chat.py": "226b62a49d813e0228719d5e097c2d3e0266df492a75e2f57a78b577fa718473",
+  "md/README_LOCAL_RAG.md": "dbcdb6924f5f1d6a9f069b2dfa81d4962c190179729a9766b463b53ad5cfbd64"
+}

@@ -1,0 +1,50 @@
+{
+  "status": "DEVELOPMENT_CURRENT_PIPELINE_NOT_LEGAL_ACCEPTANCE",
+  "questions": 50,
+  "answerable_questions": 40,
+  "negative_questions": 10,
+  "model_requests": 35,
+  "answer_status_counts": {
+    "needs_human_review": 34,
+    "retrieval_only": 1,
+    "insufficient_evidence": 5,
+    "temporal_verification_required": 5,
+    "needs_clarification": 5
+  },
+  "selected_gold_recall_mean": 1.0,
+  "all_selected_gold_groups": 40,
+  "served_structural_drafts": 34,
+  "negative_behavior_pass": 10,
+  "mean_automatic_score_positive": 89.0,
+  "mean_automatic_score_all": 91.2,
+  "usage": {
+    "prompt_tokens": 12349,
+    "completion_tokens": 5812,
+    "total_tokens": 18161
+  },
+  "latency_seconds": {
+    "fresh_retrieval": {
+      "count": 50,
+      "p50": 0.0183,
+      "p95": 0.2713
+    },
+    "generation": {
+      "count": 35,
+      "p50": 29.0304,
+      "p95": 50.4169
+    },
+    "staged_total": {
+      "count": 50,
+      "p50": 21.0587,
+      "p95": 48.2568
+    }
+  },
+  "answer_cache": false,
+  "gold_used_for_gate_or_prompt": false,
+  "human_reviewed": 0,
+  "semantic_quality": "needs_independent_source_review",
+  "legal_validity": "unverified",
+  "generation_latency_definition": "generation_request_total wall time, including failed attempts and client health/validation; fallback to generation only if absent",
+  "reporting_errata": "Corrected post-report from immutable answers; original report files retained in report_original; no answer/score/model tuning",
+  "instrumentation_v1_orphan_requests_excluded": 1
+}

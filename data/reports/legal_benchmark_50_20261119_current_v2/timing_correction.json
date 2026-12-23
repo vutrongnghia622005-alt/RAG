@@ -1,0 +1,235 @@
+{
+  "reason": "Include failed generation request wall time, e.g. truncated outputs",
+  "answers_sha256_unchanged": "b674fc72a3de0df7414fd9c9b7bbf6789ac9a6e7dbc17f8942804b711c884fa0",
+  "original_report_sha256": {
+    "scores_50.csv": "a9bb79fef6dfbd5165b702c856954bde228c32e4aa351b5bea3d6417e4cc2cce",
+    "summary.json": "469bb42b57d001a4c7893839b3772fd88458f63f3b0bf30b0f9bb2d597fa2c4a",
+    "scores_50.md": "ef2f5abb83f2e6a2395d16b9da979d11a2615ae6a4585863380995c4b7a353b5",
+    "benchmark_report.md": "ef2f5abb83f2e6a2395d16b9da979d11a2615ae6a4585863380995c4b7a353b5"
+  },
+  "corrected_report_sha256": {
+    "scores_50.csv": "7c0c17d57c79a725a5c8f81348396ef78049f3a74fb15a17425b8163ccd4f0e7",
+    "summary.json": "97969f09eb029a15cb8a569bb89bc612333b7465ac9f72a2d73609fb5ae8cd92",
+    "scores_50.md": "5e1dfd58627c3300817db24cb02f7b05989f71527343940b124df2d1fcbf4972",
+    "benchmark_report.md": "5e1dfd58627c3300817db24cb02f7b05989f71527343940b124df2d1fcbf4972"
+  },
+  "differences": [
+    {
+      "question_id": "benchmark50_001",
+      "original": 39.4564,
+      "corrected": 39.4601,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_002",
+      "original": 46.3902,
+      "corrected": 46.3932,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_003",
+      "original": 0.0,
+      "corrected": 187.8759,
+      "status": "retrieval_only"
+    },
+    {
+      "question_id": "benchmark50_004",
+      "original": 16.0709,
+      "corrected": 16.0734,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_005",
+      "original": 15.1582,
+      "corrected": 15.1609,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_006",
+      "original": 20.5079,
+      "corrected": 20.5101,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_007",
+      "original": 29.0273,
+      "corrected": 29.0304,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_008",
+      "original": 38.0825,
+      "corrected": 38.0848,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_009",
+      "original": 29.1727,
+      "corrected": 29.1756,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_010",
+      "original": 17.2894,
+      "corrected": 17.2918,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_011",
+      "original": 17.6024,
+      "corrected": 17.6052,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_012",
+      "original": 38.8206,
+      "corrected": 38.8239,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_013",
+      "original": 14.9598,
+      "corrected": 14.9625,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_014",
+      "original": 27.8227,
+      "corrected": 27.8253,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_015",
+      "original": 34.611,
+      "corrected": 34.6133,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_016",
+      "original": 33.8283,
+      "corrected": 33.8311,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_017",
+      "original": 25.0203,
+      "corrected": 25.0237,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_018",
+      "original": 34.3662,
+      "corrected": 34.3687,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_019",
+      "original": 49.6049,
+      "corrected": 49.6072,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_020",
+      "original": 22.7446,
+      "corrected": 22.7474,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_021",
+      "original": 30.7,
+      "corrected": 30.7035,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_022",
+      "original": 16.4003,
+      "corrected": 16.4032,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_023",
+      "original": 43.954,
+      "corrected": 43.9562,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_024",
+      "original": 28.9517,
+      "corrected": 28.9542,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_025",
+      "original": 23.2108,
+      "corrected": 23.2136,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_026",
+      "original": 36.7911,
+      "corrected": 36.7934,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_027",
+      "original": 16.9755,
+      "corrected": 16.9783,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_028",
+      "original": 52.3036,
+      "corrected": 52.3061,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_029",
+      "original": 20.0788,
+      "corrected": 20.0814,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_030",
+      "original": 44.1291,
+      "corrected": 44.132,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_031",
+      "original": 29.4746,
+      "corrected": 29.4771,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_032",
+      "original": 17.0079,
+      "corrected": 17.0104,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_033",
+      "original": 44.8975,
+      "corrected": 44.9006,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_034",
+      "original": 27.3743,
+      "corrected": 27.377,
+      "status": "needs_human_review"
+    },
+    {
+      "question_id": "benchmark50_035",
+      "original": 21.4585,
+      "corrected": 21.4612,
+      "status": "needs_human_review"
+    }
+  ],
+  "generation_latency": {
+    "count": 35,
+    "p50": 29.0304,
+    "p95": 50.4169
+  },
+  "answers_source_gate_scores_unchanged": true,
+  "inference_requests_from_correction": 0
+}

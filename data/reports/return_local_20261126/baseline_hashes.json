@@ -1,0 +1,11 @@
+{
+  "scripts/local_rag.sh": "b0510924a03d225344a255e005e83b78ca6bd906dace7e04a4c2139dfd25fadc",
+  "compose.local-rag.yaml": "97f8d4fcf3a7f8774a473e945841ee76868b465f982626a82822afd5f33778bd",
+  "models/local_qwen35_manifest.json": "6ac9463806490de4277e8208596f91f4c6230dc7a46ba76bacc12d09c9539668",
+  "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+  "src/generation/detailed_pipeline.py": "6dd246eac8434b04839f3b979f6d862ad476fc1cd92c8eb01b4c08cdfaa103d3",
+  "src/services/legal_service.py": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e",
+  "src/retrieval/legal_retriever.py": "3b2efdf521ed35235f3b2018df2ee77a2a8730757d3c38d5c3063b63e8298106",
+  "data/processed/chunks_legal.jsonl": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1"
+}

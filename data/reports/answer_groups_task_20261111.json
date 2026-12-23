@@ -1,0 +1,102 @@
+{
+  "task_id": "answer_groups_20261111",
+  "title": "Honor explicit answer group headings and preserve legal scope",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Respond to Article29 question in requested three groups plus other-needs scope rather than flat list",
+  "scope": [
+    "compact-only explicit2/3group parsing",
+    "remove conflicting2shortclaim instruction only for grouped request",
+    "format validation on cached and fresh drafts",
+    "real samequestion content+format proof"
+  ],
+  "inputs": [
+    "actual flat Article29 draft",
+    "user requested3groups withsemicolonlabels"
+  ],
+  "expected_outputs": [
+    "minimal grouped prompt/checker/pipeline change",
+    "focusedtests",
+    "actual rerun and independentQA"
+  ],
+  "acceptance_criteria": [
+    "recognized groups parsed from question not hardcodedlaw",
+    "all requested heading labels once each and ordered on distinct lines",
+    "all Article29 rights and catchall legal limitation retained in actual sample",
+    "default noncompact API and ungrouped compact behavior unchanged",
+    "source/citation/token safety unchanged",
+    "oldflat draft cannothit orbe cached asformatcompliant"
+  ],
+  "dependencies": [
+    "existing source_quote decoder and localmodel"
+  ],
+  "allowed_tools": [
+    "Worker",
+    "QA",
+    "local Python",
+    "Docker"
+  ],
+  "allowed_paths": [
+    "src/generation/legal_answer.py",
+    "src/generation/legal_pipeline.py",
+    "scripts/chat_legal.py",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "checkpoints/answer_groups_before_20261111.tar.gz",
+    "data/reports/answer_groups_20261111.md",
+    "data/reports/answer_groups_hashes_20261111.json",
+    "data/reports/answer_groups_actual_20261111.json",
+    "data/reports/answer_groups_cache_20261111.json"
+  ],
+  "test_evidence": [
+    "IndependentQA82tests PASS;8hashes matchtestedfiles",
+    "Actualsamequestion:3orderedheadings+allrights+separatecatchall/sourcecontentPASS,48.3057s",
+    "Freshcachehit3.347906s,requests0,usage{},samegroupedanswer,no request_attempt",
+    "Oldflatcache/freshdraft rejected byformatcontract; defaultnoncompact/ungrouped contexts unchanged"
+  ],
+  "risks": [
+    "format validation is not semantic legal verification",
+    "small localmodel still requires content review"
+  ],
+  "last_update": "2026-11-11T19:53:47.266409+07:00",
+  "history": [
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "user formatting complaint,actualflatdraft,and before snapshot"
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root/Leader",
+      "at": "2026-11-11T19:53:47.266409+07:00",
+      "evidence": "focusedtests and stablecompact groupcontract"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "answer_speed_qa",
+      "at": "2026-11-11T19:53:47.266409+07:00",
+      "evidence": "82tests,8hashes,actualcontent+format+cache+reportPASS"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T19:53:47.266409+07:00",
+      "evidence": "independent handoff accepted"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T19:53:47.266409+07:00",
+      "decision": "APPROVE",
+      "scope": "explicit grouped-answer instruction adherence in compactmode",
+      "reason": "actual requested3groups and all Clause1Article29 content verified; no broader legalapproval"
+    }
+  ]
+}

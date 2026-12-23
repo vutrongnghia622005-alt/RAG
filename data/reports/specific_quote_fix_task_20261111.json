@@ -1,0 +1,98 @@
+{
+  "task_id": "specific_quote_fix_20261111",
+  "title": "Apply source-bound quote decoding to specific compact questions",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Repair exact Article29Clause1 terminal question rejected for invented/formatted quote",
+  "scope": [
+    "extend existing compact quote schema to specific questions",
+    "regression and actual same-question proof"
+  ],
+  "inputs": [
+    "local_e6bcbb6713e3 audit",
+    "existing source_quotes decoder"
+  ],
+  "expected_outputs": [
+    "minimal predicate change",
+    "updated focused tests",
+    "QA and real rerun"
+  ],
+  "acceptance_criteria": [
+    "specific compact context has source-bound short quote schema",
+    "default noncompact API and benchmark unchanged",
+    "source text and citation checks unchanged",
+    "new schema invalidates old specific cache key safely",
+    "actual samequestion serves quote-validated draft or remaining limitation explicitly recorded"
+  ],
+  "dependencies": [
+    "local model already running"
+  ],
+  "allowed_tools": [
+    "Worker",
+    "QA",
+    "local Python",
+    "Docker"
+  ],
+  "allowed_paths": [
+    "src/generation/legal_answer.py",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "checkpoints/specific_quote_fix_before_20261111.tar.gz",
+    "data/reports/specific_quote_fix_20261111.md",
+    "data/reports/specific_quote_fix_20261111.json",
+    "data/reports/specific_quote_fix_cache_20261111.json",
+    "data/reports/specific_quote_fix_hashes_20261111.json"
+  ],
+  "test_evidence": [
+    "Independent QA76tests PASS; snapshot diff one predicate; all5manifest hashes match",
+    "Actual same question18.8265s quotevalid and source-content PASS",
+    "FreshCLI cachehit1.482585s,0generation,usage{},no request_attempt event"
+  ],
+  "risks": [
+    "valid literal quotes do not prove paraphrase entailment",
+    "specific query caches may miss once because schema is now fingerprinted",
+    "Requested3-group presentation remains partial: model returns flat list",
+    "Finite source-content check does not prove general/current legal accuracy"
+  ],
+  "last_update": "2026-11-11T19:33:49.302702+07:00",
+  "history": [
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "actual failed audit and before snapshot"
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root/Leader",
+      "at": "2026-11-11T19:33:49.302702+07:00",
+      "evidence": "one-predicate fix and actual samequestion proof"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "answer_speed_qa",
+      "at": "2026-11-11T19:33:49.302702+07:00",
+      "evidence": "76tests,all5hashes,actualcontentPASS/cacheproof; formattingPARTIAL"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T19:33:49.302702+07:00",
+      "evidence": "independent handoff accepted"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T19:33:49.302702+07:00",
+      "decision": "APPROVE",
+      "scope": "specific quote rejection fix only",
+      "reason": "samequestion now serves source-supported draft; formatting limit disclosed"
+    }
+  ]
+}

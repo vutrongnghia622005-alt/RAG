@@ -1,0 +1,11 @@
+{
+  "baseline_entries": 13,
+  "planned_modified": [
+    "scripts/local_rag.sh",
+    "compose.local-rag.yaml",
+    "md/README_LOCAL_RAG.md"
+  ],
+  "protected_unchanged": 10,
+  "core_generation_retrieval_cli_unchanged": true,
+  "corpus_index_benchmark_gold_unchanged": true
+}

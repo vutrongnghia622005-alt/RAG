@@ -1,0 +1,76 @@
+{
+  "task_id": "zip_model_comparison_20261119",
+  "title": "Compare supplied ZIP with current legal RAG architecture",
+  "owner": "root + chunk_worker",
+  "priority": "normal",
+  "status": "DONE",
+  "goal": "Evidence-based architecture and model comparison",
+  "scope": [
+    "Read all archive source/config/data/reports; no execution of attached code",
+    "Compare corpus,retrieval,generation,verification,evaluation,deployment with currentworkspace",
+    "Separate measured evidence from simulated/unsupported results"
+  ],
+  "inputs": [
+    "/Users/vutrongnghia/Desktop/Group Project.zip",
+    "currentworkspace"
+  ],
+  "expected_outputs": [
+    "inventory",
+    "comparison.md",
+    "independent QA"
+  ],
+  "acceptance_criteria": [
+    "Every archivefile classified",
+    "Major claims traced to local file/line",
+    "No credentials exposed or remote requests",
+    "Conclusion separates architecture from modelranking and untestedlatency"
+  ],
+  "dependencies": [],
+  "allowed_tools": [
+    "Read-only Python/shell",
+    "Worker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "/tmp/group_project_zip_review_20261119",
+    "data/reports/zip_model_comparison_20261119"
+  ],
+  "attempt_count": 1,
+  "budget_limit": "No paid inference/no modelcalls",
+  "artifacts": [
+    "inventory.json",
+    "static_evidence.json",
+    "zip_worker_review.md",
+    "comparison.md",
+    "qa.md",
+    "reviewed_hashes.json",
+    "director_decision.json"
+  ],
+  "test_evidence": [
+    "All58textfiles read/parsed byworker; noattachedcodeexecution",
+    "ZIPNPY equalsindependentlyreconstructedmock12x1024,maxdiff0",
+    "30of30savedanswers exactlyreconstructedfromcache+fallbacktemplate",
+    "Currentcorpus6405chunks6415vectors; prior10codehashesallmatch"
+  ],
+  "risks": [
+    "Archive reports may be simulated; compare evidence carefully"
+  ],
+  "last_update": "2026-11-19T07:37:37.708467+00:00",
+  "status_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "at": "2026-11-19T07:37:37.708467+00:00"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/leader",
+      "at": "2026-11-19T07:37:37.708467+00:00"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/director",
+      "at": "2026-11-19T07:37:37.708467+00:00"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "question": "Khoản 2 Điều 45 Luật Đất đai 31/2024/QH15",
+  "same_retrieval_for_both": true,
+  "results": [
+    {
+      "question_id": "zip_f08bf66b58ec_primary",
+      "question": "Khoản 2 Điều 45 Luật Đất đai 31/2024/QH15",
+      "status": "answerable",
+      "gate_status": "answerable",
+      "reason": null,
+      "detailed": true,
+      "corpus_version": "legal_f64d025715f6b133",
+      "retrieval_configuration": "ZIP_VOYAGE_RRF_RERANK",
+      "evidence": [
+        {
+          "citation_id": "S1",
+          "chunk_id": "land_law_2024_article_45_1__clause_2",
+          "document_id": "land_law_2024",
+          "document_number": "31/2024/QH15",
+          "title": "Luật số 31/2024/QH15",
+          "article": "45",
+          "clause": "2",
+          "point": null,
+          "version_id": "source_original_unverified",
+          "article_legal_status": "unverified",
+          "chunk_type": "clause_candidate",
+          "source_unit_id": "land_law_2024_article_45_1",
+          "source_spans": [
+            {
+              "file_id": "file_2558044082ee7681",
+              "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+              "page": 41,
+              "clean_char_start": 495,
+              "clean_char_end": 746
+            }
+          ],
+          "text": "2. Trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ\nthuật trong dự án bất động sản thì ngoài các điều kiện quy định tại khoản 1 Điều\nnày còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động\nsản, Luật Nhà ở.\n"
+        }
+      ],
+      "rejected": [],
+      "generation_requests": 0,
+      "semantic_support": "not_verified",
+      "answer_cache": "disabled",
+      "elapsed_seconds": {
+        "exact_reference": 0.0006994249997660518,
+        "retrieval": 0.013582422048784792,
+        "answer_pipeline": 0.006287651020102203
+      },
+      "coverage": {
+        "selected_result_count": 1,
+        "selected_chunk_ids": [
+          "land_law_2024_article_45_1__clause_2"
+        ],
+        "validated_chunk_ids": [
+          "land_law_2024_article_45_1__clause_2"
+        ],
+        "selected_chunk_count": 1,
+        "validated_chunk_count": 1,
+        "processed_chunk_ids": [],
+        "processed_excerpt_ids": [],
+        "failed_excerpt_ids": [],
+        "processed_chunk_count": 0,
+        "failed_chunk_ids": [],
+        "planned_batch_count": 0,
+        "planned_excerpt_count": 0,
+        "processed_batch_count": 0,
+        "failed_batch_ids": [],
+        "unprocessed_chunk_ids": [
+          "land_law_2024_article_45_1__clause_2"
+        ],
+        "source_processing_complete": false,
+        "answer_complete": false,
+        "semantic_coverage": "not_verified",
+        "format_verified": false,
+        "processing_definition": "All planned excerpts received a structurally valid response; semantic coverage remains unverified."
+      },
+      "generation_provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "presentation": "Kết quả tra cứu",
+      "retrieval_models": {
+        "embedding": "voyage-context-4",
+        "reranker": "rerank-3",
+        "exact_references_bypass_remote_search": true,
+        "candidates": 25,
+        "whole_article_expansion": true
+      },
+      "role": "primary"
+    },
+    {
+      "question_id": "zip_f08bf66b58ec_secondary",
+      "question": "Khoản 2 Điều 45 Luật Đất đai 31/2024/QH15",
+      "status": "answerable",
+      "gate_status": "answerable",
+      "reason": null,
+      "detailed": true,
+      "corpus_version": "legal_f64d025715f6b133",
+      "retrieval_configuration": "ZIP_VOYAGE_RRF_RERANK",
+      "evidence": [
+        {
+          "citation_id": "S1",
+          "chunk_id": "land_law_2024_article_45_1__clause_2",
+          "document_id": "land_law_2024",
+          "document_number": "31/2024/QH15",
+          "title": "Luật số 31/2024/QH15",
+          "article": "45",
+          "clause": "2",
+          "point": null,
+          "version_id": "source_original_unverified",
+          "article_legal_status": "unverified",
+          "chunk_type": "clause_candidate",
+          "source_unit_id": "land_law_2024_article_45_1",
+          "source_spans": [
+            {
+              "file_id": "file_2558044082ee7681",
+              "source_file": "data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf",
+              "page": 41,
+              "clean_char_start": 495,
+              "clean_char_end": 746
+            }
+          ],
+          "text": "2. Trường hợp chủ đầu tư chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ\nthuật trong dự án bất động sản thì ngoài các điều kiện quy định tại khoản 1 Điều\nnày còn phải đáp ứng điều kiện khác theo quy định của Luật Kinh doanh bất động\nsản, Luật Nhà ở.\n"
+        }
+      ],
+      "rejected": [],
+      "generation_requests": 0,
+      "semantic_support": "not_verified",
+      "answer_cache": "disabled",
+      "elapsed_seconds": {
+        "exact_reference": 0.0006994249997660518,
+        "retrieval": 0.013582422048784792,
+        "answer_pipeline": 0.0050594230415299535
+      },
+      "coverage": {
+        "selected_result_count": 1,
+        "selected_chunk_ids": [
+          "land_law_2024_article_45_1__clause_2"
+        ],
+        "validated_chunk_ids": [
+          "land_law_2024_article_45_1__clause_2"
+        ],
+        "selected_chunk_count": 1,
+        "validated_chunk_count": 1,
+        "processed_chunk_ids": [],
+        "processed_excerpt_ids": [],
+        "failed_excerpt_ids": [],
+        "processed_chunk_count": 0,
+        "failed_chunk_ids": [],
+        "planned_batch_count": 0,
+        "planned_excerpt_count": 0,
+        "processed_batch_count": 0,
+        "failed_batch_ids": [],
+        "unprocessed_chunk_ids": [
+          "land_law_2024_article_45_1__clause_2"
+        ],
+        "source_processing_complete": false,
+        "answer_complete": false,
+        "semantic_coverage": "not_verified",
+        "format_verified": false,
+        "processing_definition": "All planned excerpts received a structurally valid response; semantic coverage remains unverified."
+      },
+      "generation_provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "presentation": "Kết quả tra cứu",
+      "retrieval_models": {
+        "embedding": "voyage-context-4",
+        "reranker": "rerank-3",
+        "exact_references_bypass_remote_search": true,
+        "candidates": 25,
+        "whole_article_expansion": true
+      },
+      "role": "secondary"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "verdict": "PASS prefix measurement/source-trace integrity only; sampled content defects and stale future comparison prose retained",
+  "questions": 17,
+  "physical_requests": 17,
+  "statuses": {
+    "needs_human_review": 16,
+    "retrieval_only": 1
+  },
+  "raw_finish_reasons": {
+    "stop": 16,
+    "length": 1
+  },
+  "failures": {
+    "response_incomplete": 1
+  },
+  "usage": {
+    "prompt_tokens": 7574,
+    "completion_tokens": 3738,
+    "total_tokens": 11312
+  },
+  "unknown_usage_requests": 0,
+  "timeouts": 0,
+  "reconstructed_contexts": 17,
+  "structurally_checked_claims": 23,
+  "exact_quote_references": 38,
+  "server_cached_prompt_tokens": 4030,
+  "requests_with_server_cached_prompt_tokens": 14,
+  "request_wall_seconds_median_prefix": 36.59285448800006,
+  "q003_request_wall_seconds": 208.14308992299993,
+  "q003_unavailable_success_only_generation_seconds": null,
+  "freeze_hashes_verified": 22,
+  "freeze_matches_20261120_awake_v2": true,
+  "stale_helper_policy_changed_wording": true,
+  "counter": "Saved actual input counts injected offline; compared to raw prompt usage, not independently retokenized. No endpoint calls.",
+  "capture": {
+    "answers": {
+      "full_checkpoint_sha256": "737bb549e9fbc5437b5a69282bbff269e16657f498948850b82cfe51d9359caa",
+      "full_checkpoint_bytes": 107306,
+      "full_checkpoint_rows": 18,
+      "prefix_sha256": "8e89b60302837130a90fa1d6e8e58c6c26d4a6daa655c60b201b5259be78f60c",
+      "prefix_bytes": 98788,
+      "prefix_rows": 17
+    },
+    "generation_debug": {
+      "full_checkpoint_sha256": "d48a066e733699a51d971aab97985eee1f002798ae88f839873393d1f4a5384b",
+      "full_checkpoint_bytes": 48904,
+      "full_checkpoint_rows": 18,
+      "prefix_sha256": "b3d6784d0a0df3b329bea5f732c009967f954ae2cb6ad94ac5e440a0c80d93ce",
+      "prefix_bytes": 44082,
+      "prefix_rows": 17
+    },
+    "request_attempts": {
+      "full_checkpoint_sha256": "7e9642b86822abbff9179691ae801c395b2ff85354990da519b3f860380af635",
+      "full_checkpoint_bytes": 13528,
+      "full_checkpoint_rows": 19,
+      "prefix_sha256": "24840d6871fd7d28f209446c9016f999dbf8260d67a82a17775017bda475e3c1",
+      "prefix_bytes": 12104,
+      "prefix_rows": 17
+    },
+    "retrieval": {
+      "full_checkpoint_sha256": "4955f0adcdb1a17299d5313cd22c4f71bba600356e3e2aa894fee286d7af3146",
+      "full_checkpoint_bytes": 239045,
+      "full_checkpoint_rows": 50,
+      "prefix_sha256": "e11c25d44e2be92313992eb0308a8d51b18fbad7fe05733d9a1486c68739a90c",
+      "prefix_bytes": 76198,
+      "prefix_rows": 17
+    }
+  },
+  "snapshot_storage": "Captured byte snapshots held in memory before analysis; exact prefix byte hashes/counts recorded for later comparison against append-only files. No copied answer/debug files written.",
+  "qa_report_sha256": "0a03e2305bb6206585a8ea725217d4163ed16e24b97b9c27702640150bf3210d"
+}

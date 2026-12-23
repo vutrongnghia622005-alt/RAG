@@ -1,0 +1,255 @@
+﻿question_id,question,current_gold_chunk_ids,current_gold_text,candidate_clause_ids,candidate_clause_texts,source_paths_pages,reviewer_decision,corrected_gold_chunk_ids,reviewer_note
+legal_dev_028,Không có giấy tờ rõ ràng thì xác định loại đất dựa vào đâu?,land_law_2024_article_10_1__intro,"Điều 10. Xác định loại đất
+","land_law_2024_article_10_1__clause_1, land_law_2024_article_10_1__clause_2","land_law_2024_article_10_1__clause_1: 1. Việc xác định loại đất dựa trên một trong các căn cứ sau đây:
+a) Giấy chứng nhận quyền sử dụng đất; Giấy chứng nhận quyền sở hữu nhà ở
+và quyền sử dụng đất ở; Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở
+và tài sản khác gắn liền với đất; Giấy chứng nhận quyền sử dụng đất, quyền sở hữu
+tài sản gắn liền với đất;
+b) Giấy tờ về quyền sử dụng đất quy định tại Điều 137 của Luật này đối với
+trường hợp chưa được cấp giấy chứng nhận quy định tại điểm a khoản này;
+c) Quyết định giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất
+của cơ quan nhà nước có thẩm quyền đối với trường hợp chưa được cấp giấy
+chứng nhận quy định tại điểm a khoản này.
+
+---
+land_law_2024_article_10_1__clause_2: 2. Đối với trường hợp không có giấy tờ quy định tại khoản 1 Điều này và
+trường hợp loại đất xác định trên giấy tờ đã cấp khác với phân loại đất theo quy
+định của Luật này hoặc khác với hiện trạng sử dụng đất thì việc xác định loại đất
+thực hiện theo quy định của Chính phủ.
+",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=11,,,
+legal_dev_029,Nhà nước phải làm gì cho người đang sử dụng đất?,land_law_2024_article_15_1__intro,"Điều 15. Trách nhiệm của Nhà nước đối với người sử dụng đất
+","land_law_2024_article_15_1__clause_1, land_law_2024_article_15_1__clause_2, land_law_2024_article_15_1__clause_3, land_law_2024_article_15_1__clause_4, land_law_2024_article_15_1__clause_5","land_law_2024_article_15_1__clause_1: 1. Có chính sách tạo điều kiện cho người trực tiếp sản xuất nông nghiệp không
+có đất sản xuất do quá trình chuyển đổi cơ cấu sử dụng đất và chuyển đổi cơ cấu
+kinh tế được đào tạo nghề, chuyển đổi nghề và tìm kiếm việc làm.
+
+---
+land_law_2024_article_15_1__clause_2: 2. Cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền
+với đất cho người sử dụng đất khi có đủ điều kiện theo quy định của pháp luật
+về đất đai.
+
+---
+land_law_2024_article_15_1__clause_3: 3. Thực hiện bồi thường, hỗ trợ, tái định cư theo quy định của pháp luật cho
+người có đất thu hồi khi Nhà nước thu hồi đất vì mục đích quốc phòng, an ninh;
+phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng.
+
+---
+land_law_2024_article_15_1__clause_4: 4. Tuyên truyền, phổ biến, hướng dẫn, trợ giúp pháp lý theo quy định của pháp
+luật cho người sử dụng đất trong việc thực hiện chính sách, pháp luật, thủ tục hành
+chính về đất đai, khai thác thông tin trong cơ sở dữ liệu quốc gia về đất đai.
+
+---
+land_law_2024_article_15_1__clause_5: 5. Giải quyết tranh chấp đất đai; giải quyết khiếu nại, tố cáo về đất đai.
+",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=14,,,
+legal_dev_030,Người có đất được Nhà nước bảo đảm những gì?,land_law_2024_article_17_1__intro,"Điều 17. Bảo đảm của Nhà nước đối với người sử dụng đất
+","land_law_2024_article_17_1__clause_1, land_law_2024_article_17_1__clause_2","land_law_2024_article_17_1__clause_1: 1. Nhà nước bảo hộ quyền sử dụng đất và tài sản gắn liền với đất hợp pháp của
+người sử dụng đất.
+
+---
+land_law_2024_article_17_1__clause_2: 2. Nhà nước không thừa nhận việc đòi lại đất đã được giao theo quy định của
+Nhà nước cho người khác sử dụng trong quá trình thực hiện chính sách đất đai của
+Nhà nước Việt Nam dân chủ cộng hòa, Chính phủ Cách mạng lâm thời Cộng hòa
+miền Nam Việt Nam và Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam.
+",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=16,,,
+legal_dev_031,Làm sao được công nhận là chủ sở hữu nhà?,housing_law_2023_article_9_1__intro,"Điều 9. Công nhận quyền sở hữu nhà ở
+","housing_law_2023_article_9_1__clause_1, housing_law_2023_article_9_1__clause_2, housing_law_2023_article_9_1__clause_3, housing_law_2023_article_9_1__clause_4","housing_law_2023_article_9_1__clause_1: 1. Tổ chức, cá nhân có đủ điều kiện và có nhà ở hợp pháp quy định tại Điều 8
+của Luật này được cơ quan nhà nước có thẩm quyền công nhận quyền sở hữu nhà
+ở thông qua việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và
+tài sản khác gắn liền với đất (sau đây gọi chung là Giấy chứng nhận), trừ trường
+hợp nhà ở thuộc tài sản công.
+Nhà ở được ghi nhận quyền sở hữu trong Giấy chứng nhận phải là nhà ở có
+sẵn. Trình tự, thủ tục cấp Giấy chứng nhận cho chủ sở hữu nhà ở được thực hiện
+theo quy định của pháp luật về đất đai.
+
+---
+housing_law_2023_article_9_1__clause_2: 2. Trường hợp mua bán nhà ở có thời hạn theo quy định tại khoản 1 Điều 165
+của Luật này thì bên mua nhà ở được cấp Giấy chứng nhận trong thời hạn sở hữu
+theo thỏa thuận; khi hết thời hạn sở hữu nhà ở thì quyền sở hữu nhà ở được chuyển
+lại cho chủ sở hữu đã bán nhà ở theo thỏa thuận trong hợp đồng; trường hợp khi
+hết thời hạn sở hữu mà bên bán không nhận lại nhà ở thì giải quyết theo quy định
+tại Điều 166 của Luật này và quy định khác của pháp luật có liên quan.
+
+---
+housing_law_2023_article_9_1__clause_3: 3. Cơ quan có thẩm quyền cấp Giấy chứng nhận phải ghi rõ trong Giấy chứng
+nhận loại nhà ở, cấp nhà ở theo quy định của Luật này và pháp luật về xây dựng;
+trường hợp nhà ở là căn hộ chung cư thì phải ghi rõ diện tích sàn xây dựng và diện
+tích sử dụng căn hộ; trường hợp nhà ở được xây dựng theo dự án thì phải ghi đúng
+tên dự án đầu tư xây dựng nhà ở đã được cơ quan có thẩm quyền chấp thuận hoặc
+quyết định chủ trương đầu tư.
+
+---
+housing_law_2023_article_9_1__clause_4: 4. Đối với nhà ở được đầu tư xây dựng theo dự án để bán, cho thuê mua thì
+không cấp Giấy chứng nhận cho chủ đầu tư dự án đầu tư xây dựng nhà ở mà cấp
+Giấy chứng nhận cho người mua, thuê mua nhà ở, trừ trường hợp chủ đầu tư dự án
+đầu tư xây dựng nhà ở có nhu cầu cấp Giấy chứng nhận đối với nhà ở chưa bán,
+chưa cho thuê mua; trường hợp chủ đầu tư dự án đầu tư xây dựng nhà ở để cho
+thuê thì được cấp Giấy chứng nhận đối với nhà ở đó.
+",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=9,,,
+legal_dev_032,Nhà ở nào thuộc tài sản công?,housing_law_2023_article_13_1__intro,"Điều 13. Nhà ở thuộc tài sản công
+","housing_law_2023_article_13_1__clause_1, housing_law_2023_article_13_1__clause_2","housing_law_2023_article_13_1__clause_1: 1. Nhà ở thuộc tài sản công bao gồm:
+a) Nhà ở công vụ bao gồm nhà ở công vụ của trung ương và nhà ở công vụ của
+địa phương theo quy định của pháp luật về nhà ở;
+CÔNG BÁO/Số 37 + 38/Ngày 08-01-2024 15
+b) Nhà ở phục vụ tái định cư do Nhà nước đầu tư xây dựng hoặc mua nhà ở
+thương mại để bố trí tái định cư theo quy định của pháp luật về nhà ở nhưng chưa
+bố trí tái định cư;
+c) Nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân do Nhà nước đầu tư
+xây dựng để bố trí cho đối tượng được hưởng chính sách nhà ở xã hội theo quy
+định của pháp luật về nhà ở;
+d) Nhà ở không thuộc trường hợp quy định tại các điểm a, b và c khoản này
+được đầu tư xây dựng bằng vốn ngân sách nhà nước hoặc có nguồn gốc từ vốn
+ngân sách nhà nước hoặc được xác lập sở hữu toàn dân theo quy định của pháp
+luật trong các thời kỳ và đang cho hộ gia đình, cá nhân thuê theo quy định của
+pháp luật về nhà ở;
+đ) Nhà ở của chủ sở hữu 
+---
+housing_law_2023_article_13_1__clause_2: 2. Việc phát triển, quản lý, sử dụng nhà ở thuộc tài sản công được thực hiện
+theo quy định của Luật này; trường hợp Luật này không quy định thì thực hiện
+theo quy định của Luật Quản lý, sử dụng tài sản công.
+","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=12
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=13",,,
+legal_dev_033,Chiến lược phát triển nhà ở quốc gia dựa trên những căn cứ nào?,housing_law_2023_article_23_1__intro,"Điều 23. Căn cứ xây dựng Chiến lược phát triển nhà ở quốc gia
+","housing_law_2023_article_23_1__clause_1, housing_law_2023_article_23_1__clause_2, housing_law_2023_article_23_1__clause_3, housing_law_2023_article_23_1__clause_4","housing_law_2023_article_23_1__clause_1: 1. Chiến lược phát triển kinh tế - xã hội của đất nước; quy hoạch tổng thể
+quốc gia.
+
+---
+housing_law_2023_article_23_1__clause_2: 2. Điều kiện phát triển kinh tế - xã hội của đất nước.
+
+---
+housing_law_2023_article_23_1__clause_3: 3. Kết quả thực hiện Chiến lược phát triển nhà ở quốc gia kỳ trước; hiện trạng
+nhà ở.
+
+---
+housing_law_2023_article_23_1__clause_4: 4. Yêu cầu về phát triển nhà ở cho các đối tượng trong giai đoạn xây dựng
+Chiến lược phát triển nhà ở quốc gia.
+",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=20,,,
+legal_dev_034,Doanh nghiệp được kinh doanh nhà và công trình trong phạm vi nào?,real_estate_law_2023_article_10_1__intro,"Điều 10. Hình thức, phạm vi kinh doanh nhà ở, công trình xây dựng và
+quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, chuyển
+nhượng dự án bất động sản của tổ chức, cá nhân trong nước, người Việt Nam
+định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài
+","real_estate_law_2023_article_10_1__clause_1, real_estate_law_2023_article_10_1__clause_2, real_estate_law_2023_article_10_1__clause_3, real_estate_law_2023_article_10_1__clause_4, real_estate_law_2023_article_10_1__clause_5","real_estate_law_2023_article_10_1__clause_1: 1. Tổ chức, cá nhân trong nước được kinh doanh bất động sản theo các hình
+thức sau đây:
+a) Đầu tư xây dựng nhà ở, công trình xây dựng để bán, cho thuê, cho thuê mua;
+b) Đầu tư xây dựng hạ tầng kỹ thuật trong dự án bất động sản để chuyển
+nhượng, cho thuê, cho thuê lại quyền sử dụng đất đã có hạ tầng kỹ thuật;
+c) Mua, thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng
+trong công trình xây dựng để bán, cho thuê, cho thuê mua;
+d) Nhận chuyển nhượng quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án
+bất động sản để chuyển nhượng, cho thuê;
+đ) Thuê nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công
+trình xây dựng để cho thuê lại;
+e) Thuê quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản để
+cho thuê lại;
+g) Nhận chuyển nhượng toàn bộ hoặc một phần dự án bất động sản để tiếp tục
+đầu tư xây dựng, kinh doanh.
+30 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+
+---
+real_estate_law_2023_article_10_1__clause_2: 2. Người Việt Nam định cư ở nước ngoài là công dân Việt Nam theo quy định
+của pháp luật về quốc tịch được phép nhập cảnh vào Việt Nam thì được kinh
+doanh bất động sản theo các hình thức quy định tại khoản 1 Điều này.
+
+---
+real_estate_law_2023_article_10_1__clause_3: 3. Người Việt Nam định cư ở nước ngoài mà không phải là công dân Việt Nam
+theo quy định của pháp luật về quốc tịch được phép nhập cảnh vào Việt Nam thì
+được kinh doanh bất động sản theo các hình thức sau đây:
+a) Đầu tư xây dựng nhà ở, công trình xây dựng gắn với quyền sử dụng đất để
+bán, cho thuê, cho thuê mua thông qua dự án bất động sản thực hiện theo đúng
+hình thức, mục đích và thời hạn sử dụng đất theo quy định của pháp luật về đất đai;
+b) Đầu tư xây dựng hạ tầng kỹ thuật trong dự án bất động sản để chuyển
+nhượng, cho thuê, cho thuê lại quyền sử dụng đất đã có hạ tầng kỹ thuật thực hiện
+theo đúng hình thức, mục đích và thời hạn sử dụng đất theo quy định của pháp luật
+về đất đai;
+c) Các hình thức kinh doanh bất động sản quy định tại điểm đ và điểm g khoản 1
+Điều này.
+
+---
+real_estate_law_2023_article_10_1__clause_4: 4. Tổ chức kinh tế có vốn đầu tư nước ngoài thuộc diện phải đáp ứng các điều
+kiện và thực hiện thủ tục đầu tư quy định đối với nhà đầu tư nước ngoài theo quy
+định của Luật Đầu tư thì được kinh doanh bất động sản theo các hình thức quy
+định tại khoản 3 Điều này.
+
+---
+real_estate_law_2023_article_10_1__clause_5: 5. Tổ chức kinh tế có vốn đầu tư nước ngoài không thuộc trường hợp quy định
+tại khoản 4 Điều này thì được kinh doanh bất động sản theo các hình thức quy định
+tại khoản 1 Điều này.
+","data/raw/Luật kinh doanh bất động sản.pdf#page=10
+data/raw/Luật kinh doanh bất động sản.pdf#page=9",,,
+legal_dev_035,Một dự án bất động sản phải đáp ứng các yêu cầu gì?,real_estate_law_2023_article_11_1__intro,"Điều 11. Yêu cầu đối với dự án bất động sản
+","real_estate_law_2023_article_11_1__clause_1, real_estate_law_2023_article_11_1__clause_2, real_estate_law_2023_article_11_1__clause_3, real_estate_law_2023_article_11_1__clause_4, real_estate_law_2023_article_11_1__clause_5, real_estate_law_2023_article_11_1__clause_6","real_estate_law_2023_article_11_1__clause_1: 1. Dự án bất động sản phải phù hợp với quy hoạch, kế hoạch sử dụng đất.
+
+---
+real_estate_law_2023_article_11_1__clause_2: 2. Dự án bất động sản phải phù hợp với quy hoạch được phê duyệt theo quy
+định của pháp luật về xây dựng, pháp luật về quy hoạch đô thị.
+
+---
+real_estate_law_2023_article_11_1__clause_3: 3. Trình tự, thủ tục đầu tư xây dựng dự án bất động sản thực hiện theo quy
+định của pháp luật về: quy hoạch, đầu tư, đất đai, xây dựng, nhà ở và pháp luật có
+liên quan.
+
+---
+real_estate_law_2023_article_11_1__clause_4: 4. Tuân thủ giấy phép xây dựng đối với trường hợp phải cấp giấy phép xây dựng.
+
+---
+real_estate_law_2023_article_11_1__clause_5: 5. Dự án bất động sản phải được đầu tư xây dựng theo tiến độ, quy hoạch, thiết
+kế và trong thời hạn thực hiện dự án đầu tư được cơ quan nhà nước có thẩm quyền
+chấp thuận.
+CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024 31
+
+---
+real_estate_law_2023_article_11_1__clause_6: 6. Đối với dự án đầu tư xây dựng nhà ở, ngoài việc đáp ứng quy định tại các
+khoản 1, 2, 3, 4 và 5 Điều này thì còn phải đáp ứng các yêu cầu theo quy định của
+pháp luật về nhà ở.
+","data/raw/Luật kinh doanh bất động sản.pdf#page=10
+data/raw/Luật kinh doanh bất động sản.pdf#page=11",,,
+legal_dev_036,Bán nhà chưa xây xong cần tuân theo nguyên tắc nào?,real_estate_law_2023_article_23_1__intro,"Điều 23. Nguyên tắc kinh doanh nhà ở, công trình xây dựng hình thành
+trong tương lai
+","real_estate_law_2023_article_23_1__clause_1, real_estate_law_2023_article_23_1__clause_2, real_estate_law_2023_article_23_1__clause_3, real_estate_law_2023_article_23_1__clause_4, real_estate_law_2023_article_23_1__clause_5","real_estate_law_2023_article_23_1__clause_1: 1. Chủ đầu tư dự án bất động sản có quyền bán, cho thuê mua nhà ở, công trình
+xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng hình thành trong
+tương lai trong dự án bất động sản theo quy định của Luật này.
+
+---
+real_estate_law_2023_article_23_1__clause_2: 2. Việc mua bán, thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây
+dựng trong công trình xây dựng hình thành trong tương lai thực hiện theo các quy
+định sau đây:
+a) Tuân thủ các nguyên tắc quy định tại Điều 13 của Luật này;
+b) Đối tượng được mua, thuê mua nhà ở, công trình xây dựng, phần diện tích
+sàn xây dựng trong công trình xây dựng hình thành trong tương lai thực hiện theo
+quy định tại Điều 15 của Luật này;
+c) Giao dịch kinh doanh nhà ở, công trình xây dựng, phần diện tích sàn xây
+dựng trong công trình xây dựng hình thành trong tương lai thực hiện theo quy định
+tại Điều 16 của Luật này;
+d) Quyền của bên bán, cho thuê mua nhà ở, công trình xây dựng, phần diện
+tích sàn xây dựng trong công trình xây dựng hình thành trong tương lai thực hiện
+theo quy định tại khoản 1 Điều 18 của Luật này;
+đ) Nghĩa vụ của bên bán, cho thuê mua nhà ở, công trình xây dựng, phần diện
+tích sàn xây d
+---
+real_estate_law_2023_article_23_1__clause_3: 3. Bảo đảm công khai, minh bạch; bảo vệ quyền và lợi ích hợp pháp của tổ
+chức, cá nhân đã ký kết hợp đồng mua bán, thuê mua nhà ở, công trình xây dựng,
+phần diện tích sàn xây dựng trong công trình xây dựng.
+
+---
+real_estate_law_2023_article_23_1__clause_4: 4. Chủ đầu tư dự án bất động sản có trách nhiệm sau đây:
+a) Trách nhiệm quy định tại Điều 17 của Luật này;
+b) Sử dụng tiền đã thu từ bên mua, thuê mua để đầu tư xây dựng dự án, nhà ở,
+công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng đã
+được bán, cho thuê mua đúng mục đích sử dụng theo thỏa thuận trong hợp đồng đã
+ký kết; tuân thủ quy định của pháp luật về phòng, chống rửa tiền;
+c) Cung cấp công khai thông tin về tiến độ thực hiện đầu tư xây dựng nhà ở,
+công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng cho
+bên mua, thuê mua theo hợp đồng mua bán, thuê mua đã ký kết hoặc cơ quan nhà
+nước có thẩm quyền khi có yêu cầu. Cung cấp đầy đủ, trung thực hồ sơ, thông tin
+về bất động sản đủ điều kiện đưa vào kinh doanh theo quy định của Luật này cho
+sàn giao dịch bất động sản trong trường hợp lựa chọn phân phối sản phẩm thông
+qua sàn giao dịch bất độ
+---
+real_estate_law_2023_article_23_1__clause_5: 5. Chủ đầu tư dự án bất động sản chỉ được thu tiền đặt cọc không quá 5% giá
+bán, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong
+công trình xây dựng từ bên đặt cọc để mua, thuê mua khi nhà ở, công trình xây
+dựng đã có đủ các điều kiện đưa vào kinh doanh theo quy định của Luật này. Thỏa
+thuận đặt cọc phải ghi rõ giá bán, cho thuê mua nhà ở, công trình xây dựng, phần
+diện tích sàn xây dựng trong công trình xây dựng.
+CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024 47
+","data/raw/Luật kinh doanh bất động sản.pdf#page=25
+data/raw/Luật kinh doanh bất động sản.pdf#page=26
+data/raw/Luật kinh doanh bất động sản.pdf#page=27",,,

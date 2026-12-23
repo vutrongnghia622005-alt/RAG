@@ -1,0 +1,13 @@
+{
+  "decision": "APPROVE",
+  "scope": "Read-only comparison report, no implementation or modelselection approval",
+  "at": "2026-11-19T07:37:37.708467+00:00",
+  "reason": "Independent static evidence and report QA PASS with limits",
+  "report_sha256": "9a483da79870c283c989b1c8b5f04c190e491c528de84c42bed3a8b00e3744ee",
+  "qa_sha256": "9095b66b725091deddf6d7b06d8b14ad1fef3f62b27f1ccc4fe6ae50916606dd",
+  "limits": [
+    "No live inference/latency remeasurement",
+    "No validation of currentlegalstatus or current provider modelavailability",
+    "No changes to productcode/corpus/runtime"
+  ]
+}

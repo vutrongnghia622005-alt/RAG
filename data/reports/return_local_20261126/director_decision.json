@@ -1,0 +1,14 @@
+{
+  "decision": "APPROVE",
+  "actor": "root Director",
+  "date": "2026-11-26",
+  "scope": "Previouslocalruntime restored/verified; cloudcontinuationcancelled",
+  "model": "Qwen/Qwen3.5-4B Q4_K_M",
+  "embedding": "google/embeddinggemma-2",
+  "corpus_chunks": 6405,
+  "vectors": 6415,
+  "local_probe_requests": 1,
+  "qa_sha256": "e51b78768f26acb26d91bd4002952b939c50c48ad7d4a08dc3b9a0425e225445",
+  "cloud_requests": 0,
+  "limits": "One runtime/source-backedprobe; no newfullbenchmark or universallegalaccuracyclaim"
+}

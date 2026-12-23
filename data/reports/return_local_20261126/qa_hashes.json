@@ -1,0 +1,28 @@
+{
+  "scope": "Read-only local runtime QA; mutable task status excluded",
+  "protected_baseline_hashes": {
+    "scripts/local_rag.sh": "b0510924a03d225344a255e005e83b78ca6bd906dace7e04a4c2139dfd25fadc",
+    "compose.local-rag.yaml": "97f8d4fcf3a7f8774a473e945841ee76868b465f982626a82822afd5f33778bd",
+    "models/local_qwen35_manifest.json": "6ac9463806490de4277e8208596f91f4c6230dc7a46ba76bacc12d09c9539668",
+    "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+    "src/generation/detailed_pipeline.py": "6dd246eac8434b04839f3b979f6d862ad476fc1cd92c8eb01b4c08cdfaa103d3",
+    "src/services/legal_service.py": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e",
+    "src/retrieval/legal_retriever.py": "3b2efdf521ed35235f3b2018df2ee77a2a8730757d3c38d5c3063b63e8298106",
+    "data/processed/chunks_legal.jsonl": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1"
+  },
+  "files": {
+    "data/reports/return_local_20261126/baseline_hashes.json": "5337de46468a1310c942f63b50dc14ff290aefd57c06253df1ab516a53b71a5b",
+    "data/reports/return_local_20261126/result.json": "4aba0a470e069bb4bcc4b47e617bd7fc7b6619421e88299e7d2819cd34cf5dba",
+    "data/reports/return_local_20261126/start_web.log": "e78abdae60dd33d0973a24f2934c45c128bf545e532999ee4ea790e22fa76ba9",
+    "data/reports/return_local_20261126/debug.json": "aad7008146c549aa8d2282cf66781e28e635cb6d051d2fec148a91b86d1cd3e1",
+    "data/reports/return_local_20261126/qa.md": "e51b78768f26acb26d91bd4002952b939c50c48ad7d4a08dc3b9a0425e225445",
+    "data/reports/return_local_20261126/health.json": "387a7ceeb7127cd401a6d2d89291edfb054954c4fcba0043c13b2c91c51e2550",
+    "data/reports/return_local_20261126/probe.log": "1529b8622dfbf388d95d29e75e1788fc3059553752ad80158ec57fe89b2ba32c",
+    "data/reports/return_local_20261126/cloud_task_before.json": "522b4718828b3cf22a7add3439c298f8a964ec24e7f1a5360c9c026854e9d5d1",
+    "data/reports/return_local_20261126/probe.py": "f28225300257c618cd2a147cf4b4370e30d8288d7d3b9a911690e83365e40d82",
+    "data/reports/return_local_20261126/audit.jsonl": "df6a08787d53e6cb168fe5bc98d9ba6350800c0b403c4d4fe8bf7706e4f668cc",
+    "data/reports/return_local_20261126/hash_verification.json": "aad64526a6598597149da3db1dd881c62a3f39069a27b70faca5ec8d944ffe15",
+    "data/reports/return_local_20261126/retrieval.json": "47634339d9dca6fa7c0a98cd66025cdce49c7cfc366f9f8ebdf2478a294a63f0"
+  }
+}

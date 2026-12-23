@@ -1,0 +1,105 @@
+{
+  "task_id": "project_cleanup_20261126",
+  "title": "Remove unused cloud path and regenerable files, preserve localRAG",
+  "owner": "root cleanup operator + independent article_final_qa",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Clean unnecessary files after return to localmodel without losingdata or breakingruntime",
+  "scope": [
+    "Retire9cloud-onlycode/config/doc/testfiles withverifiedexistingbackup",
+    "Restorepreviouslocaldetailedpipeline afterhashmatching",
+    "Movesecretsintoprivaterestrictedbackup withoutreadingvalues",
+    "Removeonlygeneratedbytecode/desktopmetadatafiles",
+    "No delete ofdatasets,weights,HFcache,venvpackages,benchmarks orcheckpoints"
+  ],
+  "inputs": [
+    "cleanup_plan.json",
+    "protected_hashes.json",
+    "verifiedcloudbackup",
+    "usercleanuprequest"
+  ],
+  "expected_outputs": [
+    "cleanworkspace",
+    "deletion/retirementmanifest+privatefilemetadata",
+    "localregressiontests",
+    "independentQA"
+  ],
+  "acceptance_criteria": [
+    "Retiredcloudfilesrecoverablefromverifiedarchive",
+    "No activecloudreferences inruntime/tests",
+    "Regenerablejunkremoved",
+    "Protectedfilesunchanged",
+    "Localpipeline restoredexactlytosnapshot",
+    "Localweb/CLI health/regressionchecksPASS",
+    "Privatekeyvaluesnotreadprintedpacked"
+  ],
+  "dependencies": [
+    "Existinglocalmodel/codecheckpoint"
+  ],
+  "allowed_tools": [
+    "Python/shell",
+    "LocalDocker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "src/generation/detailed_pipeline.py",
+    "src/generation/zip_cloud_client.py",
+    "src/retrieval/voyage_legal.py",
+    "scripts/zip_legal.py",
+    "compose.zip-models.yaml",
+    "md/README_ZIP_MODELS.md",
+    "models/zip_models.env.example",
+    "tests/test_zip_cloud_client.py",
+    "tests/test_voyage_legal.py",
+    "tests/test_zip_legal.py",
+    "generatedcachefiles",
+    "data/reports/project_cleanup_20261126",
+    ".env.zip-models",
+    "checkpoints/private",
+    ".gitignore"
+  ],
+  "attempt_count": 1,
+  "budget_limit": "No inference/cloudcalls;onefullregressionsuite;max3repaircycles",
+  "artifacts": [
+    "cleanup_plan.json",
+    "protected_hashes.json",
+    "cleanup_summary.json",
+    "removed_generated_files.jsonl",
+    "final_source_hashes.json",
+    "qa.md",
+    "qa_checks.json",
+    "director_decision.json"
+  ],
+  "test_evidence": [
+    "regression_tests.log",
+    "health.json",
+    "source_preview.json",
+    "source_audit.jsonl",
+    "protected_verification.json",
+    "final_generated_cleanup.json",
+    "Independent QA PASS:15hashes/archive/absence/permissions/runtime"
+  ],
+  "risks": [
+    "Bytecodewillregenerateonuse",
+    "Optionalcloudmodewillrequirearchive restore"
+  ],
+  "last_update": "2026-11-26",
+  "state_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "date": "2026-11-26"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader",
+      "date": "2026-11-26"
+    },
+    {
+      "status": "DONE",
+      "actor": "root Director",
+      "date": "2026-11-26",
+      "decision": "APPROVE"
+    }
+  ]
+}

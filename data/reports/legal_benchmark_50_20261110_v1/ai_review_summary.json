@@ -1,0 +1,16 @@
+{
+  "method": "independent_AI_source_comparison_not_human_legal_approval",
+  "scored_questions": 50,
+  "answerable_questions": 40,
+  "mean_ai_served_content_0_4": 1.1,
+  "ai_served_content_ge3": 11,
+  "ai_served_content_4": 11,
+  "ai_raw_scored_questions": 35,
+  "mean_ai_raw_content_0_4": 3.7714285714285714,
+  "ai_raw_content_ge3": 33,
+  "ai_raw_content_4": 29,
+  "negative_control_4": 10,
+  "human_reviewed": 0,
+  "merge_code_sha256": "e19e1e4dd38a7e4208f45908553441a6dc33dd6354df35e58c03c4caf7af2fce",
+  "review_sha256": "ca020091524b21b232dcd684173b985cfe4b00ba26d93d841bf378f6d2012325"
+}

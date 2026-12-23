@@ -1,0 +1,46 @@
+{
+  "image_id": "sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+  "command": [
+    "-m",
+    "/models/Qwen3.5-4B-Q4_K_M.gguf",
+    "--alias",
+    "legal-qwen35-4b-q4",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8080",
+    "-ngl",
+    "0",
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-b",
+    "256",
+    "-ub",
+    "128",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--cache-ram",
+    "0",
+    "--no-context-shift"
+  ],
+  "ports": {},
+  "mounts": [
+    {
+      "source": "/Users/vutrongnghia/Downloads/Front-end/WorkSpace/GROUP PROJECT/models",
+      "destination": "/models",
+      "read_write": false
+    }
+  ],
+  "network_name": "legal-rag-local",
+  "network_internal": true,
+  "network_driver": "bridge",
+  "oom_killed": false,
+  "running_at_capture": true
+}

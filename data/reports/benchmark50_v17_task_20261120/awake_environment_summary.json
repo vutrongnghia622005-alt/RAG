@@ -1,0 +1,10 @@
+{
+  "started_at_utc": "2026-11-20T04:24:04.931836+00:00",
+  "finished_at_utc": "2026-11-20T05:02:03.976752+00:00",
+  "sleep_wake_events_between_start_and_finish": [],
+  "caffeinate_assertion_evidence": "awake_assertions.log",
+  "temporary_process_exit_code": 0,
+  "model_endpoint_timeouts": 0,
+  "execution_wall_seconds": 2279.044916,
+  "comparison": "Prior run has logged clamshell/maintenance sleep; do not merge its failed answers into this run"
+}

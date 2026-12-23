@@ -1,0 +1,366 @@
+﻿question_id,split,query_type,question,answerability,gold_chunk_ids,gold_evidence_groups,source_paths_pages,gold_text_preview,draft_record_sha256,reviewer_decision,reviewer_name,reviewer_note
+legal_test_v2_001,test,explicit_reference,Khoản 1 Điều 45 Luật Đất đai 31/2024/QH15 quy định nội dung gì?,answerable,land_law_2024_article_45_1__clause_1,"[[""land_law_2024_article_45_1__clause_1""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=40
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=41","1. Người sử dụng đất được thực hiện các quyền chuyển đổi, chuyển nhượng,
+cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn
+bằng quyền sử dụng đất khi có đủ các điều kiện sau đây:
+a) Có Giấy chứng nhận quyền sử dụng đất hoặc Giấy chứng nhận quyền sở
+hữu nhà ở và quyền sử dụng đất ở hoặc Giấy chứng nhận quyền sử dụng đất,
+quyền sở hữu nhà ở và tài sản khác gắn liền với đất hoặc Giấy chứng nhận quyền
+sử dụng đất, quyền sở hữu tài sản gắn liền với đất, trừ trường hợp thừa kế quyền sử
+dụng đất, chuyển đổi đất nông nghiệp khi dồn điền, đổi thửa, tặng cho quyền sử
+dụng đất cho Nhà nước, cộng đồng dân cư và trường hợp quy định tại khoản 7
+Điều 124 và điểm a khoản 4 Điều ",c7019fbb713e209b32533fe6ff8b6a5d6c3b6f643180b3f124a697dae0db835a,,,
+legal_test_v2_002,test,explicit_reference,Khoản 1 Điều 60 Luật Đất đai 31/2024/QH15 quy định nội dung gì?,answerable,land_law_2024_article_60_1__clause_1,"[[""land_law_2024_article_60_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=53,"1. Việc lập quy hoạch sử dụng đất các cấp phải tuân thủ nguyên tắc và mối
+quan hệ giữa các loại quy hoạch theo quy định của Luật Quy hoạch.
+Quy hoạch sử dụng đất các cấp phải tổng hợp, cân đối nhu cầu sử dụng đất của
+các ngành, lĩnh vực có sử dụng đất.
+",d1ae2701592b48e9ab6740ba1bb2c4cc2236aaa9af7f43a31ee60646081ca5bc,,,
+legal_test_v2_003,test,explicit_reference,Khoản 1 Điều 45 Luật Nhà ở 27/2023/QH15 quy định nội dung gì?,answerable,housing_law_2023_article_45_1__clause_1,"[[""housing_law_2023_article_45_1__clause_1""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=37
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=38","1. Đối tượng được thuê nhà ở công vụ bao gồm:
+a) Cán bộ lãnh đạo của Đảng, Nhà nước thuộc trường hợp ở nhà ở công vụ
+trong thời gian đảm nhận chức vụ;
+b) Cán bộ, công chức thuộc cơ quan của Đảng, Nhà nước, tổ chức chính trị -
+xã hội không thuộc trường hợp quy định tại điểm a khoản này được điều động,
+luân chuyển, biệt phái từ địa phương về cơ quan trung ương công tác giữ chức vụ
+từ Phó Thủ trưởng cơ quan thuộc Chính phủ và tương đương trở lên; được
+40 CÔNG BÁO/Số 37 + 38/Ngày 08-01-2024
+điều động, luân chuyển, biệt phái từ cơ quan trung ương về địa phương công tác
+hoặc từ địa phương này đến địa phương khác để giữ chức vụ từ Phó Chủ tịch Ủy ban
+nhân dân cấp huyện, Phó Giám đốc Sở và tương đươ",18bc7a1b4fe306d9a654ed0cbc6e0b7c643af8bd9860cb2b47ad4bfaeefe0253,,,
+legal_test_v2_004,test,explicit_reference,Khoản 1 Điều 44 Luật Nhà ở 27/2023/QH15 quy định nội dung gì?,answerable,housing_law_2023_article_44_1__clause_1,"[[""housing_law_2023_article_44_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=37,"1. Nhà ở công vụ bao gồm nhà biệt thự, nhà ở liền kề và căn hộ chung cư có
+tiêu chuẩn diện tích khác nhau phù hợp với từng nhóm đối tượng được thuê nhà ở
+công vụ theo quy định của Luật này.
+",58d12b5c99c88185d4cd76010f73a08a7c5458106c4b5a7abc9dee23cdf956ea,,,
+legal_test_v2_005,test,explicit_reference,Khoản 1 Điều 40 Luật Kinh doanh bất động sản 29/2023/QH15 quy định nội dung gì?,answerable,real_estate_law_2023_article_40_1__clause_1,"[[""real_estate_law_2023_article_40_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=39
+data/raw/Luật kinh doanh bất động sản.pdf#page=40","1. Dự án bất động sản chuyển nhượng phải có các điều kiện sau đây:
+a) Dự án đã được cơ quan nhà nước có thẩm quyền quyết định chủ trương đầu
+tư, chấp thuận chủ trương đầu tư hoặc chấp thuận đầu tư; đã được lựa chọn hoặc
+công nhận chủ đầu tư đối với trường hợp dự án phải thực hiện thủ tục công nhận
+chủ đầu tư;
+60 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+b) Dự án đã có quy hoạch chi tiết được phê duyệt theo quy định của pháp luật
+về xây dựng và pháp luật về quy hoạch đô thị;
+c) Dự án, phần dự án chuyển nhượng đã hoàn thành việc bồi thường, hỗ trợ tái
+định cư. Đối với trường hợp chuyển nhượng toàn bộ dự án đầu tư xây dựng kết cấu
+hạ tầng thì phải xây dựng xong các công trình hạ tầng kỹ thuật tương ứ",105c3023efaeb3ad96995f8cf6fe807026b001bf2d15d5b18ebf7745542c367f,,,
+legal_test_v2_006,test,explicit_reference,Khoản 1 Điều 46 Luật Kinh doanh bất động sản 29/2023/QH15 quy định nội dung gì?,answerable,real_estate_law_2023_article_46_1__clause_1,"[[""real_estate_law_2023_article_46_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=46,"1. Hợp đồng mua bán, thuê, thuê mua nhà ở, công trình xây dựng phải có các
+nội dung chính sau đây:
+a) Tên, địa chỉ của các bên;
+b) Các thông tin về bất động sản;
+c) Giá bán, cho thuê, cho thuê mua;
+d) Phương thức và thời hạn thanh toán;
+đ) Bảo lãnh của ngân hàng bảo lãnh cho nghĩa vụ tài chính của chủ đầu tư đối
+với trường hợp bán nhà ở hình thành trong tương lai;
+e) Thời hạn giao, nhận bất động sản và hồ sơ kèm theo;
+g) Bảo hành;
+h) Quyền, nghĩa vụ của các bên;
+i) Trách nhiệm do vi phạm hợp đồng;
+k) Phạt vi phạm hợp đồng;
+l) Các trường hợp chấm dứt, hủy bỏ hợp đồng và biện pháp xử lý;
+m) Phương thức giải quyết tranh chấp;
+n) Thời điểm có hiệu lực của hợp đồng.
+",c2082199169eecf0f74ec07d8d9de892c6ca97e951d3640f194829cdc37587ee,,,
+legal_test_v2_007,test,explicit_reference,Khoản 1 Điều 28 Nghị định 101/2024/NĐ-CP quy định nội dung gì?,answerable,decree_101_2024_article_28_1__clause_1,"[[""decree_101_2024_article_28_1__clause_1""]]","data/raw/nghị định 101:2024:NĐ-CP.pdf#page=35
+data/raw/nghị định 101:2024:NĐ-CP.pdf#page=36","1. Đối với người đang sử dụng đất, chủ sở hữu tài sản gắn liền với đất là
+hộ gia đình, cá nhân, cộng đồng dân cư thì hồ sơ gồm:
+a) Đơn đăng ký đất đai, tài sản găn liền với đất theo Mẫu số 04/ĐK ban
+hành kèm theo Nghị định này;
+b) Một trong các loại giấy tờ quy định tại Điều 137, khoản 1, khoản 5 Điều
+148, khoản 1, khoản 5 Điều 149 của Luật Đất đai, sơ đồ nhà ở, công trình xây
+dựng (nếu có).
+Trường hợp thửa đất gốc có giấy tờ về quyền sử dụng đất quy định tại
+Điều 137 của Luật Đất đai mà có phần diện tích đất tăng thêm đã được cấp Giấy
+chứng nhận thì nộp giấy tờ về việc chuyển quyền sử dụng đất và Giấy chứng
+nhận đã cấp cho phần diện tích tăng thêm;
+c) Giây tờ về việc nhận thừa kế quyền sử d",c0e0b7f15266fd76c987f55c1a07934899cce6c417b8bf5bca427c23659840af,,,
+legal_test_v2_008,test,explicit_reference,Khoản 1 Điều 5 Nghị quyết 254/2025/QH15 quy định nội dung gì?,answerable,resolution_254_2025_article_5_1__clause_1,"[[""resolution_254_2025_article_5_1__clause_1""]]",data/raw/Nghị quyết 254:2025.doc#page=1,"1. Căn cứ tính tiền sử dụng đất bao gồm:
+a) Diện tích đất được giao, được chuyển mục đích sử dụng, được công nhận quyền sử dụng đất;
+b) Giá đất theo bảng giá đất, hệ số điều chỉnh giá đất; trường hợp đấu giá quyền sử dụng đất thì giá đất là giá trúng đấu giá;
+c) Chính sách miễn, giảm tiền sử dụng đất của Nhà nước;
+d) Chi phí xây dựng hạ tầng được xác định theo quy định của pháp luật về xây dựng;
+đ) Tỷ lệ tính thu tiền sử dụng đất đối với từng loại đất theo đối tượng, hình thức sử dụng đất.
+",2aa9fceb263fc733fe42b26899f5b0bb0aeede7b1dd9f9a14e3dcbf29ba93d23,,,
+legal_test_v2_009,test,topic,"Trong Luật Đất đai 31/2024/QH15, tìm quy định về quy hoạch sử dụng đất cấp huyện.",answerable,land_law_2024_article_66_1__clause_1,"[[""land_law_2024_article_66_1__clause_1""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=57
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=58","1. Căn cứ lập quy hoạch sử dụng đất cấp huyện bao gồm:
+a) Quy hoạch tỉnh, quy hoạch sử dụng đất cấp tỉnh; quy hoạch đô thị của thành
+phố trực thuộc Trung ương đối với trường hợp không lập quy hoạch sử dụng đất
+cấp tỉnh;
+b) Các quy hoạch có tính chất kỹ thuật, chuyên ngành;
+c) Kế hoạch phát triển kinh tế - xã hội cấp huyện;
+60 CÔNG BÁO/Số 363 + 364/Ngày 01-3-2024
+d) Điều kiện tự nhiên, kinh tế, xã hội của đơn vị hành chính cấp huyện;
+đ) Hiện trạng sử dụng đất, biến động đất đai, tiềm năng đất đai và kết quả thực
+hiện quy hoạch sử dụng đất thời kỳ trước của cấp huyện;
+e) Nhu cầu, khả năng sử dụng đất của các ngành, lĩnh vực, Ủy ban nhân dân
+cấp xã; đối với việc xác định nhu cầu sử dụng đất ở, ",6e8ad00afe90b2ffdd021f7877fa4656b151ecb8898c50b85a2233451d8caadd,,,
+legal_test_v2_010,test,topic,"Trong Luật Đất đai 31/2024/QH15, tìm quy định về kế hoạch sử dụng đất hằng năm cấp huyện.",answerable,land_law_2024_article_67_1__clause_1,"[[""land_law_2024_article_67_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=59,"1. Căn cứ lập kế hoạch sử dụng đất hằng năm cấp huyện bao gồm:
+a) Kế hoạch sử dụng đất cấp tỉnh; quy hoạch sử dụng đất cấp huyện; quy hoạch
+xây dựng; quy hoạch đô thị đối với trường hợp không phải lập quy hoạch sử dụng
+đất cấp huyện;
+b) Hiện trạng sử dụng đất; kết quả thực hiện kế hoạch sử dụng đất năm trước;
+c) Nhu cầu, khả năng sử dụng đất của các ngành, lĩnh vực của các cấp, của các
+tổ chức; các công trình, dự án đã có chủ trương đầu tư;
+d) Khả năng đầu tư, huy động nguồn lực để thực hiện kế hoạch sử dụng đất.
+",b3911e5f8e84be752c11d4e2fd479f720ab1b946c42332130e8a614dd5e04a8b,,,
+legal_test_v2_011,test,topic,"Trong Luật Đất đai 31/2024/QH15, tìm quy định về thu hồi đất vì mục đích quốc phòng, an ninh.",answerable,land_law_2024_article_78_1__clause_1,"[[""land_law_2024_article_78_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=70,"1. Làm nơi đóng quân, trụ sở làm việc;
+",96bc08e890cffbc82a67c7aced79a30126712170abba9638907baf7bd1a16eea,,,
+legal_test_v2_012,test,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm quy định về nhà chung cư phải phá dỡ.",answerable,housing_law_2023_article_59_1__clause_1,"[[""housing_law_2023_article_59_1__clause_1""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=47
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=48","1. Nhà chung cư thuộc trường hợp phải phá dỡ theo quy định tại khoản 2
+Điều này bao gồm:
+a) Nhà chung cư đã hết thời hạn sử dụng theo quy định tại Điều 58 của
+Luật này và thuộc trường hợp phải phá dỡ;
+50 CÔNG BÁO/Số 37 + 38/Ngày 08-01-2024
+b) Nhà chung cư chưa hết thời hạn sử dụng theo quy định tại Điều 58 của
+Luật này nhưng thuộc trường hợp phải phá dỡ.
+",224b96c09b5d261ae98e83e0f07be10d81472938e41e06e59af772b5ba46fc60,,,
+legal_test_v2_013,test,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm quy định về nguyên tắc cải tạo, xây dựng lại nhà chung cư.",answerable,housing_law_2023_article_60_1__clause_1,"[[""housing_law_2023_article_60_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=48,"1. Nhà chung cư có nhiều chủ sở hữu và nhà chung cư thuộc tài sản công thuộc
+trường hợp phải phá dỡ theo quy định tại khoản 2 Điều 59 của Luật này mà xây
+dựng lại theo quy hoạch đã được phê duyệt thì phải tuân thủ nguyên tắc quy định
+tại Điều này.
+Việc cải tạo, xây dựng lại nhà chung cư thuộc một chủ sở hữu và không phải là
+tài sản công thực hiện theo quy định của pháp luật về xây dựng.
+",8d434725a6935813b3fcf3295b5f625ace92a2690ffcd8c3aedb3ec3afd3bde0,,,
+legal_test_v2_014,test,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm quy định về kiểm định chất lượng nhà chung cư.",answerable,housing_law_2023_article_61_1__clause_1,"[[""housing_law_2023_article_61_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=51,"1. Ủy ban nhân dân cấp tỉnh chỉ đạo cơ quan quản lý nhà ở cấp tỉnh chủ trì,
+phối hợp với cơ quan chức năng của địa phương và Ủy ban nhân dân cấp huyện
+nơi có nhà chung cư thực hiện kiểm định, đánh giá chất lượng nhà chung cư được
+xây dựng trên địa bàn. Đối với khu chung cư thì thực hiện kiểm định, đánh giá
+toàn khu trước khi đưa vào kế hoạch cải tạo, xây dựng lại nhà chung cư.
+Các chủ sở hữu nhà chung cư có trách nhiệm phối hợp với cơ quan quy định
+tại khoản này và đơn vị tham gia kiểm định trong việc thực hiện kiểm định, đánh
+giá chất lượng nhà chung cư theo quy định của Luật này và pháp luật về xây dựng.
+",dd0a4720a75ce5054cc629c564f11195bc7b592b96719efef2447c158732bd78,,,
+legal_test_v2_015,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm quy định về nguyên tắc hoạt động sàn giao dịch bất động sản.",answerable,real_estate_law_2023_article_53_1__clause_1,"[[""real_estate_law_2023_article_53_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=50
+data/raw/Luật kinh doanh bất động sản.pdf#page=51","1. Sàn giao dịch bất động sản hoạt động phải tuân thủ các nguyên tắc quy định
+tại Điều 4 của Luật này.
+CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024 71
+",c94dbf30f42b9dfb5f76722b7b857352423320c810d7681e2cec2e8599fcd3fc,,,
+legal_test_v2_016,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm quy định về thành lập và đăng ký sàn giao dịch bất động sản.",answerable,real_estate_law_2023_article_54_1__clause_1,"[[""real_estate_law_2023_article_54_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=51,"1. Tổ chức, cá nhân kinh doanh dịch vụ sàn giao dịch bất động sản phải thành
+lập doanh nghiệp kinh doanh dịch vụ bất động sản theo quy định tại khoản 5 Điều 9
+của Luật này.
+",b8b5a21b752a574b03b5e4cadfd4faba2a32a25b41c6ba32f1bd84ea2642f3ec,,,
+legal_test_v2_017,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm quy định về điều kiện hoạt động của sàn giao dịch bất động sản.",answerable,real_estate_law_2023_article_55_1__clause_1,"[[""real_estate_law_2023_article_55_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=51
+data/raw/Luật kinh doanh bất động sản.pdf#page=52","1. Người quản lý, điều hành sàn giao dịch bất động sản phải đáp ứng các điều
+kiện sau đây:
+a) Có quyền quản lý doanh nghiệp tại Việt Nam theo quy định của Luật
+Doanh nghiệp;
+b) Hoàn thành khóa đào tạo về quản lý, điều hành sàn giao dịch bất động sản
+và được cơ sở đào tạo cấp giấy chứng nhận hoàn thành khóa học quản lý, điều
+hành sàn giao dịch bất động sản.
+72 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+",381b633d0553ef0d8f96224f8fe0fd3be5e5640c41c3bdd690664981780f840b,,,
+legal_test_v2_018,test,topic,"Trong Nghị định 102/2024/NĐ-CP, tìm quy định về cưỡng chế kiểm đếm bắt buộc trong thu hồi đất.",answerable,decree_102_2024_article_36_1__clause_1,"[[""decree_102_2024_article_36_1__clause_1""]]",data/raw/nghị định 102:2024:NĐ-CP/Signed Document Oct 28 2025.pdf#page=45,"1. Trước khi tiên hành cưỡng chê, Chủ tịch Uy ban nhân dân cầp huyện
+quyêt định thành lập Ban cưỡng chê kiêm đêm bắt buộc, bao gôm: Chủ tịch hoặc
+Phó Chủ tịch Ủy ban nhân dân cấp huyện là Trưởng ban; đại diện các cơ quan cấp
+huyện có chức năng thanh tra, tư pháp, quản lý đất đai, xây dựng; đơn vị, tổ chức
+thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư; đại diện lãnh đạo Úy ban nhân
+dân cấp xã nơi có đất thu hồi là thành viên và các thành viên khác do Chủ tịch Úy
+ban nhân dân cấp huyện quyết định.
+",d8b8d6ff1d753a40bd3fd0e7bab9264754520b6e644e21df2b5f6f0075c24f62,,,
+legal_test_v2_019,test,colloquial,Đổi đất nông nghiệp cho nhau phải đáp ứng điều kiện gì?,answerable,land_law_2024_article_47_1__article,"[[""land_law_2024_article_47_1__article""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=44,"Điều 47. Điều kiện chuyển đổi quyền sử dụng đất nông nghiệp
+Cá nhân sử dụng đất nông nghiệp do được Nhà nước giao đất, do chuyển đổi,
+nhận chuyển nhượng, nhận thừa kế, nhận tặng cho quyền sử dụng đất hợp pháp từ
+người khác thì chỉ được chuyển đổi quyền sử dụng đất nông nghiệp trong cùng đơn
+vị hành chính cấp tỉnh cho cá nhân khác và không phải nộp thuế thu nhập từ việc
+chuyển đổi quyền sử dụng đất và lệ phí trước bạ.
+",09e870265ed8dcbd07a8b54026f6eac828a59b26990c9c0f67953f4353968d79,,,
+legal_test_v2_020,test,colloquial,"Khi thống kê, kiểm kê đất đai phải tuân thủ nguyên tắc nào?",answerable,land_law_2024_article_56_1__clause_1,"[[""land_law_2024_article_56_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=50,"1. Trung thực, khách quan, chính xác, kịp thời, phản ánh đầy đủ hiện trạng và
+cơ cấu sử dụng đất đai.
+",134d43776bc517f59973173fea227913d653d5520e88f1378ebfbb7199e1fcbb,,,
+legal_test_v2_021,test,colloquial,Nhà ở cho người tái định cư được bố trí theo cách nào?,answerable,housing_law_2023_article_48_1__clause_1,"[[""housing_law_2023_article_48_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=40,"1. Các hình thức bố trí nhà ở phục vụ tái định cư bao gồm:
+a) Xây dựng nhà ở theo dự án để bán, cho thuê mua, cho thuê cho người được
+tái định cư;
+b) Đặt hàng hoặc mua nhà ở thương mại được xây dựng theo dự án để bán, cho
+thuê mua, cho thuê cho người được tái định cư;
+c) Bố trí cho người được tái định cư mua, thuê mua, thuê nhà ở xã hội xây
+dựng theo dự án;
+d) Người được tái định cư được thanh toán tiền để tự mua, thuê mua, thuê nhà ở;
+đ) Bố trí nhà ở cho người được tái định cư trong dự án đầu tư cải tạo, xây dựng
+lại nhà chung cư theo quy định tại Chương V của Luật này;
+e) Bố trí tái định cư theo quy định của pháp luật về đất đai.
+",09f692816188aad10edf4609a477e53af84355e576a67db7d05c38bf16e88b0b,,,
+legal_test_v2_022,test,colloquial,Cá nhân xây nhà nhiều tầng nhiều căn hộ để bán cần theo quy định nào?,answerable,housing_law_2023_article_57_1__clause_1,"[[""housing_law_2023_article_57_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=46,"1. Cá nhân có quyền sử dụng đất ở theo quy định tại khoản 3 Điều 54 của Luật
+này xây dựng nhà ở trong các trường hợp sau đây thì phải đáp ứng điều kiện làm
+chủ đầu tư dự án đầu tư xây dựng nhà ở, việc đầu tư xây dựng thực hiện theo quy
+định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan đối
+với dự án đầu tư xây dựng nhà ở:
+a) Nhà ở có từ 02 tầng trở lên mà tại mỗi tầng có thiết kế, xây dựng căn hộ để
+bán, để cho thuê mua, để kết hợp bán, cho thuê mua, cho thuê căn hộ;
+b) Nhà ở có từ 02 tầng trở lên và có quy mô từ 20 căn hộ trở lên để cho thuê.
+",6b921bd607d34a333390c2520448f297ed2650b87bc8476572cf42ca2d18fbf5,,,
+legal_test_v2_023,test,colloquial,Muốn làm dịch vụ môi giới bất động sản phải có điều kiện gì?,answerable,real_estate_law_2023_article_61_1__clause_1,"[[""real_estate_law_2023_article_61_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=54
+data/raw/Luật kinh doanh bất động sản.pdf#page=55","1. Tổ chức, cá nhân kinh doanh dịch vụ môi giới bất động sản phải thành lập
+doanh nghiệp kinh doanh dịch vụ bất động sản theo quy định tại khoản 5 Điều 9
+của Luật này và phải đáp ứng các điều kiện sau đây:
+a) Phải có quy chế hoạt động dịch vụ môi giới bất động sản;
+CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024 75
+b) Phải có cơ sở vật chất, kỹ thuật đáp ứng yêu cầu hoạt động theo quy định
+của Chính phủ;
+c) Có tối thiểu 01 cá nhân có chứng chỉ môi giới bất động sản;
+d) Trước khi hoạt động kinh doanh dịch vụ môi giới bất động sản, doanh
+nghiệp kinh doanh dịch vụ môi giới bất động sản gửi thông tin về doanh nghiệp
+đến cơ quan quản lý nhà nước về kinh doanh bất động sản cấp tỉnh nơi thành lập
+doanh nghiệp ",6cb84002a70f2e1803b3135f077ad3a06e41609bf5de2ec66c3f6b0b5288f166,,,
+legal_test_v2_024,test,colloquial,Tiền thù lao và hoa hồng môi giới bất động sản được quy định ở đâu?,answerable,real_estate_law_2023_article_63_1__clause_1,"[[""real_estate_law_2023_article_63_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=55,"1. Cá nhân hành nghề môi giới bất động sản được hưởng tiền thù lao, hoa hồng
+từ doanh nghiệp kinh doanh dịch vụ sàn giao dịch bất động sản hoặc doanh nghiệp
+kinh doanh dịch vụ môi giới bất động sản.
+",5ddf2e1352698bc1d894a194aaa006d93635313a9e18c6c537ef6cfad02618cb,,,
+legal_test_v2_025,test,multi_evidence,"Ai phê duyệt quy hoạch sử dụng đất và việc rà soát, điều chỉnh được đặt ở đâu?",answerable,"land_law_2024_article_72_1__clause_1, land_law_2024_article_73_1__clause_1","[[""land_law_2024_article_72_1__clause_1""], [""land_law_2024_article_73_1__clause_1""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=65
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=66","1. Thẩm quyền quyết định, phê duyệt quy hoạch sử dụng đất quốc gia, quy
+hoạch sử dụng đất quốc phòng, quy hoạch sử dụng đất an ninh thực hiện theo quy
+định của Luật Quy hoạch.
+
+---
+1. Việc điều chỉnh quy hoạch, kế hoạch sử dụng đất thực hiện theo các nguyên
+tắc sau đây:
+a) Việc điều chỉnh quy hoạch, kế hoạch sử dụng đất phải do cơ quan có thẩm
+quyền quyết định hoặc phê duyệt quy hoạch, kế hoạch sử dụng đất quyết định hoặc
+phê duyệt;
+b) Cơ quan có thẩm quyền tổ chức lập quy hoạch, kế hoạch sử dụng đất chịu
+trách nhiệm tổ chức lập điều chỉnh quy hoạch, kế hoạch sử dụng đất;
+c) Việc điều chỉnh quy hoạch, kế hoạch sử dụng đất không làm thay đổi mục
+tiêu của quy hoạch, kế hoạch sử dụng đất;
+d) Việc điều chỉnh quy hoạch, kế hoạch sử dụng đất không làm thay đổi chỉ
+tiêu sử dụng đất đã được quy hoạch sử dụng đất cấp trên xác định, phân bổ;
+đ) Tuân thủ trình tự, thủ tục theo qu",db3b131d7ebb316d8c9c5942afba5003283b7fed477c6333f342b7190f982a3f,,,
+legal_test_v2_026,test,multi_evidence,Việc chọn đơn vị tư vấn lập quy hoạch và công bố quy hoạch sử dụng đất được quy định ở những đoạn nào?,answerable,"land_law_2024_article_74_1__clause_1, land_law_2024_article_75_1__clause_1","[[""land_law_2024_article_74_1__clause_1""], [""land_law_2024_article_75_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=67,"1. Việc lựa chọn tư vấn lập quy hoạch sử dụng đất quốc gia, quy hoạch sử
+dụng đất quốc phòng, quy hoạch sử dụng đất an ninh thực hiện theo quy định của
+pháp luật về quy hoạch.
+
+---
+1. Việc công bố công khai quy hoạch sử dụng đất quốc gia thực hiện theo quy
+định của pháp luật về quy hoạch.
+",a24bccf43652c69a9c968ade73199f998d50f34d744b76575b4d6553ef1980bb,,,
+legal_test_v2_027,test,multi_evidence,Nguyên tắc lập phương án bồi thường tái định cư và thẩm quyền phê duyệt phương án nằm ở đâu?,answerable,"housing_law_2023_article_70_1__clause_1, housing_law_2023_article_71_1__clause_1","[[""housing_law_2023_article_70_1__clause_1""], [""housing_law_2023_article_71_1__clause_1""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=59
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=61
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=62","1. Việc lập, phê duyệt phương án bồi thường, tái định cư để thực hiện dự án
+đầu tư cải tạo, xây dựng lại nhà chung cư chỉ được thực hiện sau khi có quy hoạch
+chi tiết đã được phê duyệt.
+
+---
+1. Phương án bồi thường, tái định cư có các nội dung chủ yếu sau đây:
+a) Tên của chủ đầu tư đối với trường hợp đã lựa chọn được chủ đầu tư dự án
+đầu tư cải tạo, xây dựng lại nhà chung cư;
+b) Tên và địa chỉ của chủ sở hữu, người sử dụng nhà chung cư;
+c) Vị trí, diện tích nhà chung cư được cải tạo, xây dựng lại; vị trí, diện tích nhà
+ở phục vụ tái định cư được bố trí;
+d) Hình thức bố trí nhà ở phục vụ tái định cư bao gồm bố trí nhà ở phục vụ tái
+định cư tại chỗ hoặc tại địa điểm khác hoặc mua, thuê mua nhà ở xã hội trên địa
+bàn hoặc nhận tiền theo quy định của Luật này;
+đ) Hệ số K diện tích căn hộ đối với nhà chung cư quy định tại khoản 10 Điều 2
+của Luật này; giá đất để tính bồi thường (nếu c",b671d04bb120f87bb4441237449075e611ae8edde30164c76145f3c5eb5f1b26,,,
+legal_test_v2_028,test,multi_evidence,Các hình thức phát triển nhà ở xã hội và yêu cầu với dự án xây dựng được nêu ở đâu?,answerable,"housing_law_2023_article_80_1__clause_1, housing_law_2023_article_81_1__clause_1","[[""housing_law_2023_article_80_1__clause_1""], [""housing_law_2023_article_81_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=71,"1. Nhà nước đầu tư xây dựng nhà ở xã hội bằng vốn đầu tư công để cho thuê,
+cho thuê mua.
+
+---
+1. Dự án đầu tư xây dựng nhà ở xã hội bao gồm các dự án quy định tại các
+điểm a, b, c, đ và e khoản 1 Điều 30 của Luật này.
+",00dc1b26cf88eb2fcda95cb13951b45113f6226075d0cc7c9da651432543d244,,,
+legal_test_v2_029,test,multi_evidence,Quyền và nghĩa vụ của doanh nghiệp môi giới bất động sản được quy định ở đâu?,answerable,"real_estate_law_2023_article_64_1__clause_1, real_estate_law_2023_article_65_1__clause_1","[[""real_estate_law_2023_article_64_1__clause_1""], [""real_estate_law_2023_article_65_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=55
+data/raw/Luật kinh doanh bất động sản.pdf#page=56","1. Doanh nghiệp kinh doanh dịch vụ môi giới bất động sản có các quyền
+sau đây:
+76 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+a) Thực hiện môi giới bất động sản theo quy định của Luật này;
+b) Yêu cầu các tổ chức, cá nhân có liên quan cung cấp hồ sơ, thông tin bất
+động sản thực hiện giao dịch;
+c) Thu phí dịch vụ của khách hàng theo thỏa thuận của các bên;
+d) Từ chối môi giới bất động sản không đủ điều kiện đưa vào kinh doanh;
+đ) Yêu cầu các tổ chức, cá nhân có liên quan bồi thường thiệt hại do lỗi của họ
+gây ra;
+e) Quyền khác theo hợp đồng.
+
+---
+1. Doanh nghiệp kinh doanh dịch vụ môi giới bất động sản có các nghĩa vụ
+sau đây:
+a) Cung cấp đầy đủ, trung thực hồ sơ, thông tin về bất động sản do mình môi
+giới và chịu trách nhiệm về hồ sơ, thông tin do mình cung cấp;
+b) Tổ chức đào tạo, bồi dưỡng nâng cao kiến thức hành nghề môi giới bất động
+sản cho nhân viên môi giới bất động sản làm việc trong doanh nghiệp hằng năm;
+c) Thực hiện nghĩa vụ thuế đối với Nhà nước;
+d) Bồi thường thiệt hại do lỗi của mình gây ra;
+đ) Thực hiện chế độ báo cáo theo quy định của pháp luật và chịu sự kiểm tra,
+thanh tra của cơ quan nhà nước có thẩm quyền;
+e) Nghĩa vụ khác theo hợp đồng.
+",6301049f3cff252f3ed36d3bfba8d14f20e30bce9a19d2fa2d26a71747638961,,,
+legal_test_v2_030,test,multi_evidence,"Phạm vi dịch vụ tư vấn, quản lý bất động sản và điều kiện kinh doanh dịch vụ đó nằm ở đâu?",answerable,"real_estate_law_2023_article_66_1__clause_1, real_estate_law_2023_article_67_1__clause_1","[[""real_estate_law_2023_article_66_1__clause_1""], [""real_estate_law_2023_article_67_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=57
+data/raw/Luật kinh doanh bất động sản.pdf#page=58","1. Nguyên tắc kinh doanh dịch vụ tư vấn, dịch vụ quản lý bất động sản quy
+định như sau:
+a) Người trực tiếp tư vấn phải có bằng cấp, chứng chỉ về lĩnh vực mình trực
+tiếp tư vấn;
+b) Bất động sản được quản lý phải là bất động sản hợp pháp.
+
+---
+1. Tổ chức, cá nhân kinh doanh dịch vụ tư vấn, dịch vụ quản lý bất động sản
+phải thành lập doanh nghiệp kinh doanh dịch vụ bất động sản theo quy định tại
+78 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+khoản 5 Điều 9 của Luật này. Trường hợp kinh doanh dịch vụ quản lý nhà chung
+cư, tòa nhà hỗn hợp có nhà ở thì phải có đủ điều kiện theo quy định của pháp luật
+về nhà ở.
+",03ef2a4eb20d5d4d9b947468ce9476e843f928447fd3e432464dc69e3b50de6e,,,
+legal_test_v2_031,test,appendix_form,"Mẫu hợp đồng thuê đất ghi quyền và nghĩa vụ của bên cho thuê, bên thuê ở đâu?",answerable,decree_102_2024_appendix_article_4_1__article,"[[""decree_102_2024_appendix_article_4_1__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=31,"Điều 4. Quyền và nghĩa vụ của các bên
+1. Bên cho thuê đất bảo đảm việc sử dụng đất của Bên thuê đât trong thời
+gian thực hiện hợp đồng, không được chuyển giao quyền sử dụng thửa đất/khu
+đất trên cho bên thứ ba, chấp hành quyết định thu hồi đất theo quy định của pháp
+luật về đất đai.
+2. Trong thời gian thực hiện hợp đồng, Bên thuê đất có các quyền và nghĩa
+vụ theo quy định của pháp luật về đất đai.
+Trường hợp Bên thuê đất bị thay đổi (chia, tách, sáp nhập, chuyển đổi doanh
+nghiệp, bán tài sản gắn liền với đât thuê,...) thì người sử dụng đật được hình thành
+hợp pháp sau khi Bên thuê đất bị thay đổi sẽ thực hiện tiếp quyền và nghĩa vụ của
+Bên thuê đất trong thời gian còn lại của Hợp đồng này.
+3",e8462c92527450b3ec37d587d6b235cdb577ad4bb33caba3b2f2a4be8c05be3a,,,
+legal_test_v2_032,test,appendix_form,Mẫu hợp đồng thuê đất liệt kê các trường hợp chấm dứt ở đâu?,answerable,decree_102_2024_appendix_article_5_1__article,"[[""decree_102_2024_appendix_article_5_1__article""]]","data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=31
+data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=32","Điều 5. Hợp đồng thuê đất chấm dứt trong các trường hợp sau:
+1. Hết thời hạn thuê đất mà không được gia hạn thuê tiếp;
+2. Do đề nghị của một bên hoặc các bên tham gia hợp đồng và được cơ quan
+nhà nước có thẩm quyền cho thuê đất chấp thuận;
+3. Bên thuê đất bị phá sản hoặc bị phát mại tài sản hoặc giải thể theo quý
+định của pháp luật;
+2 Ghi thêm theo Giấy chứng nhận đâu tư... (nêu có).
+3 Phải bảo đảm phù hợp với quy định của pháp luật về đât đai và pháp luật khác có liên quan.
+32
+4. Bên thuệ đất bị cơ quan nhà nước có thẩm quyền thu hồi đất theo quy định
+của pháp luật về đất đai.
+",b7a25fdb399f6dab27bb2c1c9de20056902ac92a4faed719be37620a859b1fbf,,,
+legal_test_v2_033,test,appendix_form,Mẫu hợp đồng thuê đất mô tả thửa đất hoặc khu đất cho thuê ở đâu?,answerable,decree_102_2024_appendix_article_1_8__article,"[[""decree_102_2024_appendix_article_1_8__article""]]","data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=30
+data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=31","Điều 1. Bên cho thuê đất cho Bên thuê đất thuê thửa đất/khu đất như sau:
+1. Diện tích thửa đất/khu đất ... m? (ghi rõ bằng số và bằng chữ, đơn vị là
+mét vuông).
+Tại... (ghi tên xã/phường/thị trần; huyện/quận/thị xã/thành phố thuộc tinh...;
+tinh/thành phố trực thuộc trung ương... nơi có đât cho thuê).
+2. Vị trí, ranh giới thửa đất/khu đất được xác định theo tờ trích lục bản đồ
+địa chính (hoặc tờ trích đo địa chính) số..., tỷ lệ... do... lập ngày... tháng... năm...
+đã được... thấm định.
+3. Thời hạn thuê đất ... (ghi rõ số năm hoặc số tháng thuê đất bằng số và
+bằng chữ phù hợp với thời hạn thuê đất), kể từ ngày... tháng... năm... đến ngày...
+tháng... năm...
+4. Mục đích sử dụng đất:.
+5. Nội dung",a401091617b007c84c1df1ba7dca6ba259ae1d7bc676ac0d57b7ece807383c77,,,
+legal_test_v2_034,test,appendix_form,"Mẫu hợp đồng nhà ở ghi vị trí, diện tích và thông tin pháp lý ở đâu?",answerable,decree_96_2024_article_1_4__article,"[[""decree_96_2024_article_1_4__article""]]","data/raw/nghị định 96:2024:NĐ-CP.pdf#page=77
+data/raw/nghị định 96:2024:NĐ-CP.pdf#page=78","Điều 1. Các thông tin về nhà ở
+1. Vị trí nhà ở:...
+2. Thông tin về quy hoạch có liên quan đến nhà ở:
+3. Quy mô của nhà ở.
+- Tổng diện tích sàn xây dựng:
+.m?
+- Tổng diện tích sử dụng đất:
+.m?, trong đó:
+Sử dụng riêng: .
+.m?
+Sử dụng chung (nếu có):
+.m?
+Mục đích sử dụng đất:
+Nguồn gốc sử dụng đất (được giao, được công nhận hoặc thuê):
+4. Thông tin pháp lý dự án: .......
+.... (Giấy tờ pháp lý dự án ..
+5. Đặc điểm, tính chất, công năng sử dụng, chất lượng của nhà ở
+- Mục đích sử dụng: để ở.
+- Năm hoàn thành việc xây dựng (ghi năm hoàn thành việc xây dụng nhà ở): ......
+- Các nội dung khác: .
+6. Thực trạng các công trình hạ tầng, dịch vụ liên quan đến nhà ở: .....
+7. Đối với hợp đồng mua bán/thuê ",5659b084d305b48ad15807adac21f3521a5b3dc79617a3688d9295d9cbefcd18,,,
+legal_test_v2_035,test,negative,"Đến ngày 24/10/2026, Điều 130 Luật Đất đai còn áp dụng nguyên văn không?",temporal_verification_required,,[],,,25dac7600bc609b148367b805080a81466cd7d95ae36f47e537038ba815f98c7,,,
+legal_test_v2_036,test,negative,Hiện nay Điều 100 Luật Nhà ở có bị thay thế hoặc sửa đổi không?,temporal_verification_required,,[],,,022b43598c90b94683ceb56aa260abaa9c92ac6d10be0b1eb72218d8cbf78037,,,
+legal_test_v2_037,test,negative,Điều 70 Luật Kinh doanh bất động sản có còn hiệu lực đầy đủ vào ngày 24/10/2026 không?,temporal_verification_required,,[],,,0d2ce233342bb5721229ac1e4fdc5aad9b9639aa2e1cacfcdba9059e7e2a8521,,,
+legal_test_v2_038,test,negative,"Theo Luật Hàng không dân dụng, điều kiện cấp giấy phép cảng hàng không là gì?",unanswerable_in_corpus,,[],,,d9bd17d800ebc39e25605294482288ba25eae74effc3d494767f0340b25e0fb6,,,
+legal_test_v2_039,test,negative,"Theo Luật Thủy sản, thủ tục cấp giấy phép khai thác thủy sản xa bờ gồm gì?",unanswerable_in_corpus,,[],,,cbb15925dc18a55c374dd480115669f1e38758d95488708dc14f42625b9dc17a,,,
+legal_test_v2_040,test,negative,"Theo Luật An ninh mạng, doanh nghiệp phải lưu trữ dữ liệu người dùng ra sao?",unanswerable_in_corpus,,[],,,79317ead2514f52b3a42ffb5cb23f0f89ae5e117226100e75c17a5394c9b8e7c,,,

@@ -1,0 +1,21 @@
+{
+  "decision": "APPROVE",
+  "actor": "root Director role",
+  "time": "2026-11-19T20:58:54.036660+00:00",
+  "scope": "Source-supported conditional routing/isolation, explicit multi-reference coverage and inspected local DEV controls. Not universal semantic completeness or current-law validation.",
+  "evidence": [
+    "final_qa.md",
+    "full_tests.log",
+    "native_results.md",
+    "native_summary.json",
+    "verification_hashes.json"
+  ],
+  "qa_sha256": "ab78d74d35c3d513481a061a51465cb027ce1fbe13f841baee7baff36a25a4a4",
+  "accepted_limits": [
+    "Conflict secondary branch is truthful but brief and not directly responsive to classification",
+    "Reasoning answer includes an interpretation needing review; exceptions elsewhere not established",
+    "Lexical recovery is heuristic; no fine-tune or new50-question score"
+  ],
+  "authorization": "User-authorized reversible local changes and local inference; no paid or external deployment action",
+  "package_verification": "pending"
+}

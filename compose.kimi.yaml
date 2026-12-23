@@ -1,0 +1,24 @@
+# The base compose file remains offline. The launcher exports only the selected credential.
+x-kimi: &kimi
+  DIALUAT_ARM: ${DIALUAT_ARM:-C}
+  KIMI_PROVIDER: ${KIMI_PROVIDER:-nvidia}
+  KIMI_MODEL: ${KIMI_MODEL:-}
+  NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+  MOONSHOT_API_KEY: ${MOONSHOT_API_KEY:-}
+  KIMI_APPROVED_SHA256: ${KIMI_APPROVED_SHA256:-}
+  KIMI_PARALLEL_GROUPS: ${KIMI_PARALLEL_GROUPS:-2}
+  KIMI_CONTEXT_TOKENS: ${KIMI_CONTEXT_TOKENS:-1000000}
+  KIMI_JINA: ${KIMI_JINA:-1}
+  PYTHONPATH: /workspace/.cache/kimi-deps
+  RAG_QWEN_TIMEOUT_SECONDS: "600"
+
+services:
+  app:
+    networks: [local, frontend]
+    environment: *kimi
+  web:
+    environment:
+      <<: *kimi
+      KIMI_WEB_PUBLIC_QA: ${KIMI_WEB_PUBLIC_QA:-0}
+    healthcheck:
+      start_period: 120s

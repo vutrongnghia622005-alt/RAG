@@ -1,0 +1,23 @@
+{
+  "browser": "Google Chrome headless via CDP",
+  "assertions": [
+    "health6405/provider-not-checked",
+    "20paginatedchunks",
+    "9Article45children",
+    "PDFsourceURL",
+    "50historicalbenchmarkanswers",
+    "1wholeArticleQA-source",
+    "rejected-draft-hidden",
+    "source-XSS-escaped",
+    "checked-partial-only",
+    "contract-source-review",
+    "mobile-no-horizontal-overflow"
+  ],
+  "javascript_exceptions": [],
+  "model_calls_from_browser": 0,
+  "screenshots": [
+    "web_desktop.png",
+    "web_corpus.png",
+    "web_mobile.png"
+  ]
+}

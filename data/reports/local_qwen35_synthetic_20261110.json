@@ -1,0 +1,14 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "health": {"status": "ok"},
+  "model": "legal-qwen35-4b-q4",
+  "system_fingerprint": "b12242-3b4d6ab3f",
+  "input_tokens": 69,
+  "generation_requests": 1,
+  "elapsed_seconds": 6.423495113999991,
+  "answer": "Hạn nộp bản thử là ngày 15/12/2026 [S1].",
+  "finish_reason": "stop",
+  "usage": {"completion_tokens": 23, "prompt_tokens": 69, "total_tokens": 92},
+  "prompt_tokens_per_second": 25.09847514032412,
+  "generation_tokens_per_second": 6.021313259369711
+}

@@ -1,0 +1,142 @@
+{
+  "mode": "preflight",
+  "cases": 1,
+  "rounds": 1,
+  "arms": {
+    "C": {
+      "n": 1,
+      "statuses": {
+        "prepared": 1
+      },
+      "blocked": 0,
+      "errors": {},
+      "completed_generation_ms": {
+        "n": 0
+      },
+      "prepared_ms": {
+        "n": 1,
+        "mean": 29.821,
+        "p50": 29.821,
+        "p95": 29.821
+      },
+      "prepared_source_coverage": {
+        "n": 0
+      },
+      "first_content_ms": {
+        "n": 0
+      },
+      "literal_ms": {
+        "n": 0
+      },
+      "quality": {
+        "selected_gold_group_coverage": {
+          "n": 0
+        },
+        "cited_gold_source_group_coverage_proxy": {
+          "n": 0
+        },
+        "required_phrase_coverage_proxy": {
+          "n": 0
+        },
+        "citation_structure_pass": {
+          "n": 0
+        },
+        "expected_behavior_pass": {
+          "n": 0
+        },
+        "automatic_score_100": {
+          "n": 0
+        }
+      }
+    }
+  },
+  "runs": 1,
+  "index": {
+    "model_id": "google/embeddinggemma-2",
+    "model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+    "query_prefix": "task: search result | query: ",
+    "document_prefix": "title: none | text: ",
+    "dimension": 768,
+    "l2_normalized": true,
+    "dtype": "float32",
+    "source_chunk_count": 6405,
+    "vector_count": 6415,
+    "corpus_version": "legal_f64d025715f6b133"
+  },
+  "model": "kimi-k3.1-pro-highspeed",
+  "answer_cache": false,
+  "semantic_support": "not_verified",
+  "dataset_sha256": "2437474f3e11651bed59f5e6c655615fd5e6a6f0d62fa558c9d47f0865b87443",
+  "parallel_groups": 2,
+  "measured": 1,
+  "pairs": {},
+  "groups": {
+    "article": {
+      "arms": {},
+      "pairs": {}
+    },
+    "clause": {
+      "arms": {},
+      "pairs": {}
+    },
+    "semantic": {
+      "arms": {},
+      "pairs": {}
+    },
+    "multi": {
+      "arms": {
+        "C": {
+          "n": 1,
+          "statuses": {
+            "prepared": 1
+          },
+          "blocked": 0,
+          "errors": {},
+          "completed_generation_ms": {
+            "n": 0
+          },
+          "prepared_ms": {
+            "n": 1,
+            "mean": 29.821,
+            "p50": 29.821,
+            "p95": 29.821
+          },
+          "prepared_source_coverage": {
+            "n": 0
+          },
+          "first_content_ms": {
+            "n": 0
+          },
+          "literal_ms": {
+            "n": 0
+          },
+          "quality": {
+            "selected_gold_group_coverage": {
+              "n": 0
+            },
+            "cited_gold_source_group_coverage_proxy": {
+              "n": 0
+            },
+            "required_phrase_coverage_proxy": {
+              "n": 0
+            },
+            "citation_structure_pass": {
+              "n": 0
+            },
+            "expected_behavior_pass": {
+              "n": 0
+            },
+            "automatic_score_100": {
+              "n": 0
+            }
+          }
+        }
+      },
+      "pairs": {}
+    },
+    "validity": {
+      "arms": {},
+      "pairs": {}
+    }
+  }
+}

@@ -1,0 +1,493 @@
+﻿question_id,split,query_type,question,answerability,gold_chunk_ids,gold_evidence_groups,source_paths_pages,gold_text_preview,draft_record_sha256,reviewer_decision,reviewer_name,reviewer_note
+legal_dev_001,dev,explicit_reference,Khoản 1 Điều 5 Luật Đất đai 31/2024/QH15 quy định gì?,answerable,land_law_2024_article_5_1__clause_1,"[[""land_law_2024_article_5_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=8,"1. Đúng mục đích sử dụng đất.
+",4d2124ab14aeac4968d66412234a922c477dd289292fb5d9b6031fc2334ab725,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_002,dev,explicit_reference,Khoản 1 Điều 9 Luật Đất đai 31/2024/QH15 quy định gì?,answerable,land_law_2024_article_9_1__clause_1,"[[""land_law_2024_article_9_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=10,"1. Căn cứ vào mục đích sử dụng, đất đai được phân loại bao gồm nhóm đất
+nông nghiệp, nhóm đất phi nông nghiệp, nhóm đất chưa sử dụng.
+",2b08c7f8ed605042f5922dde3990461735774bf0354cb531b0c7bcd75c6aa000,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_001,test,explicit_reference,Khoản 1 Điều 11 Luật Đất đai 31/2024/QH15 quy định gì?,answerable,land_law_2024_article_11_1__clause_1,"[[""land_law_2024_article_11_1__clause_1""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=11,"1. Lấn đất, chiếm đất, hủy hoại đất.
+",e16c67de8bc4ef43d2f46c07bae56b601ad6735b8c55b075378eda51af97a896,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_003,dev,explicit_reference,Khoản 1 Điều 23 Luật Đất đai 31/2024/QH15 quy định gì?,answerable,land_law_2024_article_23_1__clause_1,"[[""land_law_2024_article_23_1__clause_1""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=19
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=20","1. Tham gia xây dựng, góp ý, giám sát trong việc hoàn thiện và tổ chức thực
+hiện chính sách, pháp luật về đất đai.
+22 CÔNG BÁO/Số 363 + 364/Ngày 01-3-2024
+",d0921bc0ec7693a44cd6c8fe5778f968a37764f29fde131d8d4d62d1a438a0bc,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_002,test,explicit_reference,Khoản 1 Điều 27 Luật Đất đai 31/2024/QH15 quy định gì?,answerable,land_law_2024_article_27_1__clause_1,"[[""land_law_2024_article_27_1__clause_1""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=21
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=22","1. Người sử dụng đất được thực hiện các quyền chuyển đổi, chuyển nhượng,
+cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, góp vốn
+bằng quyền sử dụng đất theo quy định của Luật này và luật khác có liên quan.
+24 CÔNG BÁO/Số 363 + 364/Ngày 01-3-2024
+",4d38022b9f885769389fd0f5827de1706beccce455b8c9584e48628f251a92a2,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_004,dev,explicit_reference,Khoản 1 Điều 31 Luật Đất đai 31/2024/QH15 quy định gì?,answerable,land_law_2024_article_31_1__clause_1,"[[""land_law_2024_article_31_1__clause_1""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=25
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=26","1. Sử dụng đất đúng mục đích, đúng ranh giới thửa đất, đúng quy định về
+sử dụng độ sâu trong lòng đất và chiều cao trên không, bảo vệ các công trình
+công cộng trong lòng đất và tuân thủ quy định khác của pháp luật có liên quan.
+28 CÔNG BÁO/Số 363 + 364/Ngày 01-3-2024
+",d5a5352e500a97f30cbc67791f2a4fe8fece6ff18c7c51ce1b52b149d37e2767,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_005,dev,explicit_reference,Khoản 1 Điều 3 Luật Nhà ở 27/2023/QH15 quy định gì?,answerable,housing_law_2023_article_3_1__clause_1,"[[""housing_law_2023_article_3_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=3,"1. Xâm phạm quyền sở hữu nhà ở của tổ chức, cá nhân.
+",5e58a14ea3b0509a59634a1f33fb0400689c5c34bf732079032250ba4d279855,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_003,test,explicit_reference,Khoản 1 Điều 8 Luật Nhà ở 27/2023/QH15 quy định gì?,answerable,housing_law_2023_article_8_1__clause_1,"[[""housing_law_2023_article_8_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=8,"1. Đối tượng được sở hữu nhà ở tại Việt Nam bao gồm:
+a) Tổ chức, cá nhân trong nước;
+b) Người Việt Nam định cư ở nước ngoài theo quy định của pháp luật về quốc tịch;
+c) Tổ chức, cá nhân nước ngoài theo quy định tại khoản 1 Điều 17 của Luật này.
+",07130e7fc1689b329bd65e211c05e3935a9e880985484ebcb44e0ddb86cdb22f,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_006,dev,explicit_reference,Khoản 1 Điều 10 Luật Nhà ở 27/2023/QH15 quy định gì?,answerable,housing_law_2023_article_10_1__clause_1,"[[""housing_law_2023_article_10_1__clause_1""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=10
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=9","1. Chủ sở hữu nhà ở là tổ chức, cá nhân trong nước, người Việt Nam định cư ở
+nước ngoài có các quyền sau đây:
+a) Có quyền bất khả xâm phạm về nhà ở thuộc sở hữu hợp pháp của mình;
+b) Sử dụng nhà ở vào mục đích để ở và mục đích khác mà pháp luật không cấm;
+c) Được cấp Giấy chứng nhận đối với nhà ở thuộc quyền sở hữu hợp pháp của
+mình theo quy định của Luật này và pháp luật về đất đai;
+12 CÔNG BÁO/Số 37 + 38/Ngày 08-01-2024
+d) Bán, cho thuê mua, tặng cho, đổi, để thừa kế, thế chấp, góp vốn bằng nhà ở
+theo quy định của Luật này, pháp luật về đất đai và quy định khác của pháp luật có
+liên quan; chuyển nhượng hợp đồng mua bán nhà ở, cho thuê, cho mượn, cho ở
+nhờ, ủy quyền quản lý nhà ở và các quy",41e8421215c50f00aa8d18a0fae888157fca991d6815433075a0721541874efc,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_004,test,explicit_reference,Khoản 1 Điều 11 Luật Nhà ở 27/2023/QH15 quy định gì?,answerable,housing_law_2023_article_11_1__clause_1,"[[""housing_law_2023_article_11_1__clause_1""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=10
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=11","1. Chủ sở hữu nhà ở là tổ chức, cá nhân trong nước, người Việt Nam định cư ở
+nước ngoài có các nghĩa vụ sau đây:
+a) Sử dụng nhà ở đúng mục đích; lập và lưu trữ hồ sơ nhà ở thuộc sở hữu
+của mình;
+b) Thực hiện việc phòng cháy, chữa cháy, bảo đảm vệ sinh, môi trường, trật tự,
+an toàn xã hội theo quy định của pháp luật;
+CÔNG BÁO/Số 37 + 38/Ngày 08-01-2024 13
+c) Thực hiện đầy đủ quy định của pháp luật khi bán, cho thuê mua, cho thuê,
+tặng cho, đổi, để thừa kế, thế chấp, góp vốn, cho mượn, cho ở nhờ, ủy quyền quản
+lý nhà ở, chuyển nhượng hợp đồng mua bán nhà ở; đối với giao dịch nhà ở là tài
+sản chung của vợ chồng thì còn phải thực hiện theo quy định của Luật Hôn nhân
+và gia đình. Trường hợp mua b",d95f72b85e7b100aa2a5197eba49b95df678a10e02d5323b37269ab0da1938d4,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_007,dev,explicit_reference,Khoản 1 Điều 16 Luật Nhà ở 27/2023/QH15 quy định gì?,answerable,housing_law_2023_article_16_1__clause_1,"[[""housing_law_2023_article_16_1__clause_1""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=15,"1. Tổ chức, cá nhân nước ngoài được sở hữu nhà ở trong dự án đầu tư xây
+dựng nhà ở theo quy định tại Điều 17 của Luật này, trừ dự án thuộc khu vực cần
+bảo đảm quốc phòng, an ninh theo quy định của pháp luật Việt Nam.
+",81ed1e260c49802650a641608714ddda7b023dc1798b4e05d3e12fa19a0f2d27,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_008,dev,explicit_reference,Khoản 1 Điều 4 Luật Kinh doanh bất động sản 29/2023/QH15 quy định gì?,answerable,real_estate_law_2023_article_4_1__clause_1,"[[""real_estate_law_2023_article_4_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=4,"1. Công khai, minh bạch; tự do thỏa thuận trên cơ sở tôn trọng quyền và lợi ích
+hợp pháp của các bên thông qua hợp đồng, không vi phạm điều cấm của luật.
+",d3151f2af26cc1cac2fa17443edf12f9cbda4a0d32a4d527052b8b2c1f9ce343,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_005,test,explicit_reference,Khoản 1 Điều 8 Luật Kinh doanh bất động sản 29/2023/QH15 quy định gì?,answerable,real_estate_law_2023_article_8_1__clause_1,"[[""real_estate_law_2023_article_8_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=7,"1. Kinh doanh bất động sản không đủ điều kiện theo quy định của Luật này.
+",e9d9bab57fb590769f606b77acfd7f3534618359f8954b305e50f67df996c924,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_009,dev,explicit_reference,Khoản 1 Điều 9 Luật Kinh doanh bất động sản 29/2023/QH15 quy định gì?,answerable,real_estate_law_2023_article_9_1__clause_1,"[[""real_estate_law_2023_article_9_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=8,"1. Tổ chức, cá nhân khi kinh doanh bất động sản phải thành lập doanh nghiệp
+theo quy định của pháp luật về doanh nghiệp hoặc thành lập hợp tác xã, liên hiệp
+hợp tác xã theo quy định của pháp luật về hợp tác xã, có ngành, nghề kinh doanh
+bất động sản (gọi chung là doanh nghiệp kinh doanh bất động sản), trừ trường hợp
+quy định tại khoản 3 và khoản 4 Điều này.
+Trường hợp tổ chức, cá nhân khi kinh doanh dịch vụ bất động sản thực hiện
+theo quy định tại khoản 5 Điều này.
+",c56da7aef19a3fd135271f267045025572a05747bcb75dee5e57bc64edb9fb3b,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_006,test,explicit_reference,Khoản 1 Điều 14 Luật Kinh doanh bất động sản 29/2023/QH15 quy định gì?,answerable,real_estate_law_2023_article_14_1__clause_1,"[[""real_estate_law_2023_article_14_1__clause_1""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=12
+data/raw/Luật kinh doanh bất động sản.pdf#page=13","1. Nhà ở, công trình xây dựng đưa vào kinh doanh phải có đủ các điều kiện
+sau đây:
+a) Có Giấy chứng nhận quyền sở hữu nhà ở và quyền sử dụng đất ở hoặc Giấy
+chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất
+hoặc giấy chứng nhận khác về quyền sử dụng đất, quyền sở hữu tài sản gắn liền
+với đất theo quy định của pháp luật về đất đai trong đó có ghi nhận quyền sở hữu
+nhà ở, công trình xây dựng hoặc Giấy chứng nhận quyền sở hữu nhà ở hoặc Giấy
+chứng nhận quyền sở hữu công trình xây dựng, trừ nhà ở, công trình xây dựng,
+phần diện tích sàn xây dựng trong công trình xây dựng trong dự án bất động sản
+quy định tại khoản 2 và khoản 3 Điều này;
+b) Không thuộc trường hợp đ",aa7e562ee465fb7ea0e33dfa5d0f5e164e77ac7bedd19797fbd6c664c99682bc,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_010,dev,explicit_reference,Khoản 1 Điều 24 Luật Kinh doanh bất động sản 29/2023/QH15 quy định gì?,answerable,real_estate_law_2023_article_24_1__clause_1,"[[""real_estate_law_2023_article_24_1__clause_1""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=27,"1. Nhà ở, công trình xây dựng đã được khởi công xây dựng theo quy định của
+pháp luật về xây dựng.
+",a983e9b5172a8d1119f1b55fe5d9ff1c1982b6c8c74a725cdd6b156eb10f7e4d,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_011,dev,explicit_reference,Khoản 1 Điều 7 Nghị định 101/2024/NĐ-CP quy định gì?,answerable,decree_101_2024_article_7_1__clause_1,"[[""decree_101_2024_article_7_1__clause_1""]]",data/raw/nghị định 101:2024:NĐ-CP.pdf#page=6,"1. Người sử dụng đất nộp 01 bộ hồ sơ tại cơ quan tiếp nhận hồ sơ quy định
+tại khoản 1 Điều 21 của Nghị định này, hồ sơ bao gồm:
+a) Đơn đề nghị tách thửa đất, hợp thửa đất theo Mẫu số 01/ĐK ban hành
+kèm theo Nghị định này;
+b) Bản vẽ tách thửa đất, hợp thửa đất lập theo Mẫu số 02/ĐK ban hành
+kèm theo Nghị định này do Văn phòng đăng ký đất đai, Chi nhánh Văn phòng
+đăng ký đất đai thực hiện hoặc do đơn vị đo đạc có Giấy phép về hoạt động đo
+đạc, thành lập bản đồ địa chính thực hiện;
+c) Giấy chứng nhận đã cấp hoặc bản sao Giấy chứng nhận đã câp kèm bản
+gốc để đối chiếu hoặc nộp bản sao có công chứng, chứng thực;
+d) Các văn bản của cơ quan có thẩm quyền có thể hiện nội dung tách thửa
+đất, hợp thửa",58b1f5488453c1ee0d466c67465bd234944e16bb6b792b48ecd601ebc97e3819,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_007,test,explicit_reference,Điều 22 Nghị định 101/2024/NĐ-CP quy định gì?,answerable,decree_101_2024_article_22_1__article,"[[""decree_101_2024_article_22_1__article""]]","data/raw/nghị định 101:2024:NĐ-CP.pdf#page=25
+data/raw/nghị định 101:2024:NĐ-CP.pdf#page=26
+data/raw/nghị định 101:2024:NĐ-CP.pdf#page=27
+data/raw/nghị định 101:2024:NĐ-CP.pdf#page=28","Điều 22. Thời gian thực hiện thủ tục đăng ký đất đai, tài sản gắn liền
+với đất, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn
+liền với đất
+1. Đăng ký đất đai, tài sản gắn liền với đất lần đầu là không quá 20 ngày
+làm việc; câp Giây chứng nhận quyền sử dụng đât, quyên sở hữu tài sản găn
+liền với đất lần đầu là không quá 03 ngày làm việc.
+2. Đăng ký biến động đất đai, tài sản gắn liền với đất, cấp Giấy chứng
+nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thì thời gian thực
+hiện như sau:
+26
+a) Trường hợp chuyên đôi quyên sử dụng đất nông nghiệp mà không theo
+phương án dồn điền, đổi thửa hoặc trường hợp chuyên nhượng, thừa kê, tặng
+cho quyền sử dụng đất, quyền sở",7d529b05a43850884c9cacccae7ae47d4204e2626730ddbf390f2ed243fa2f12,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_012,dev,explicit_reference,Khoản 1 Điều 7 Nghị quyết 254/2025/QH15 quy định gì?,answerable,resolution_254_2025_article_7_1__clause_1,"[[""resolution_254_2025_article_7_1__clause_1""]]",data/raw/Nghị quyết 254:2025.doc#page=1,"1. Bảng giá đất là một trong các căn cứ để tính tiền sử dụng đất, tiền thuê đất khi Nhà nước giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất, công nhận quyền sử dụng đất; xác định giá khởi điểm để đấu giá quyền sử dụng đất; tính thuế, phí, lệ phí liên quan đến việc sử dụng đất; tính tiền xử phạt vi phạm hành chính trong lĩnh vực đất đai; tính giá trị quyền sử dụng đất khi cổ phần hóa doanh nghiệp nhà nước theo quy định của pháp luật về cổ phần hóa; thực hiện quyền và nghĩa vụ của người sử dụng đất đối với Nhà nước; bồi thường khi Nhà nước thu hồi đất.
+Trường hợp giao đất, cho thuê đất để thực hiện dự án đầu tư lấn biển hoặc dự án đầu tư có hạng mục lấn biển hoặc các trường hợp k",cfbbbe3868235a03d48a124a520cf0531f9fd474a9ecd2336e0997bbf2ac7c5f,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_008,test,explicit_reference,Khoản 1 Điều 3 Bộ luật Dân sự 91/2015/QH13 quy định gì?,answerable,civil_code_2015_article_3_1__clause_1,"[[""civil_code_2015_article_3_1__clause_1""]]",data/raw/Bộ Luật Dân sự/91 Signed.pdf#page=1,"1. Mọi cá nhân, pháp nhân đều bình đẳng, không được lấy bất kỳ lý do
+nào để phân biệt đối xử; được pháp luật bảo hộ như nhau về các quyền nhân
+thân và tài sản.
+",9366d6cda3f12c04873babc480b437347876189148b081e89abf403744c0ee73,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_013,dev,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về sở hữu đất đai.",answerable,land_law_2024_article_12_1__article,"[[""land_law_2024_article_12_1__article""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=12,"Điều 12. Sở hữu đất đai
+Đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất
+quản lý. Nhà nước trao quyền sử dụng đất cho người sử dụng đất theo quy định
+của Luật này.
+",6b5245968984f00254f25e90034f9e2fb782fd32039d296530a0ad173c9c05a5,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_014,dev,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về trách nhiệm của nhà nước trong việc cung cấp thông tin đất đai.",answerable,land_law_2024_article_18_1__intro,"[[""land_law_2024_article_18_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=16,"Điều 18. Trách nhiệm của Nhà nước trong việc cung cấp thông tin đất đai
+",eede1fd8135379904c90c6685ff5b10d5063a0ae0c0c0526d78d8e109f267f2c,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_009,test,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về quyền tiếp cận thông tin đất đai.",answerable,land_law_2024_article_24_1__intro,"[[""land_law_2024_article_24_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=20,"Điều 24. Quyền tiếp cận thông tin đất đai
+",2b4469ac343578ec5f75e64ffc2124779225b5a95516d7f0dcad5cd199a6faa2,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_015,dev,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về quyền chung của người sử dụng đất.",answerable,land_law_2024_article_26_1__intro,"[[""land_law_2024_article_26_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=21,"Điều 26. Quyền chung của người sử dụng đất
+",cab91fae089a1fee2c7d35390eabf7f7fe7bda3d65ab7645c62a7f3565c2cf60,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_010,test,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về nhận quyền sử dụng đất.",answerable,land_law_2024_article_28_1__intro,"[[""land_law_2024_article_28_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=23,"Điều 28. Nhận quyền sử dụng đất
+",6b0b4927f68c399fba30dffa57ede2e1744de9aff729b8e89b10660e127a2421,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_016,dev,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về quyền đối với thửa đất liền kề.",answerable,land_law_2024_article_29_1__intro,"[[""land_law_2024_article_29_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=25,"Điều 29. Quyền đối với thửa đất liền kề
+",2dda0e076e62201490f0c6be12716acc2c23e9ee812b95f8b1dea6c6dab009be,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_017,dev,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về quyền lựa chọn hình thức trả tiền thuê đất.",answerable,land_law_2024_article_30_1__intro,"[[""land_law_2024_article_30_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=25,"Điều 30. Quyền lựa chọn hình thức trả tiền thuê đất
+",2e37b8bd900b36b9c61dfe08db4847826352b4be16e1b0a9cc61d18843f17661,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_011,test,topic,"Trong Luật Đất đai 31/2024/QH15, tìm điều nói về quyền và nghĩa vụ của tổ chức sử dụng đất thuê trả tiền hằng năm.",answerable,land_law_2024_article_34_1__intro,"[[""land_law_2024_article_34_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=28,"Điều 34. Quyền và nghĩa vụ của tổ chức kinh tế, đơn vị sự nghiệp công lập,
+tổ chức tôn giáo, tổ chức tôn giáo trực thuộc sử dụng đất do Nhà nước cho
+thuê đất thu tiền hằng năm
+",f5b7926fa4b247101fc001b77647f7f4c7d0ef23b61e3e203a6721442d5cc180,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_018,dev,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về quyền có chỗ ở và quyền sở hữu nhà ở.",answerable,housing_law_2023_article_6_1__intro,"[[""housing_law_2023_article_6_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=7,"Điều 6. Quyền có chỗ ở và quyền sở hữu nhà ở
+",53ea80129f6ba1338831614fe68f9d08a06a87d46619b266742e8a7ebc17a104,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_012,test,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về bảo hộ quyền sở hữu nhà ở.",answerable,housing_law_2023_article_7_1__intro,"[[""housing_law_2023_article_7_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=8,"Điều 7. Bảo hộ quyền sở hữu nhà ở
+",1f8c45d74a3682209bd54612bd5b872c337ac9976f0d48f35ecff7fa0beb3e7e,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_019,dev,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về thời điểm xác lập quyền sở hữu nhà ở.",answerable,housing_law_2023_article_12_1__intro,"[[""housing_law_2023_article_12_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=12,"Điều 12. Thời điểm xác lập quyền sở hữu nhà ở
+",bafa3c6f92194c70f5ce84414d17f48bb6a580aaf65ac15869fce0d787c1f09e,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_020,dev,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về tổ chức, cá nhân nước ngoài được sở hữu nhà ở và hình thức được sở hữu nhà ở tại việt nam.",answerable,housing_law_2023_article_17_1__intro,"[[""housing_law_2023_article_17_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=15,"Điều 17. Tổ chức, cá nhân nước ngoài được sở hữu nhà ở và hình thức
+được sở hữu nhà ở tại Việt Nam
+",1b9eb558c610a31e962362cae74968e5233a78bdce8897a43dabfc58d821693b,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_013,test,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về điều kiện tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại việt nam.",answerable,housing_law_2023_article_18_1__intro,"[[""housing_law_2023_article_18_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=16,"Điều 18. Điều kiện tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại
+Việt Nam
+",f0984abb37c05b7cb8fe74447e5966aac9b7c0f28fc3fdc1cd15540e41f4d0a6,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_021,dev,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về số lượng nhà ở mà tổ chức, cá nhân nước ngoài được sở hữu tại việt nam.",answerable,housing_law_2023_article_19_1__intro,"[[""housing_law_2023_article_19_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=16,"Điều 19. Số lượng nhà ở mà tổ chức, cá nhân nước ngoài được sở hữu tại
+Việt Nam
+",9f349288f0263701ada241e8764093f2cdce4eca9f72e256d4fd76320d07f6c5,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_014,test,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài.",answerable,housing_law_2023_article_20_1__intro,"[[""housing_law_2023_article_20_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=17,"Điều 20. Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
+",6ef1ae2879b4441b3a74ed55257840138b91e20005176f3ba05e489a7fd5595e,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_022,dev,topic,"Trong Luật Nhà ở 27/2023/QH15, tìm điều nói về nghĩa vụ của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài.",answerable,housing_law_2023_article_21_1__intro,"[[""housing_law_2023_article_21_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=18,"Điều 21. Nghĩa vụ của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
+",7fa8551af06c8ef7d4c7219f781686c62f4d6948e165f71732a2ab7fdb476e9e,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_023,dev,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về các loại bất động sản, dự án bất động sản đưa vào kinh doanh.",answerable,real_estate_law_2023_article_5_1__intro,"[[""real_estate_law_2023_article_5_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=4,"Điều 5. Các loại bất động sản, dự án bất động sản đưa vào kinh doanh
+",e16753425f627bc80b26b3d6a000804b5b0e5d5d540219d514b8cd0adfdc24ef,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_015,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về công khai thông tin về bất động sản, dự án bất động sản đưa vào kinh doanh.",answerable,real_estate_law_2023_article_6_1__intro,"[[""real_estate_law_2023_article_6_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=4,"Điều 6. Công khai thông tin về bất động sản, dự án bất động sản đưa
+vào kinh doanh
+",5af29e10ba14c06eb11e80ab7a2c32926624b6289dc4afeb388faf6ab5b1f2b0,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_024,dev,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về trách nhiệm của chủ đầu tư dự án bất động sản.",answerable,real_estate_law_2023_article_17_1__intro,"[[""real_estate_law_2023_article_17_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=16,"Điều 17. Trách nhiệm của chủ đầu tư dự án bất động sản
+",6530965a1d46e761a7050a059c2fdabf705c37a8ab852a1308654359da0823af,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_016,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về quyền của bên bán, cho thuê, cho thuê mua nhà ở, công trình xây dựng có sẵn.",answerable,real_estate_law_2023_article_18_1__intro,"[[""real_estate_law_2023_article_18_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=17,"Điều 18. Quyền của bên bán, cho thuê, cho thuê mua nhà ở, công trình xây
+dựng có sẵn
+",f89fc86e21a8c95892e7672b78c358bfea64cdfdfedb8f23f02b814c26faa4e4,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_025,dev,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về nghĩa vụ của bên bán, cho thuê, cho thuê mua nhà ở, công trình xây dựng có sẵn.",answerable,real_estate_law_2023_article_19_1__intro,"[[""real_estate_law_2023_article_19_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=18,"Điều 19. Nghĩa vụ của bên bán, cho thuê, cho thuê mua nhà ở, công trình
+xây dựng có sẵn
+",e25063c858b350d41948e3d4a2ec30b678a9ca6b1206baa4d2c9c0e80ce75f86,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_026,dev,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về quyền của bên mua, thuê, thuê mua nhà ở, công trình xây dựng có sẵn.",answerable,real_estate_law_2023_article_20_1__intro,"[[""real_estate_law_2023_article_20_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=21,"Điều 20. Quyền của bên mua, thuê, thuê mua nhà ở, công trình xây dựng
+có sẵn
+",89dbe5c38a28b8191126f41f15522ea93b945f961e072b066953607d0d1e5b39,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_017,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về nghĩa vụ của bên mua, thuê, thuê mua nhà ở, công trình xây dựng có sẵn.",answerable,real_estate_law_2023_article_21_1__intro,"[[""real_estate_law_2023_article_21_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=22,"Điều 21. Nghĩa vụ của bên mua, thuê, thuê mua nhà ở, công trình xây
+dựng có sẵn
+",d63940790ea26831ddea62a8cad3ac059919ff43866d39060da273fc2a2f13b6,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_027,dev,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về thanh toán trong mua bán, thuê mua nhà ở, công trình xây dựng hình thành trong tương lai.",answerable,real_estate_law_2023_article_25_1__intro,"[[""real_estate_law_2023_article_25_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=28,"Điều 25. Thanh toán trong mua bán, thuê mua nhà ở, công trình xây dựng
+hình thành trong tương lai
+",b598b101f8a39611146914c142d67ef81efd441b179f8bd29e83eeee53db54dc,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_018,test,topic,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm điều nói về bảo lãnh trong bán, cho thuê mua nhà ở hình thành trong tương lai.",answerable,real_estate_law_2023_article_26_1__intro,"[[""real_estate_law_2023_article_26_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=29,"Điều 26. Bảo lãnh trong bán, cho thuê mua nhà ở hình thành trong tương lai
+",b6891ae832dd16751e7dff3f93500c5d3533eadb7719797ec46d985c53179423,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_028,dev,colloquial,Không có giấy tờ rõ ràng thì xác định loại đất dựa vào đâu?,answerable,land_law_2024_article_10_1__intro,"[[""land_law_2024_article_10_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=11,"Điều 10. Xác định loại đất
+",0c89deb461dc5ebf1dbbebdb05f0b7772bcec433094e448f9178e36aaa6edfb3,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_029,dev,colloquial,Nhà nước phải làm gì cho người đang sử dụng đất?,answerable,land_law_2024_article_15_1__intro,"[[""land_law_2024_article_15_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=14,"Điều 15. Trách nhiệm của Nhà nước đối với người sử dụng đất
+",4b119d6f87d7e93e812194b7a33d36ba0439f6816a570c2c2c5aadd89969ccf5,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_019,test,colloquial,Chính sách đất đai cho đồng bào dân tộc được nói ở đâu?,answerable,land_law_2024_article_16_1__intro,"[[""land_law_2024_article_16_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=14,"Điều 16. Trách nhiệm của Nhà nước về đất đai đối với đồng bào dân tộc
+thiểu số
+",01308f20efe6b2c4876370dba31871342d6b7178e5826fe115ec4dd6db1bfdea,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_030,dev,colloquial,Người có đất được Nhà nước bảo đảm những gì?,answerable,land_law_2024_article_17_1__intro,"[[""land_law_2024_article_17_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=16,"Điều 17. Bảo đảm của Nhà nước đối với người sử dụng đất
+",5c028d96940b947ce5d43efff6814c783eb641ba4e76b0b841fb4efbf85debfc,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_020,test,colloquial,Công dân phải làm gì đối với đất đai?,answerable,land_law_2024_article_25_1__intro,"[[""land_law_2024_article_25_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=21,"Điều 25. Nghĩa vụ của công dân đối với đất đai
+",9478c41028a3bc9deb668368fbc5d19c3a23ba7fa536f6ed5c9c0cc5c68f9710,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_031,dev,colloquial,Làm sao được công nhận là chủ sở hữu nhà?,answerable,housing_law_2023_article_9_1__intro,"[[""housing_law_2023_article_9_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=9,"Điều 9. Công nhận quyền sở hữu nhà ở
+",bcec0bf62fb446105070e866410e717ecb257fd537a0a3de938d464523e8a20c,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_032,dev,colloquial,Nhà ở nào thuộc tài sản công?,answerable,housing_law_2023_article_13_1__intro,"[[""housing_law_2023_article_13_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=12,"Điều 13. Nhà ở thuộc tài sản công
+",bf56f5584cb391ece1e113b54837bdd32ab354dd11c40ffcadd3fcbd2f838d8a,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_021,test,colloquial,Khi nào người nước ngoài không được cấp giấy chứng nhận nhà ở?,answerable,housing_law_2023_article_22_1__intro,"[[""housing_law_2023_article_22_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=19,"Điều 22. Các trường hợp tổ chức, cá nhân nước ngoài không được cấp
+Giấy chứng nhận đối với nhà ở
+",931f886854b0bc1cedde7ba7ae6d5fd2d8f837918601f883d36d5a0897d4e356,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_033,dev,colloquial,Chiến lược phát triển nhà ở quốc gia dựa trên những căn cứ nào?,answerable,housing_law_2023_article_23_1__intro,"[[""housing_law_2023_article_23_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=20,"Điều 23. Căn cứ xây dựng Chiến lược phát triển nhà ở quốc gia
+",9903e7c134aaa3e01bc0ebfab8144902e3437e21b42d1e9d86670b75773bb496,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_022,test,colloquial,Có những cách phát triển nhà ở nào?,answerable,housing_law_2023_article_30_1__intro,"[[""housing_law_2023_article_30_1__intro""]]",data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=25,"Điều 30. Hình thức phát triển nhà ở
+",e477073ad8011af5fa9ba12313df7d1bd07c71398eabf87699bc0355c2b06b60,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_034,dev,colloquial,Doanh nghiệp được kinh doanh nhà và công trình trong phạm vi nào?,answerable,real_estate_law_2023_article_10_1__intro,"[[""real_estate_law_2023_article_10_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=9,"Điều 10. Hình thức, phạm vi kinh doanh nhà ở, công trình xây dựng và
+quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản, chuyển
+nhượng dự án bất động sản của tổ chức, cá nhân trong nước, người Việt Nam
+định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài
+",35072b7ccbb502a4f70da0dfa400998d4b081605088012a28e655128735499d7,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_035,dev,colloquial,Một dự án bất động sản phải đáp ứng các yêu cầu gì?,answerable,real_estate_law_2023_article_11_1__intro,"[[""real_estate_law_2023_article_11_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=10,"Điều 11. Yêu cầu đối với dự án bất động sản
+",994a2911e7d8faf2e5d44cacd328a3cbceaa74ae373827b2d48b121b085bd647,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_023,test,colloquial,Nhà xây chưa xong có được đưa vào kinh doanh không?,answerable,real_estate_law_2023_article_22_1__intro,"[[""real_estate_law_2023_article_22_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=25,"Điều 22. Nhà ở, công trình xây dựng hình thành trong tương lai đưa vào
+kinh doanh
+",7bd196d1f9c31f73b07e2caadfccac539993716e96c02ab5f05aa305f65d2663,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_036,dev,colloquial,Bán nhà chưa xây xong cần tuân theo nguyên tắc nào?,answerable,real_estate_law_2023_article_23_1__intro,"[[""real_estate_law_2023_article_23_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=25,"Điều 23. Nguyên tắc kinh doanh nhà ở, công trình xây dựng hình thành
+trong tương lai
+",ad6b997f6701bcfacf572a64dff2edbc7e178f99b038ef98110d8a73f38b4283,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_024,test,colloquial,Khi nào phải bàn giao nhà hình thành trong tương lai?,answerable,real_estate_law_2023_article_27_1__intro,"[[""real_estate_law_2023_article_27_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=31,"Điều 27. Bàn giao nhà ở, công trình xây dựng hình thành trong tương lai
+",50ab9238c521532e9d8be69e68581c5c9de97a3a2eee9737d7c97ed82995e342,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_037,dev,multi_evidence,"Trong Luật Đất đai 31/2024/QH15, tìm cả Điều 32 và Điều 33 về quyền và nghĩa vụ của tổ chức trong nước được giao đất.",answerable,"land_law_2024_article_32_1__intro, land_law_2024_article_33_1__intro","[[""land_law_2024_article_32_1__intro""], [""land_law_2024_article_33_1__intro""]]",data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=26,"Điều 32. Quyền và nghĩa vụ của tổ chức trong nước, tổ chức tôn giáo,
+tổ chức tôn giáo trực thuộc được Nhà nước giao đất không thu tiền sử dụng đất
+
+---
+Điều 33. Quyền và nghĩa vụ của tổ chức trong nước được Nhà nước giao
+đất có thu tiền sử dụng đất, cho thuê đất thu tiền thuê đất một lần cho cả thời
+gian thuê
+",35875e0146f7f3c893ba6d0c8ee6c428a7623dc7e3941be2c5ff271d0253aaca,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_038,dev,multi_evidence,"Trong Luật Đất đai 31/2024/QH15, tìm cả Điều 35 và Điều 36 về quyền và nghĩa vụ của tổ chức kinh tế khi nhận chuyển nhượng hoặc góp vốn bằng quyền sử dụng đất.",answerable,"land_law_2024_article_35_1__intro, land_law_2024_article_36_1__intro","[[""land_law_2024_article_35_1__intro""], [""land_law_2024_article_36_1__intro""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=29
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=30","Điều 35. Quyền và nghĩa vụ của tổ chức kinh tế nhận chuyển nhượng quyền
+sử dụng đất, chuyển mục đích sử dụng đất
+
+---
+Điều 36. Quyền và nghĩa vụ của tổ chức kinh tế nhận góp vốn bằng quyền
+sử dụng đất; quyền sử dụng đất của tổ chức kinh tế khi giải thể, phá sản
+",f48e7c3bcdca5ef51c7756861fbea04ab7ea4c4ff89df961fc5a6e928dc7d2fa,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_025,test,multi_evidence,"Trong Luật Đất đai 31/2024/QH15, tìm cả Điều 37 và Điều 38 về quyền và nghĩa vụ của cá nhân sử dụng đất và chuyển mục đích sử dụng đất.",answerable,"land_law_2024_article_37_1__intro, land_law_2024_article_38_1__intro","[[""land_law_2024_article_37_1__intro""], [""land_law_2024_article_38_1__intro""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=31
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=34","Điều 37. Quyền và nghĩa vụ của cá nhân sử dụng đất
+
+---
+Điều 38. Quyền và nghĩa vụ của cá nhân chuyển mục đích sử dụng đất từ
+đất không thu tiền sử dụng đất sang đất có thu tiền sử dụng đất hoặc thuê đất
+",221333510b837b37f1ce49e0733a67fe2bac214f7851562cee32196fc964d24f,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_039,dev,multi_evidence,"Trong Luật Đất đai 31/2024/QH15, tìm cả Điều 39 và Điều 40 về quyền và nghĩa vụ của cộng đồng dân cư và tổ chức ngoại giao.",answerable,"land_law_2024_article_39_1__intro, land_law_2024_article_40_1__intro","[[""land_law_2024_article_39_1__intro""], [""land_law_2024_article_40_1__intro""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=34
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=35","Điều 39. Quyền và nghĩa vụ của cộng đồng dân cư sử dụng đất
+
+---
+Điều 40. Quyền và nghĩa vụ của tổ chức nước ngoài có chức năng ngoại giao
+CÔNG BÁO/Số 363 + 364/Ngày 01-3-2024 37
+",8392d44e58cb2e3c957512cc7f34ec8af2168d8b017b0c7edcb13bfd1d5df8e7,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_026,test,multi_evidence,"Trong Luật Đất đai 31/2024/QH15, tìm cả Điều 41 và Điều 42 về quyền và nghĩa vụ của người gốc Việt Nam ở nước ngoài và tổ chức có vốn nước ngoài.",answerable,"land_law_2024_article_41_1__intro, land_law_2024_article_42_1__intro","[[""land_law_2024_article_41_1__intro""], [""land_law_2024_article_42_1__intro""]]","data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=35
+data/raw/luật đất đai năm 2024/Luật đất đai 2024.pdf#page=37","Điều 41. Quyền và nghĩa vụ của người gốc Việt Nam định cư ở nước ngoài,
+tổ chức kinh tế có vốn đầu tư nước ngoài sử dụng đất để thực hiện dự án đầu
+tư tại Việt Nam
+
+---
+Điều 42. Quyền và nghĩa vụ của tổ chức kinh tế có vốn đầu tư nước ngoài
+đang sử dụng đất do nhận góp vốn bằng quyền sử dụng đất
+",9a02dead92cd382c2c849c606e829e54f64739fb1168309dea57ed37fb340e0b,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_040,dev,multi_evidence,"Trong Luật Nhà ở 27/2023/QH15, tìm cả Điều 24 và Điều 25 về nội dung và kỳ chiến lược phát triển nhà ở quốc gia.",answerable,"housing_law_2023_article_24_1__intro, housing_law_2023_article_25_1__intro","[[""housing_law_2023_article_24_1__intro""], [""housing_law_2023_article_25_1__intro""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=20
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=21","Điều 24. Nội dung Chiến lược phát triển nhà ở quốc gia
+Chiến lược phát triển nhà ở quốc gia bao gồm các nội dung chủ yếu sau đây:
+
+---
+Điều 25. Kỳ Chiến lược phát triển nhà ở quốc gia và thẩm quyền phê duyệt
+Chiến lược phát triển nhà ở quốc gia
+",75b626862b61974815e07c49b6fe676c87fc030ebdace9d0967164436a0a85cd,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_041,dev,multi_evidence,"Trong Luật Nhà ở 27/2023/QH15, tìm cả Điều 26 và Điều 27 về căn cứ và nội dung chương trình nhà ở cấp tỉnh.",answerable,"housing_law_2023_article_26_1__intro, housing_law_2023_article_27_1__intro","[[""housing_law_2023_article_26_1__intro""], [""housing_law_2023_article_27_1__intro""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=21
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=22","Điều 26. Căn cứ xây dựng và kỳ chương trình, kế hoạch phát triển nhà ở
+cấp tỉnh
+
+---
+Điều 27. Nội dung chương trình, kế hoạch phát triển nhà ở cấp tỉnh
+",82a99be6efb40e31913527bca5e629f22c280923abf9f5d0e94f8182c7eb5f28,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_027,test,multi_evidence,"Trong Luật Nhà ở 27/2023/QH15, tìm cả Điều 28 và Điều 29 về điều chỉnh và phê duyệt chương trình nhà ở cấp tỉnh.",answerable,"housing_law_2023_article_28_1__intro, housing_law_2023_article_29_1__intro","[[""housing_law_2023_article_28_1__intro""], [""housing_law_2023_article_29_1__intro""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=23
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=24","Điều 28. Điều chỉnh chương trình, kế hoạch phát triển nhà ở cấp tỉnh
+
+---
+Điều 29. Xây dựng, phê duyệt chương trình, kế hoạch phát triển nhà ở cấp tỉnh
+",95e03c16f62f09e27506b050163a3e2670169f6f41f5e5a9fc3e22364b211995,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_042,dev,multi_evidence,"Trong Luật Nhà ở 27/2023/QH15, tìm cả Điều 31 và Điều 32 về loại hình nhà ở theo dự án và quỹ đất phát triển nhà ở.",answerable,"housing_law_2023_article_31_1__intro, housing_law_2023_article_32_1__intro","[[""housing_law_2023_article_31_1__intro""], [""housing_law_2023_article_32_1__intro""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=25
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=26","Điều 31. Các loại hình nhà ở phát triển theo dự án đầu tư xây dựng nhà ở
+và tiêu chuẩn diện tích nhà ở
+
+---
+Điều 32. Quỹ đất để phát triển nhà ở
+",9e6188cc4148e01bcdc6e27512b9ed58a79050158fcf594d226bb0d04be04451,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_028,test,multi_evidence,"Trong Luật Nhà ở 27/2023/QH15, tìm cả Điều 33 và Điều 34 về yêu cầu và các giai đoạn của dự án đầu tư xây dựng nhà ở.",answerable,"housing_law_2023_article_33_1__intro, housing_law_2023_article_34_1__intro","[[""housing_law_2023_article_33_1__intro""], [""housing_law_2023_article_34_1__intro""]]","data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=26
+data/raw/Luật nhà ở năm 2024 /luat nhà ơ(08-01-2024).pdf#page=29","Điều 33. Yêu cầu đối với dự án đầu tư xây dựng nhà ở
+
+---
+Điều 34. Các giai đoạn của dự án đầu tư xây dựng nhà ở
+",387bed43f9c89687c39894bdced8499588ebd677574e211fd85e29e455ca449c,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_043,dev,multi_evidence,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm cả Điều 28 và Điều 29 về hình thức và yêu cầu kinh doanh quyền sử dụng đất có hạ tầng.",answerable,"real_estate_law_2023_article_28_1__intro, real_estate_law_2023_article_29_1__intro","[[""real_estate_law_2023_article_28_1__intro""], [""real_estate_law_2023_article_29_1__intro""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=31
+data/raw/Luật kinh doanh bất động sản.pdf#page=32
+data/raw/Luật kinh doanh bất động sản.pdf#page=33","Điều 28. Hình thức kinh doanh quyền sử dụng đất đã có hạ tầng kỹ thuật
+trong dự án bất động sản
+52 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+
+---
+Điều 29. Yêu cầu trong kinh doanh quyền sử dụng đất đã có hạ tầng kỹ
+thuật trong dự án bất động sản
+",ce122e70ee10d2611b2cf8f59231e1fec73ef031972e9cd245daf2170e7b75e3,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_044,dev,multi_evidence,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm cả Điều 30 và Điều 31 về nghĩa vụ các bên và điều kiện của đất có hạ tầng.",answerable,"real_estate_law_2023_article_30_1__intro, real_estate_law_2023_article_31_1__intro","[[""real_estate_law_2023_article_30_1__intro""], [""real_estate_law_2023_article_31_1__intro""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=33
+data/raw/Luật kinh doanh bất động sản.pdf#page=35","Điều 30. Nghĩa vụ của các bên trong chuyển nhượng, cho thuê, cho thuê
+lại quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản
+
+---
+Điều 31. Điều kiện đối với đất đã có hạ tầng kỹ thuật trong dự án bất động
+sản được chuyển nhượng quyền sử dụng đất cho cá nhân tự xây dựng nhà ở
+",a12f380798e8a43f9d5fd18f51e0285fcf764911df1ad60d42675582e5ceab4f,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_029,test,multi_evidence,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm cả Điều 32 và Điều 33 về yêu cầu và quyền nghĩa vụ của bên chuyển nhượng quyền sử dụng đất.",answerable,"real_estate_law_2023_article_32_1__intro, real_estate_law_2023_article_33_1__intro","[[""real_estate_law_2023_article_32_1__intro""], [""real_estate_law_2023_article_33_1__intro""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=36,"Điều 32. Yêu cầu đối với bên chuyển nhượng quyền sử dụng đất đã có hạ
+tầng kỹ thuật trong dự án bất động sản cho cá nhân tự xây dựng nhà ở
+
+---
+Điều 33. Quyền, nghĩa vụ của bên chuyển nhượng quyền sử dụng đất đã
+có hạ tầng kỹ thuật trong dự án bất động sản cho cá nhân tự xây dựng nhà ở
+",d2c2c2c6bd239b1ff8081a9d7df4c8aa7ef8a747ab7203d6641f28cd37a63545,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_045,dev,multi_evidence,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm cả Điều 34 và Điều 35 về quyền nghĩa vụ của bên nhận chuyển nhượng và điều kiện đất có hạ tầng.",answerable,"real_estate_law_2023_article_34_1__intro, real_estate_law_2023_article_35_1__article","[[""real_estate_law_2023_article_34_1__intro""], [""real_estate_law_2023_article_35_1__article""]]",data/raw/Luật kinh doanh bất động sản.pdf#page=37,"Điều 34. Quyền, nghĩa vụ của bên nhận chuyển nhượng quyền sử dụng
+đất đã có hạ tầng kỹ thuật trong dự án bất động sản cho cá nhân tự xây dựng
+nhà ở
+
+---
+Điều 35. Điều kiện đối với đất đã có hạ tầng kỹ thuật trong dự án bất động
+sản được chuyển nhượng, cho thuê, cho thuê lại quyền sử dụng đất cho tổ chức
+Đất đã có hạ tầng kỹ thuật trong dự án bất động sản được chuyển nhượng, cho
+thuê, cho thuê lại quyền sử dụng đất cho tổ chức phải đáp ứng các điều kiện quy
+định tại các khoản 1, 2, 3, 4, 5 và 8 Điều 31 của Luật này.
+",32e5b24c8f5b32a633b745d6eb4e5765bd32f87ade75b1654828a1ea38d4e632,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_030,test,multi_evidence,"Trong Luật Kinh doanh bất động sản 29/2023/QH15, tìm cả Điều 36 và Điều 37 về yêu cầu và quyền nghĩa vụ của bên chuyển nhượng, cho thuê quyền sử dụng đất.",answerable,"real_estate_law_2023_article_36_1__article, real_estate_law_2023_article_37_1__intro","[[""real_estate_law_2023_article_36_1__article""], [""real_estate_law_2023_article_37_1__intro""]]","data/raw/Luật kinh doanh bất động sản.pdf#page=37
+data/raw/Luật kinh doanh bất động sản.pdf#page=38","Điều 36. Yêu cầu đối với bên chuyển nhượng, cho thuê, cho thuê lại quyền
+sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản cho tổ chức
+Bên chuyển nhượng, cho thuê, cho thuê lại quyền sử dụng đất đã có hạ tầng kỹ
+thuật trong dự án bất động sản phải đáp ứng các yêu cầu quy định tại Điều 32 của
+Luật này.
+58 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2024
+
+---
+Điều 37. Quyền, nghĩa vụ của bên chuyển nhượng, cho thuê, cho thuê lại
+quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản cho tổ chức
+",c613a6fb89280abb021f11190b3f09fe4858f9a0abb5d109260c0777777a33c9,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_046,dev,appendix_form,Mẫu quyết định kiểm đếm bắt buộc ghi những thông tin nhận diện nào?,answerable,decree_102_2024_appendix_article_1_1__article,"[[""decree_102_2024_appendix_article_1_1__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=2,"Điều 1. Áp dụng biện pháp kiểm đếm bắt buộc đối với trường hợp sau:
+- Tên tổ chức/Họ và tên:
+- Địa chỉ thường trú:...
+- Địa chỉ nơi ở hiện nay:
+- Số điện thoại: ..
+- Diện tích đất dự kiến thu hồi:
+Thửa đất số .., thuộc tờ bản đồ số ... tại xã/phường/thị trấn
+- Lý do:
+Thời gian thực hiện kiểm đếm bắt buộc từ ngày ... tháng ... năm ... đến ngày
+.. tháng ... năm ...
+",c23d9145c58d9676f00a4756b9f3460a4b14683df22d9b570afac3f625bb8af4,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_047,dev,appendix_form,Mẫu cưỡng chế kiểm đếm bắt buộc cần thông tin gì về người có đất?,answerable,decree_102_2024_appendix_article_1_2__article,"[[""decree_102_2024_appendix_article_1_2__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=3,"Điều 1. Áp dụng biện pháp cưỡng chế kiểm đếm bắt buộc đối với trường
+hợp sau:
+- Tên tổ chức/Họ và tên:
+- Địa chỉ thường trú : ...
+- Địa chỉ nơi ở hiện nay:
+- Sô điện thoại: ...
+- Diện tích đất dự kiến thu hồi:
+Thửa đất số..., thuộc tờ bản đồ số ... tại xã/phường/thị trấn
+- Lý do: ..
+Thời gian thực hiện cưỡng chế kiểm đếm bắt buộc từ ngày ... tháng ... năm
+... đến ngày ... tháng ... năm ...
+",7779ab3912671534b5f5194d5f3d016c6f019293379c9bf2676287a5a0c1aac9,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_031,test,appendix_form,Mẫu điều chỉnh quyết định giao đất điền nội dung gì?,answerable,decree_102_2024_appendix_article_1_5__article,"[[""decree_102_2024_appendix_article_1_5__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=20,"Điều 1. Điều chỉnh nội dung Quyết định số... ngày..., cụ thể như sau:
+1. Các nội dung điều chinh:
+- Điều chinh...
+.thành
+- Điều chỉnh..
+.thành
+2. Giá đất tính tiền sử dụng đất/tiền thuê đất phải nộp bồ sung hoặc hoàn trả chc
+.. (đối với trường hợp phải nộp bổ sung hoặc hoàn trả
+tiều si đi dun đầl, tiền thuể đất tính thêo siả đất trong báng sữá đất thsuo quy định s.
+3
+",ba198e13fe409cf08dc24f02b5ae527f2e6c184b4a44e3ca86fa920918c84db0,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_048,dev,appendix_form,Mẫu cho phép chuyển mục đích sử dụng đất ghi đối tượng nào?,answerable,decree_102_2024_appendix_article_1_6__article,"[[""decree_102_2024_appendix_article_1_6__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=22,"Điều 1. Cho phép ... (ghi tên và địa chỉ của người sử dụng đất) đang sử dụng
+... tại xã/phường/thị trấn..., huyện/quận/thị xã/thành
+số thu tih., ch t hành phố trực thuộc trung ươn s... chuyền sang hình thức
+1. Các nội dung điều chỉnh:
+- Điều chỉnh
+.. theo Quyết định số
+... ngày.
+..thành
+- Điều chỉnh
+theo Quyết định số
+... ngày
+thành
+2. Giá đất tính tiền sử dụng đât/tiên thuê đât phải nộp bô sung hoặc hoàn trả
+cho người sử dụng đất:... (đối với trường hợp phải nộp bô sung hoặc hoàn trả tiên
+sử dụng đất, tiền thuê đất tính theo giá đất trong bảng giá đất*).
+3.
+",bd998c77ba578d455699bc9a5de5cd40c94aa98daf812ed751761da1f55af214,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_032,test,appendix_form,Mẫu gia hạn sử dụng đất thể hiện những thông tin nào?,answerable,decree_102_2024_appendix_article_1_7__article,"[[""decree_102_2024_appendix_article_1_7__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=24,"Điều 1. Gia hạn sử dụng đất cho ... (ghi tên và địa chỉ của người được giao
+đất/cho thuê đất) ... m' đất tại xã/ phường/thị trấn ..., huyện/quận/thị xã/thành phố
+thuộc tỉnh..., tỉnh/thành phô trực thuộc trung ương...
+Mục đích sử dụng đất.
+Thời hạn sử dụng đất được gia hạn là ..., kể từ ngày... tháng... năm?...
+Vị trí, ranh giới thửa đất/khu đất được xác định theo tờ trích lục bản đồ địa chính
+(hoặc tờ trích đo địa chính) số .., tỷ lệ ... do ... lập ngày ... tháng ... năm ...
+Hình thức giao đất/cho thuê đất :.
+Giá đất tính tiên sử dụng đât/tiên thuê đât phải nộp... (đôi với trường họt
+giao đất có thu tiền sử dụng đất/cho thuê đất tính theo giá đất trong bảng giá đất(*)
+Những hạn chế về quyền ",0b70fd3be908c61958f0622c4b55f8fade223c32976c2832b2e8a5ab74223012,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_049,dev,appendix_form,Mẫu hợp đồng thuê đất ghi trách nhiệm trả tiền thuê ở đâu?,answerable,decree_102_2024_appendix_article_2_12__article,"[[""decree_102_2024_appendix_article_2_12__article""]]",data/raw/nghị định 102:2024:NĐ-CP/Report Oct 28 2025.pdf#page=31,"Điều 2. Bên thuê đất có trách nhiệm trả tiền thuê đất theo quy định sau:
+1. Giá đất tính tiền thuê đất là... /m?/năm, (ghi bằng số và bằng chữ).
+2. Tiền thuê đất được tính từ ngày... tháng... năm...
+3. Phương thức nộp tiền thuê đất:
+4. Nơi nộp tiền thuê đất:
+5. Việc cho thuê đất không làm mât quyên của Nhà nước là đại diện chủ sở
+hữu toàn dân về đất đai và mọi tài nguyên nằm trong lòng đất.
+6. Nội dung khác (nếu có):
+",703090ab6248b33fc88b4de60b6e9fb716a0f5fcd4eefa728080b72730f1c9e5,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_050,dev,appendix_form,Mẫu hợp đồng bán căn hộ mô tả đặc điểm căn hộ ở đâu?,answerable,decree_96_2024_article_2_2__article,"[[""decree_96_2024_article_2_2__article""]]","data/raw/nghị định 96:2024:NĐ-CP.pdf#page=36
+data/raw/nghị định 96:2024:NĐ-CP.pdf#page=37
+data/raw/nghị định 96:2024:NĐ-CP.pdf#page=38","Điều 2. Đặc điểm của căn hộ mua bán
+Bên bán đồng ý bán và Bên mua đồng ý mua căn hộ chung cư với đặc điểm
+như sau:
+1. Đặc điểm của căn hộ mua bán:
+a) Căn hộ số: ...
+.... tại tầng (tầng có căn hộ): ..
+....,ithuộc nhà chung
+cư
+..... đường/phố (nếu có), thuộc phường/xã
+quận/huyện/thị xã
+......., tỉnh/thành phố
+b) Diện tích sử dụng căn hộ là:
+...m?. Diện tích này được tính theo
+kích thước thông thủy (gọi chung là diện tích thông thủy) theo quy định tại khoản
+6 Điều 1 của hợp đồng này và là căn cứ để tính tiền mua căn hộ quy định tại Điêu
+3 của hợp đồng này;
+Hai bên nhất trí rằng, diện tích sử dụng ghi tại điểm này chỉ là tạm tính và
+có thê tăng lên hoặc giảm đi theo thực tê đo đạc tại thời điêm ",a50309d5191bfa2bc6e7284a517c5a8c1b905c8f66947b426f18e48869d1a7b0,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_033,test,appendix_form,Mẫu hợp đồng thuê mua căn hộ ghi quyền của bên thuê mua ở đâu?,answerable,decree_96_2024_article_6_3__article,"[[""decree_96_2024_article_6_3__article""]]","data/raw/nghị định 96:2024:NĐ-CP.pdf#page=64
+data/raw/nghị định 96:2024:NĐ-CP.pdf#page=65
+data/raw/nghị định 96:2024:NĐ-CP.pdf#page=66","Điều 6. Quyền và nghĩa vụ của Bên thuê mua
+1. Quyền của Bên thuê mua:
+a) Nhận bàn giao căn hộ quy định tại Điều 2 của hợp đồng này có chất lượng
+với các thiết bị, vật liệu nêu tại bảng danh mục vật liệu xây dựng mà các bên đã
+thỏa thuận kèm theo hợp đồng này và hồ sơ căn hộ theo đúng thỏa thuận trong hợp
+đồng này;
+b) Được sử dụng ..
+...chỗ để xe ô tô/xe máy trong bãi đỗ xe của nhà
+chung cư tại vị trí số
+.. (các bên thỏa thuận cụ thể nội dung này);
+34
+c) Yêu cầu Bên cho thuê mua làm thủ tục đề nghị cấp Giấy chứng nhận theo
+quy định của pháp luật (trừ trường hợp Bên thuê mua tự nguyện thực hiện thủ tục
+này theo thỏa thuận tại điểm h khoản 2 Điều 5 của hợp đồng này);
+d) Được toàn quyền sở hữu, ",35553ea46d3a9a2456f2b4c5cbbb08f6da152a8912fbf2ff8b33bf0b48b75a63,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_051,dev,appendix_form,Mẫu hợp đồng thuê nhà ghi giá thuê ở đâu?,answerable,decree_96_2024_article_2_5__article,"[[""decree_96_2024_article_2_5__article""]]",data/raw/nghị định 96:2024:NĐ-CP.pdf#page=94,"Điều 2. Giá thuê nhà ở
+1. Giá thuê nhà ở là ......
+(Việt Nam đồng/tháng hoặc Việt Nam đồng/năm). (Bằng chữ:
+.......).
+Giá thuê này đã bao gồm: chi phí bảo trì, quản lý vận hành nhà ở và các khoản
+thuế mà Bên cho thuê phải nộp cho Nhà nước theo quy định
+• (do các
+bên thỏa thuận).
+2. Các chi phí sử dụng điện, nước, điện thoại và các dịch vụ khác do Bên thuê
+thanh toán cho bên cung cấp điện, nước, điện thoại và các cơ quan cung cấp dịch
+vụ khác.
+3. Các thỏa thuận khác (nếu có)
+",742b7b685acbab593b0e3f9af3ab9e56a9142292e5a5ca1ccd461f9a1bebf24c,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_034,test,appendix_form,Mẫu hợp đồng công trình du lịch nói về bảo hành ở đâu?,answerable,decree_96_2024_article_6_7__article,"[[""decree_96_2024_article_6_7__article""]]","data/raw/nghị định 96:2024:NĐ-CP.pdf#page=134
+data/raw/nghị định 96:2024:NĐ-CP.pdf#page=135","Điều 6. Bảo hành công trình xây dựng có công năng phục vụ mục đích du
+lịch, lưu trú
+1. Bên bán/bên cho thuê mua có trách nhiệm bảo hành công trình xây dựng có
+công năng phục vụ mục đích du lịch, lưu trú đã bán/cho thuê mua theo đúng quy
+định của Luật Kinh doanh bât động sản, Luật Nhà ở và các quy định sửa đối, bố
+sung của Nhà nước vào từng thời điềm.
+2. Khi bàn giao công trình xây dựng có công năng phục vụ mục đích du lịch,
+lưu trú cho Bên mua/bên thuê mua, Bên bán/bên cho thuê mua phải thông bảo và
+cung cấp cho Bên mua/bên thuê mua 01 bản sao biên bản nghiệm thu đưa công
+trình xây dựng có công năng phục vụ mục đích du lịch, lưu trú vào sử dụng theo
+quy định của pháp luật xây dựng để các bên",56f1f1642c88a599592d8a599f0f5f7752714aa5263d17bf5820c05d6b45db2a,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_052,dev,negative,Hiện nay khoản 1 Điều 52 Luật Đất đai còn nguyên hiệu lực không?,temporal_verification_required,,[],,,cdd854026968e9ac1776933da6651501c65c12d7635d2ce2ed699f6a205c9ff3,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_053,dev,negative,"Ngày 01/01/2026, quy định nào thay thế Điều 47 Luật Kinh doanh bất động sản?",temporal_verification_required,,[],,,6361c6f1cc8b0bf35c0dc5912d3f3528e1747db3029a93e1da1fccba31a14ce2,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_035,test,negative,Hiện nay Điều 50 Luật Nhà ở đã bị sửa đổi phần nào?,temporal_verification_required,,[],,,4a5dcc0c3dbb5bee0ceb9989e7e040f6d3e7d1f4232962bd0e5629cb22670066,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_054,dev,negative,"Ngày 15/08/2025, Điều 50 Nghị định 101/2024 còn áp dụng không?",temporal_verification_required,,[],,,ea5f55026b1789626719df4a37b71aeae08a0c243da0c61c1821b8a03702e3cf,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_036,test,negative,Văn bản nào mới nhất điều chỉnh chuyển mục đích sử dụng đất hôm nay?,temporal_verification_required,,[],,,c54b05df0a1233a5c7d3d189640022b8d841f3bded77cf301037cd09d1620aa4,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_055,dev,negative,Điều 82 Luật Đất đai có còn hiệu lực đầy đủ vào 2026 không?,temporal_verification_required,,[],,,ecb9386129c46eaf8c2e076731b98fd8227b6bc3324e634eab5ca5d46ad8a368,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_056,dev,negative,Nghị định 102/2024 đã bị sửa đổi nội dung phụ lục nào sau tháng 8/2025?,temporal_verification_required,,[],,,ff80c5c0d1e29f2ad72956dc4d71896bfc8ee05f33b5a5fa42055a9b9481e8e3,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_037,test,negative,Quy định hiện hành về cấp chứng chỉ môi giới bất động sản là bản nào?,temporal_verification_required,,[],,,0b514d511bea6893937b0092ec2683185f034a044b58e74b62be24046305f9ea,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_057,dev,negative,Mức thuế thu nhập cá nhân năm 2026 cho chuyển nhượng chứng khoán là bao nhiêu?,unanswerable_in_corpus,,[],,,2bd3a958d35748cf0aa27fe4695940af8df65c6c55f25923cc22b7dd5e4325c3,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_038,test,negative,Thông tư nào quy định biểu phí công chứng bản sao mới nhất?,unanswerable_in_corpus,,[],,,7d21af7465b7840e7ce60eb7e42dba137e1813febab803ed1b439dcfd967b4ef,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_058,dev,negative,Quy trình cấp phép khai thác khoáng sản biển trong luật chuyên ngành là gì?,unanswerable_in_corpus,,[],,,c4d607ba2f11813e6e9f4e37d2242d5d907e2ffc0c1df8591a6a658737e368c3,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_059,dev,negative,Điều kiện đăng ký nhãn hiệu quốc tế theo Luật Sở hữu trí tuệ là gì?,unanswerable_in_corpus,,[],,,0a01c949eb130d2a0fc0b2f5490e84b6307c53c0a103945a88151c707e315a1d,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_039,test,negative,Hồ sơ xin giấy phép kinh doanh dịch vụ lữ hành quốc tế gồm gì?,unanswerable_in_corpus,,[],,,888e7cd348cf4d090795e5d32d4247a0cbe01b1b96db78cd2895c8fba3c1bdcd,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_dev_060,dev,negative,Quy định chuyên ngành về kiểm định an toàn đập thủy điện là gì?,unanswerable_in_corpus,,[],,,6c34f6e844bfa7734333a694907d7a5e16ff192d23b5f5a89daf67c372723b0a,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.
+legal_test_040,test,negative,Hạn nộp thuế giá trị gia tăng theo tháng của doanh nghiệp năm 2026 là khi nào?,unanswerable_in_corpus,,[],,,9c0f4db4c69269611d018a42ed643d42ae8bfe4c1fa4f32bd81b4384aff99dde,approved,Project Owner,Project Owner xác nhận đã đối chiếu đủ 100 dòng với PDF/DOC nguồn trong hội thoại ngày 24/10/2026.

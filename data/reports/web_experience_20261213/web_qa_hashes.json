@@ -1,0 +1,52 @@
+{
+  "scope": "Independent local UI review after 36-check accepted verification; mutable task/final packaging metadata excluded",
+  "verdict": "PASS local web usability/DOM/source-boundary controls; not legal-quality acceptance",
+  "source_hashes": {
+    "src/web/index.html": "e531e3b07d84dd907e03a6d546ff27c2c19a6390a1be465ea060d0e3117681f6",
+    "src/web/styles.css": "b6b2250130256cf5ec7b35717d4ff12799da2b35fa79a055dd4e113d6fafe822",
+    "src/web/app.js": "3ec25a8eb818101adcc9c32dc7fb7f1768ae7d46468c784d43c0cc43385417b6",
+    "src/web/favicon.svg": "ce3a0de4c6841d87d4e0a28324d7cf850a118c994119608f3702de7e43d0e0d2",
+    "scripts/serve_legal.py": "719f519acbbb0bf0a456f2e623e6bc51651c50fcf866adf303c4e2c5c44305f4",
+    "tests/test_web_ui.mjs": "2a9acd2b30913621d0d78520949cdb0f39798b77bb781e3be5dcea5e79d3624e",
+    "md/README_LOCAL_RAG.md": "1015782dd25e400d2deefbe845d785cef354c9110e76ff6a0e529a1fd3d06d32"
+  },
+  "checks": {
+    "accepted_browser_checks": 36,
+    "accepted_browser_errors": 0,
+    "leader_reported_backend_tests": 13,
+    "leader_reported_backend_seconds": 4.6,
+    "independent_test_or_browser_runs": 0,
+    "independent_inference_runtime_network_calls": 0,
+    "initial_recorded_physical_model_requests": 1,
+    "accepted_repeat_physical_model_requests": 0,
+    "frozen_inputs_unchanged": 22,
+    "prior_benchmark_artifacts_unchanged": 49,
+    "backend_change": "favicon static allowlist only",
+    "mobile_focus_finding": "WEB-QA-001 resolved",
+    "actual_retrieval_only_contract_browser_flow": "PASS one finding/source, zero browser-history entries"
+  },
+  "files": {
+    "data/reports/web_experience_20261213/before.tar.gz": "4cac3f6c6cca3be01d31717e285dc13d972e4507b89be70a2dbd60c4ddfe5344",
+    "data/reports/web_experience_20261213/before_hashes.json": "a3ee738c7651d4a16276e043fcee33caf89ab84260b464eb6d0f3197d78d5a4f",
+    "data/reports/web_experience_20261213/input_preservation.json": "f15e452131f351548cbdbf053a3b9b6552f805d52ffc109eab376cc042a8955a",
+    "data/reports/web_experience_20261213/actual-generation.json": "088b14f236124523ab9861b5a3a9dbde8b87eb47e803c5b4809f31a65fa88f50",
+    "data/reports/web_experience_20261213/downloads/dia-luat-tra-cuu.txt": "ef68e97c0d69a6cf46288efa88e7555827b25f296bae9f19ea624c7cdb99bf31",
+    "data/reports/web_experience_20261213/accepted_verification/mobile-library.png": "0cb28f6d8d0e759e2bf6c7d20fbf00b913f61cadc17a090264e65b1a45f4ce62",
+    "data/reports/web_experience_20261213/accepted_verification/desktop-answer.png": "d1bd029fea3b0741a7d96fd080d8ebda45132b8aa02c35da29784b22d5724423",
+    "data/reports/web_experience_20261213/accepted_verification/mobile-menu.png": "4c6e3c4774ff375f17ac63132214606f363cdbaf17f017a2737dfb50a9a214c0",
+    "data/reports/web_experience_20261213/accepted_verification/desktop-working.png": "ae3eb58ce6bd1fe067343080951400bfc4546be98db06e8b81d39c1e4fd23304",
+    "data/reports/web_experience_20261213/accepted_verification/desktop-library.png": "754f3faadb1f5698181ae9bd955d7b3feb56a3a8858a8a0a4099edd99e11e53f",
+    "data/reports/web_experience_20261213/accepted_verification/browser_qa.json": "4414d964c5fa79da6ac1b63a12ac8778f18016ce27fef41839dc6f0799f38eac",
+    "data/reports/web_experience_20261213/accepted_verification/desktop-contract.png": "6ed989e5cdb4a13884009b80c0a9ae818d7a7e5f3d74e781771fe6bdb787f211",
+    "data/reports/web_experience_20261213/accepted_verification/actual-generation.json": "8705669fc5e1ecd7852cd8ae1999bda92fbf2086612e484dea3ae992a4d3c8c8",
+    "data/reports/web_experience_20261213/accepted_verification/desktop-home.png": "af228aa073e3c701092f55fd9bb7873359e72f956a59f31a4206eb7f40a9a64e",
+    "data/reports/web_experience_20261213/accepted_verification/mobile-home.png": "20b8aeb7c63439a1f8e084b138f79a1a03eddca3060a6963b9c425ba935d2e3e",
+    "data/reports/web_experience_20261213/accepted_verification/downloads/dia-luat-tra-cuu.txt": "ef68e97c0d69a6cf46288efa88e7555827b25f296bae9f19ea624c7cdb99bf31",
+    "data/reports/web_experience_20261213/web_qa.md": "c2bbd3105f60a701cbb71b6f8c834b700c86590be9150dfe84248c9ebcbd1cc4",
+    "data/reports/web_experience_20261213/api_verification.json": "149981a44fb4fb4b2bdb515f708235ea2d37976e212a3f549c3490d39935fcaa",
+    "data/reports/web_experience_20261213/contract_browser_qa.json": "59a3f79fe688d9cc82f20e89da8d562c5e99e4efdd428bcb167627b0c2c456e0",
+    "data/reports/web_experience_20261213/contract_preview.mjs": "4362f77d1ad2d136be6dc8e2bb02ffd8952c58cf5cc8839d6ce65949497bff5b",
+    "data/reports/web_experience_20261213/desktop-contract-result.png": "d9835ee3887397152e4d02f54bda39da1e1e63db5b54dbe3c7e7ec9182829b48",
+    "data/reports/web_experience_20261213/implementation_report.md": "0322c21b43b264df92e360ca9b1b42335263a7c6612056295e8874001b6cc042"
+  }
+}

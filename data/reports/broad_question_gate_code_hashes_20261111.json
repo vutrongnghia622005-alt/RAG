@@ -1,0 +1,10 @@
+{
+  "src/generation/legal_answer.py": "7cd23e2bf3aa7fe39f5909d1d364db8f3a89242915fcc8439ac3499560198fd6",
+  "src/generation/legal_pipeline.py": "c40981d1c2b039716e9519c3c619d1d1a57c21748990de9acf886e6260ff9a3d",
+  "scripts/answer_legal_question.py": "ab86781f36e7da6a3d485d35d7204f5cb3a3266c4f9a8827ada2f004dcad80f9",
+  "scripts/chat_legal.py": "7922ede61943dbd0a21ced91aa780c913b02f3731f809a76599b20cef7e643c8",
+  "tests/test_legal_answer.py": "23b1158b11affa70ac0fc0614d549985c7580dd59de3d2d5d38a21ff10f9a37e",
+  "tests/test_legal_pipeline.py": "34a420adac40b55fcb915c0a2ccf6001ba56d8ff7f48adb558852adc058adc34",
+  "tests/test_terminal_chat.py": "755aad31eb95c17c3b0af0d632d0854814ea4e3646888d1db02baa395103dabb",
+  "md/README_LOCAL_RAG.md": "47302f7e00400ee1935606be908e0af572b41a05455113ebc2050f3c779c65f1"
+}

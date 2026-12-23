@@ -1,0 +1,77 @@
+{
+  "valid": true,
+  "input_tokens": 120,
+  "output_token_budget": 256,
+  "request_body": {
+    "model": "legal-qwen35-4b-q4",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Chỉ trả JSON {\"claims\":[{\"text\":\"...\",\"sources\":[{\"citation_id\":\"S2\",\"quote\":\"...\"}]}]}. Đây là kiểm thử định dạng bằng dữ liệu giả. Trả đúng hai claims, theo thứ tự Khoản 1: [S2] rồi Khoản 2: [S3]. Mỗi text gồm nhãn Khoản và một câu ngắn. Mỗi claim chỉ dẫn đúng nguồn tương ứng, quote đúng bốn từ được cung cấp."
+      },
+      {
+        "role": "user",
+        "content": "[S2] nội dung thứ nhất\n[S3] nội dung thứ hai"
+      }
+    ],
+    "max_tokens": 256,
+    "temperature": 0,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "grammar": "root ::= \"{\" ws \"\\\"claims\\\"\" ws \":\" ws claims \"}\" ws\nclaims ::= \"[\" ws claim (\",\" ws claim){1,1} \"]\" ws\nclaim ::= \"{\" ws \"\\\"text\\\"\" ws \":\" ws string \",\" ws \"\\\"sources\\\"\" ws \":\" ws sources \"}\" ws\nsources ::= \"[\" ws source (\",\" ws source)* \"]\" ws\nstring ::= \"\\\"\" char+ \"\\\"\" ws\nchar ::= [^\"\\\\\\x7F\\x00-\\x1F] | [\\\\] ([\"\\\\/bfnrt] | \"u\" [0-9a-fA-F]{4})\nws ::= [ \\t\\n\\r]{0,8}\nsource ::= source-0 | source-1\nsource-0 ::= \"{\" ws \"\\\"citation_id\\\"\" ws \":\" ws \"\\\"S2\\\"\" ws \",\" ws \"\\\"quote\\\"\" ws \":\" ws (\"\\\"nội dung thứ nhất\\\"\") ws \"}\" ws\nsource-1 ::= \"{\" ws \"\\\"citation_id\\\"\" ws \":\" ws \"\\\"S3\\\"\" ws \",\" ws \"\\\"quote\\\"\" ws \":\" ws (\"\\\"nội dung thứ hai\\\"\") ws \"}\" ws\n"
+  },
+  "result": {
+    "model": "legal-qwen35-4b-q4",
+    "answer": "{\"claims\":[{\"text\":\"Khoản 1: Nội dung thứ nhất từ nguồn S2.\",\"sources\":[{\"citation_id\":\"S2\",\"quote\":\"nội dung thứ nhất\"}]},{\"text\":\"Khoản 2: Nội dung thứ hai từ nguồn S3.\",\"sources\":[{\"citation_id\":\"S3\",\"quote\":\"nội dung thứ hai\"}]}]}",
+    "usage": {
+      "completion_tokens": 72,
+      "prompt_tokens": 120,
+      "total_tokens": 192,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 80.62934339398635,
+    "provider_model_revision": null,
+    "system_fingerprint": "b12242-3b4d6ab3f",
+    "raw_payload": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"claims\":[{\"text\":\"Khoản 1: Nội dung thứ nhất từ nguồn S2.\",\"sources\":[{\"citation_id\":\"S2\",\"quote\":\"nội dung thứ nhất\"}]},{\"text\":\"Khoản 2: Nội dung thứ hai từ nguồn S3.\",\"sources\":[{\"citation_id\":\"S3\",\"quote\":\"nội dung thứ hai\"}]}]}"
+          }
+        }
+      ],
+      "created": 1794475393,
+      "model": "legal-qwen35-4b-q4",
+      "system_fingerprint": "b12242-3b4d6ab3f",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 120,
+        "total_tokens": 192,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-JnsVAUgw2geZYdQ54gYji9m1IrWwHk2Z",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 120,
+        "prompt_ms": 7402.361,
+        "prompt_per_token_ms": 61.686341666666664,
+        "prompt_per_second": 16.211044016902175,
+        "predicted_n": 72,
+        "predicted_ms": 73136.201,
+        "predicted_per_token_ms": 1030.087338028169,
+        "predicted_per_second": 0.9707914689197488
+      }
+    },
+    "request_sha256": "0ac599171500d4d655bdbc7b938839cc6e5715ed6bf36fb5e43ca85836300950"
+  }
+}

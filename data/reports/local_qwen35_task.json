@@ -1,0 +1,87 @@
+{
+  "task_id": "local_qwen35_20261110",
+  "title": "Run local legal RAG with Qwen3.5-4B CPU",
+  "owner": "root",
+  "priority": "high",
+  "status": "QA_PASSED",
+  "goal": "Runnable local pipeline and actual six DEV smoke run",
+  "scope": [
+    "local CPU llama.cpp",
+    "existing B retriever",
+    "evidence gate",
+    "structured citations",
+    "fallback",
+    "logs and handoff"
+  ],
+  "inputs": [
+    "md/công việc cần thực hiện.md",
+    "frozen corpus and B retrieval"
+  ],
+  "expected_outputs": [
+    "working runtime command",
+    "model manifest",
+    "smoke report",
+    "QA report"
+  ],
+  "acceptance_criteria": [
+    "GGUF SHA verified",
+    "private Docker network",
+    "exact server token count",
+    "<=3 generation requests on six DEV",
+    "blocked queries send zero generations",
+    "fallback branches tested"
+  ],
+  "dependencies": [
+    "Docker Desktop",
+    "public model download",
+    "human labels for TEST quality acceptance"
+  ],
+  "allowed_tools": [
+    "local shell",
+    "web primary docs",
+    "worker/QA"
+  ],
+  "allowed_paths": [
+    "src/generation",
+    "scripts",
+    "evaluation",
+    "tests",
+    "models",
+    "data/reports",
+    "md",
+    "checkpoints"
+  ],
+  "attempt_count": 1,
+  "artifacts": [
+    "compose.local-rag.yaml",
+    "md/README_LOCAL_RAG.md",
+    "models/local_qwen35_manifest.json",
+    "data/reports/local_qwen35_execution_20261110.md",
+    "data/reports/generation_dev_local_qwen35_smoke_v2",
+    "data/reports/local_qwen35_semantic_review_20261110.csv"
+  ],
+  "test_evidence": [
+    "28 unittest PASS",
+    "GGUF SHA independently verified",
+    "synthetic API PASS",
+    "live CLI retrieval B + generation PASS",
+    "six DEV: 3 drafts/2 insufficient/1 temporal, 3 generation requests",
+    "snapshot SHA matches run manifest"
+  ],
+  "risks": [
+    "CPU latency",
+    "pending TEST human review"
+  ],
+  "last_update": "2026-11-10",
+  "remaining_quality_work": [
+    "9 DEV labels and 40 TEST v2 labels need human review",
+    "claim semantic decisions pending",
+    "article legal validity pending"
+  ],
+  "runtime_state": "stopped_after_smoke_to_free_RAM",
+  "director_decision": {
+    "decision": "APPROVE",
+    "scope": "local runtime technical handoff only",
+    "quality_acceptance": "NOT_VERIFIED"
+  }
+}

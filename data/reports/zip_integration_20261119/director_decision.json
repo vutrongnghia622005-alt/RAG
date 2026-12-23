@@ -1,0 +1,23 @@
+{
+  "task_id": "zip_integration_20261119",
+  "decision": "APPROVE",
+  "status": "DONE",
+  "at_utc": "2026-11-19T08:07:26.460079+00:00",
+  "scope": "Localweb/API/service integration over existing accepted legalRAG; not acceptance of modelaccuracy or currentlegalvalidity",
+  "evidence": [
+    "qa.md",
+    "package_qa.json",
+    "api_smoke_summary.json",
+    "browser_smoke_summary.json",
+    "integrity.json"
+  ],
+  "runtime_left_running": "http://127.0.0.1:8765",
+  "checkpoint": "checkpoints/zip_integration_20261119.tar.gz",
+  "checkpoint_sha256": "322adc9344893531643ba12232ed684616c65b2aa1289fa9fa6f1f5eb976be56",
+  "package_state": "Immutable package records APPROVAL_PENDING before package QA; live task and this external decision finalize DONE. Source unchanged.",
+  "limits": [
+    "Same localmodel; no new50questionbenchmark",
+    "Legal effect and legalsemanticquality require review",
+    "Contractsupport is source-assisted review, not certifiedaudit"
+  ]
+}

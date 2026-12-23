@@ -1,0 +1,87 @@
+{
+  "task_id": "output_budget_20261112",
+  "title": "Account for detailed output length when planning legal answers",
+  "owner": "root",
+  "priority": "high",
+  "status": "BLOCKED",
+  "goal": "Prevent Article45 response being cut at1024tokens despite enoughcontextspace",
+  "scope": [
+    "detailed-only adaptive output budget up to2048 within4096context",
+    "output-aware sourcebatch planning",
+    "specific publicfailuremessage and real Article45proof"
+  ],
+  "inputs": [
+    "local_bb618828aa7a input2033/output1024/finish_reasonlength/247.4sgeneration",
+    "full9sourcesvalidated"
+  ],
+  "expected_outputs": [
+    "budget-aware context/client/planner fix",
+    "regressions",
+    "same-question actualreview andreport"
+  ],
+  "acceptance_criteria": [
+    "all9Article45chunks stillselected/validated",
+    "every generation request input+output+64<=4096; oversized token-count probes never sent to generation",
+    "count/generate identicalbody andplannedoutputbudget",
+    "legacy384andpreviousdefaultsunchanged",
+    "source/citation/groupvalidationpreserved",
+    "failed/incompleteanswersnotcached",
+    "actualArticle45 completesorremainingsemantic/runtime limits disclosed"
+  ],
+  "dependencies": [
+    "localmodelserver",
+    "currentall-source pipeline"
+  ],
+  "allowed_tools": [
+    "Worker",
+    "independentQA",
+    "localPython",
+    "Docker"
+  ],
+  "allowed_paths": [
+    "src/generation/detailed_pipeline.py",
+    "src/generation/qwen38_client.py",
+    "scripts/chat_legal.py",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints",
+    ".cache/legal_answers"
+  ],
+  "attempt_count": 2,
+  "artifacts": [
+    "checkpoints/output_budget_before_20261112.tar.gz",
+    "data/reports/output_budget_20261112.md",
+    "data/reports/output_budget_hashes_20261112.json",
+    "data/reports/output_budget_article45_20261112.json",
+    "data/reports/output_budget_article45_20261112_audit.jsonl",
+    "data/reports/rejected_clause_coverage_cache_20261112.json"
+  ],
+  "test_evidence": [
+    "Independent QA109tests PASS;all9sourcesunchanged",
+    "Actualnew:2055input,1977budget,847output,JSONcomplete,total242.902s",
+    "SemanticcompletenessFAIL:onlyClauses1–3,omits4–8;knownbadcachequarantined",
+    "Whole-Article integration blocked in child clause_coverage_20261112 after three repair cycles; decoder experiments rejected, source-coverage guards retained; no full legal answer accepted"
+  ],
+  "risks": [
+    "longanswersonCPUcanstilltakesminutes",
+    "tokencompletiondoesnotprovelegalcorrectness"
+  ],
+  "last_update": "2026-11-12T04:52:10.784926+00:00",
+  "director_decision": {
+    "decision": "REVISE",
+    "scope": "Whole-Article acceptance",
+    "reason": "Adaptive token budgets pass technical checks, but real full-answer generation remains invalid. Child report records integration FAIL and safe decoder rollback.",
+    "at": "2026-11-12T04:52:10.784926+00:00"
+  },
+  "history": [
+    {
+      "status": "BLOCKED",
+      "actor": "root",
+      "at": "2026-11-12T04:52:10.784926+00:00",
+      "evidence": "See clause_coverage_task_20261112 and actual HTTP500 artifacts; no further model experiments in this task."
+    }
+  ],
+  "superseded_by": "per_clause_speed_20261112",
+  "resolution_note": "Rejected historical experiments retained; requested whole-Article functionality resolved by v12source-isolatedgeneration, independently verified all8Article45clauses in373.126seconds. See currenttask/report."
+}

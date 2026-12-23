@@ -1,0 +1,121 @@
+{
+  "task_id": "current_benchmark_50_20261119",
+  "title": "Run50questionbenchmarkagainstcurrentdetailedArticleClausepipeline",
+  "owner": "root + article_final_qa",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Fresh50questionresultswithanswer-source-score-latencytableforownerreview",
+  "scope": [
+    "New evaluationrunner only,currentproductcodeunchanged",
+    "Samefrozen50questionsandaccepted6405chunkcorpus",
+    "search_for_answer B + detailed answer_from_retrieval allow_broad=True",
+    "Fresh retrieval, noanswercache; gold only postrunscoring",
+    "StageencoderretrievalseparatelythenlocalQwen generation",
+    "Serialcheckpointed50answersandCSV/MDreport,visibleinexistingwebbenchmarktab",
+    "Qwen may be temporarily stopped only after idle-slot proof for memory-limited encoder stage; web kept running; restore Qwen immediately after retrieval"
+  ],
+  "inputs": [
+    "evaluation/legal_benchmark_50.jsonl",
+    "data/processed/chunks_legal.jsonl",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl",
+    "src/generation/legal_answer.py",
+    "src/generation/legal_pipeline.py",
+    "src/generation/detailed_pipeline.py",
+    "src/generation/qwen38_client.py",
+    "src/retrieval/legal_retriever.py",
+    "src/services/legal_service.py",
+    "scripts/answer_legal_question.py"
+  ],
+  "expected_outputs": [
+    "newrunmanifest",
+    "retrieval50",
+    "answers50",
+    "requestattempts/debug",
+    "scores_50.csv",
+    "benchmark_report.md",
+    "QA"
+  ],
+  "acceptance_criteria": [
+    "50ordereduniquequestionIDsandanswerrecords",
+    "Currentpipelineparametersrecorded, noTop5generationcap/cacheanswerreuse",
+    "Parentgoldmetricuseschildmappingandlabelscoverageproxy",
+    "Realrequest/token/timingcountsreported;blocked0requestsretained",
+    "Noalterationdataset/corpus/core or tuningduringrun",
+    "No paidrequests or automaticqwenstop; webremainsrunning",
+    "IndependentQAverifieshashes50rowsmetricsandrequestcounts"
+  ],
+  "dependencies": [
+    "ExistinglocalDockerQwen/appimages"
+  ],
+  "allowed_tools": [
+    "LocalPython",
+    "Dockerlocal",
+    "Worker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "evaluation/benchmark_current_50.py",
+    "tests/test_current_benchmark_50.py",
+    "data/reports/current_benchmark_task_20261119",
+    "data/reports/legal_benchmark_50_20261119_current_v1",
+    "checkpoints",
+    "data/reports/legal_benchmark_50_20261119_current_v2"
+  ],
+  "attempt_count": 3,
+  "budget_limit": "Noexternal/paidinference; max3evaluationrunnerrepaircycles;donotretryambiguousorphanmodelattempts",
+  "artifacts": [
+    "baseline_hashes.json",
+    "evaluation/benchmark_current_50.py",
+    "tests/test_current_benchmark_50.py",
+    "data/reports/legal_benchmark_50_20261119_current_v2/scores_50.csv",
+    "data/reports/legal_benchmark_50_20261119_current_v2/summary.json",
+    "data/reports/legal_benchmark_50_20261119_current_v2/case_notes.md",
+    "correct_report_timing.py",
+    "qa.md",
+    "verification_hashes.json",
+    "package_manifest.json",
+    "checkpoints/current_benchmark_50_20261119.tar.gz",
+    "package_qa.json",
+    "director_decision.json"
+  ],
+  "test_evidence": [
+    "Evaluation-only6unitchecksPASS0.212s; productbaselineunchanged",
+    "V1 instrumentation FAIL: list diagnostics unpacked before answercheckpoint; preserve1orphancompletedrequest, no in-place retry",
+    "V2 instrumentationfix storespublicanswerfirst andnestsdiagnostics;7unitchecksPASS inclmock50listdiagnostics/ledger/nocache",
+    "Actualv2 completed50orderedanswers:35request,34structuredreviewdrafts,1lengthfail,5multievidenceblocked,10negativeblocked",
+    "Sourcegroupsselected40of40; meanpositiveproxyscore89.0,notlegalsemanticaccuracy",
+    "Actualusage12349input+5812output=18161; reporttimingreconciledn35,p5029.0304/p9550.4169;oldreportsretained",
+    "Independentprefix28integrityPASS;contentspotfindingsQ026missing50percent/Q028lawnumber;final50QApending",
+    "FinalindependentQA PASS integrity/reporting:50cases35requests34drafts1length15blocks;source/gates50/contexts35rebuilt;allproxy/tokens/timingrecomputed",
+    "ContentfindingsQ009/Q026/Q028+multigateblocked retained;notlegalacceptance"
+  ],
+  "risks": [
+    "LocalCPUrunmaytaketensofminutes",
+    "Goldsource-checkeddraftnotlegalacceptance",
+    "Historical10Novstandardbenchmarknotdirectlycomparablescore"
+  ],
+  "last_update": "2026-11-19T14:51:44.604905+00:00",
+  "attempt_count_definition": "Evaluation/report repair passes, not number of complete model benchmark runs",
+  "status_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "at": "2026-11-19T14:50:45.876253+00:00",
+      "scope": "Measurementintegrity,notmodelquality"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/leader",
+      "at": "2026-11-19T14:50:45.876253+00:00"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/director",
+      "at": "2026-11-19T14:51:44.604905+00:00",
+      "decision": "APPROVE",
+      "scope": "Completed benchmark measurement/report, not model/legal acceptance"
+    }
+  ]
+}

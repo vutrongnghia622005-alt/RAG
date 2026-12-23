@@ -1,0 +1,20 @@
+{
+  "task_id": "article_scope_routing_20261112",
+  "decision": "APPROVE",
+  "status": "DONE",
+  "actor": "root/director",
+  "decided_at_utc": "2026-11-13T00:36:59.471732+00:00",
+  "scope": "User-authorized local Article/Clause retrieval and model context routing",
+  "evidence": [
+    "data/reports/article_scope_routing_qa_20261112.md",
+    "data/reports/article_scope_package_qa_20261113.json"
+  ],
+  "package": "checkpoints/article_scope_v14_20261113.tar.gz",
+  "package_sha256": "438930e7bc309b70813160363b0c137f594bc45e49bad6f7f5849246d896c6eb",
+  "package_state_note": "Immutable archive captures task APPROVAL_PENDING before package QA; this external decision and live task record finalize DONE. Code and reviewed outputs unchanged.",
+  "limitations": [
+    "No current legal effect verification",
+    "148 tests plus one native Article45 answer; no new50questionbenchmark",
+    "Targeted snapshot requires existing corpus/index/localmodelruntime"
+  ]
+}

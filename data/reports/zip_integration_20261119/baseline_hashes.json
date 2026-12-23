@@ -1,0 +1,15 @@
+{
+  "scripts/answer_legal_question.py": "8043cd856bbcd30ff7dbdbe41a17b4af66197347ea07ba61e74c0d5d7996092a",
+  "scripts/local_rag.sh": "9ea355577b3eac70ed7101b19e00301fe017ee17f2bdb7d21b4628469dc84b9a",
+  "compose.local-rag.yaml": "af3f8b63fc4bdb1daf4199f82315ac1a632758f4879c95acc60e82b6b9500789",
+  "md/README_LOCAL_RAG.md": "b459c523ab0ee900a071e2f56c9b3dc55cf5ca5c1002d5249b5a8402e948ae5f",
+  "src/generation/legal_pipeline.py": "9b88159fc86c3d139974350a3eb6c5c15b814c3b7db53db0902d5279ee150b92",
+  "src/generation/detailed_pipeline.py": "2a4a313a8d4cde92bd59ee6d493a8aef7d74b4847dcb7c9ced5ba29d0a2d1252",
+  "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+  "src/retrieval/legal_retriever.py": "cd267cb810a2122f907e5c3db02f09b49688792c06c5962ebe8ca870c06ef383",
+  "data/processed/chunks_legal.jsonl": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy": "e283246f5028a97b96f69e9975502224288d17d8ab0918f08bb530dca401a4b9",
+  "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl": "b30c6207c3f8aeffaddb75fcaa52a7d23a51a018fd8181cc19016a794a2f23b5",
+  "evaluation/legal_benchmark_50.jsonl": "a62f1f294967d2f8f753ff838ab5dfe0b3661bcd731939147ed33e34e36ddec3"
+}

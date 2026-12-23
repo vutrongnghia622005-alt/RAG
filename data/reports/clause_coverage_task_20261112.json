@@ -1,0 +1,159 @@
+{
+  "task_id": "clause_coverage_20261112",
+  "title": "Require requested whole-Article clause coverage in model output",
+  "owner": "clause_coverage_worker",
+  "priority": "high",
+  "status": "BLOCKED",
+  "goal": "Require every selected substantive clause in explicit whole-Article answers; reject incomplete full-answer cache.",
+  "scope": [
+    "Metadata-driven whole-Article source coverage contract",
+    "Ordered per-source detailed decoding where compatible with requested groups",
+    "Fresh and cached answer coverage validation with honest partial results",
+    "Terminal coverage display, independent QA and one local Article 45 trial"
+  ],
+  "inputs": [
+    "Previous response had valid JSON but addressed only clauses 1–3 of Article 45",
+    "Nine validated Article 45 chunks; detailed pipeline and adaptive output budgets"
+  ],
+  "expected_outputs": [
+    "Generic coverage fix and regression tests",
+    "Independent QA report and actual Article 45 review"
+  ],
+  "acceptance_criteria": [
+    "Whole-Article answers require all selected non-intro sources",
+    "Missing required sources keep answer_complete false and prevent full-answer caching",
+    "Ungrouped whole-Article schema binds each ordered section to its source",
+    "Legacy and non-whole detailed requests remain compatible",
+    "All selected input text and offsets remain preserved",
+    "Actual Article 45 output receives independent content and exception-scope review"
+  ],
+  "dependencies": [
+    "output_budget_20261112"
+  ],
+  "allowed_tools": [
+    "Worker",
+    "Independent QA",
+    "Local Python",
+    "Primary documentation reads",
+    "Root local Docker verification"
+  ],
+  "allowed_paths": [
+    "src/generation/detailed_pipeline.py",
+    "src/generation/qwen38_client.py",
+    "tests/test_detailed_generation.py",
+    "data/reports",
+    "checkpoints"
+  ],
+  "attempt_count": 3,
+  "artifacts": [
+    "checkpoints/clause_coverage_before_20261112.tar.gz",
+    "data/reports/rejected_clause_coverage_cache_20261112.json",
+    "data/reports/clause_coverage_20261112.md",
+    "data/reports/clause_coverage_hashes_20261112.json",
+    "data/reports/clause_coverage_qa_20261112.md",
+    "data/reports/clause_coverage_article45_20261112.json",
+    "data/reports/clause_coverage_article45_20261112_audit.jsonl",
+    "checkpoints/clause_coverage_timeout_before_20261112.tar.gz",
+    "data/reports/clause_coverage_article45_retry_20261112.json",
+    "data/reports/clause_coverage_article45_retry_20261112_audit.jsonl",
+    "data/reports/clause_coverage_native_failure_20261112.log",
+    "data/reports/clause_schema_smoke_20261112.py",
+    "data/reports/clause_schema_smoke_20261112.json",
+    "data/reports/clause_coverage_article45_v5_20261112.json",
+    "data/reports/clause_coverage_article45_v5_20261112_audit.jsonl",
+    "data/reports/clause_coverage_v5_native_failure_20261112.log",
+    "checkpoints/clause_coverage_safe_20261112.tar.gz",
+    "checkpoints/clause_coverage_safe_20261112.tar.gz.sha256",
+    "data/reports/clause_schema_smoke_20261112_request.json"
+  ],
+  "test_evidence": [
+    "Independent QA: 120 tests PASS in 3.981 seconds; six frozen code hashes match",
+    "Actual old three-claim response replay: input processing 9/9, required-source coverage 3/8; partial and not cached",
+    "Actual revised local Article 45 request running",
+    "Actual v4 trial: 2197 input, 1835 output budget; endpoint_timeout at360.234seconds; total362.024seconds; no draft/cache",
+    "Revision2 independent QA: 121 tests PASS in5.473seconds, all seven hashes match",
+    "Actual 600second retry: endpoint_http_500 after359.229seconds; total359.990seconds; no draft or cache",
+    "Server log: 1835 generated tokens, malformed duplicate claims arrays and unconstrained full-source quotes; peg-native parse error",
+    "Final schema v5: ordinary items/oneOf with exact count and post-order validation; worker34focusedtestsPASS",
+    "Native two-source decoder smoke PASS:120input,72output,finish_reasonstop,19.747seconds; correct order/headers/citations/short quotes",
+    "Final v5 independent QA:122 tests PASS in6.822seconds, seven hashes match; native smoke request hash independently reproduced",
+    "Final actual v5 FAIL: endpoint_http_500 after472.653seconds, total473.657seconds; all nine chunks selected/validated; no complete answer/cache",
+    "Backend output again contains seven repeated claims keys and unrestricted full-source quotes; truncated at1835outputtokens",
+    "Final v6 safety rollback independent QA:122testsPASS in4.116seconds; seven file hashes, archive entries/manifest and archiveSHA verified; no model call after rollback"
+  ],
+  "risks": [
+    "Required citation coverage does not prove every legal condition was paraphrased accurately",
+    "Long answers still take minutes on the current CPU"
+  ],
+  "last_update": "2026-11-12T04:53:05.476121+00:00",
+  "history": [
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root",
+      "at": "2026-11-12T04:23:44.509941+00:00",
+      "evidence": "Worker stable handoff; all three core files frozen; independent QA assigned."
+    },
+    {
+      "status": "REVISION_REQUIRED",
+      "actor": "root",
+      "at": "2026-11-12T04:30:57.268905+00:00",
+      "evidence": "Actual model accepted tuple schema but exceeded 360-second deadline; no complete answer was served."
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root",
+      "at": "2026-11-12T04:30:57.268905+00:00",
+      "evidence": "Narrow revision2: detailed timeout600seconds, visible batch timeout; preserve source/schema/budgets/legacy; worker33focusedtestsPASS."
+    },
+    {
+      "status": "REVISION_REQUIRED",
+      "actor": "root",
+      "at": "2026-11-12T04:38:24.205872+00:00",
+      "evidence": "Actual native decoder failed the tuple schema with HTTP500; structural unit tests do not prove server compatibility."
+    },
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root",
+      "at": "2026-11-12T04:38:24.205872+00:00",
+      "evidence": "Final repair3: ordinary items/oneOf schema plus postvalidation, then tiny native smoke before any further full query."
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root",
+      "at": "2026-11-12T04:40:08.348283+00:00",
+      "evidence": "Worker v5 frozen; tiny native smoke PASS; final full-query trial and independent content review pending."
+    },
+    {
+      "status": "BLOCKED",
+      "actor": "root",
+      "at": "2026-11-12T04:49:04.252613+00:00",
+      "evidence": "AGENTS section6 maximum three repair cycles reached; full-query output still invalid. Safety rollback pending independent QA; no further long model experiments."
+    },
+    {
+      "status": "BLOCKED",
+      "actor": "root",
+      "at": "2026-11-12T04:53:05.476121+00:00",
+      "evidence": "Director APPROVE safety rollback only after independent QA PASS; REJECT full-Article acceptance. Integration remains blocked; final rollback whole-Article runtime and legal content NOT_VERIFIED."
+    }
+  ],
+  "director_decision": {
+    "decision": "REJECT",
+    "scope": "Native per-clause decoder and full Article45 acceptance",
+    "reason": "Three repair cycles failed actual full-query integration despite unit tests and tiny smoke. Preserve guards; rollback incompatible decoder.",
+    "at": "2026-11-12T04:49:04.252613+00:00"
+  },
+  "remaining_work": [
+    "Resolve full-query native decoder compatibility before whole-Article acceptance",
+    "Independently verify complete legal conditions and exception scopes after a valid full answer exists"
+  ],
+  "safe_rollback": {
+    "policy": "all_selected_sources_v6",
+    "status": "QA_PASSED",
+    "scope": "Restore ordinary native schema; preserve required-source prompts and coverage/order/cache guards",
+    "model_trials": "No further model calls after third failure",
+    "director_decision": "APPROVE safety rollback only",
+    "evidence": "Independent QA122testsPASS in4.116seconds; seven hashes and archive verified; ordinary native request body restored"
+  },
+  "superseded_by": "per_clause_speed_20261112",
+  "resolution_note": "Rejected historical experiments retained; requested whole-Article functionality resolved by v12source-isolatedgeneration, independently verified all8Article45clauses in373.126seconds. See currenttask/report."
+}

@@ -1,0 +1,77 @@
+{
+  "retired_cloud_files": [
+    {
+      "path": "src/generation/zip_cloud_client.py",
+      "bytes": 11328,
+      "sha256": "0ffc3167730789578135a366bbc1ffca87c7491e77be30f68bb71e1f0691eeea",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "src/retrieval/voyage_legal.py",
+      "bytes": 12818,
+      "sha256": "0eaaacece9162321726dbbfa37e3edb1769cfd4b059118a9feed30e6c91333d9",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "scripts/zip_legal.py",
+      "bytes": 6650,
+      "sha256": "58f896cbfce76eef5671b96c75836f4bbea99c8ecc9a0b8668e76c266991125a",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "compose.zip-models.yaml",
+      "bytes": 386,
+      "sha256": "5e36e0d1a791aec45e7ffd541d82f45e4f34e974fd26fbb3917c68e69ef77c36",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "md/README_ZIP_MODELS.md",
+      "bytes": 8659,
+      "sha256": "a0a4341c31dbad7717aaf18266bc29e71891b7ca7aa854e381f1b3b683d0982a",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "models/zip_models.env.example",
+      "bytes": 131,
+      "sha256": "2268376fc1023338682efad94f737fd48a7e67d5546714a1cc58ee8906ac6b06",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "tests/test_zip_cloud_client.py",
+      "bytes": 9707,
+      "sha256": "229bec4027f17e36b748f9ec013e6e7fec0c49e6fa619bb589109b2cba74b7c5",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "tests/test_voyage_legal.py",
+      "bytes": 6756,
+      "sha256": "9013eaf6c7dfb97a4dfd4d083e1ab64c0aa41f9377b1502f7987401ba7d4c6ba",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    },
+    {
+      "path": "tests/test_zip_legal.py",
+      "bytes": 7122,
+      "sha256": "b9e4072141280a4b5b6fcac1547bae01db727b38cb8487f482fc2e08d87f25a1",
+      "backup": "checkpoints/zip_models_offline_20261125.tar.gz"
+    }
+  ],
+  "generated_files_removed": 10939,
+  "generated_bytes_removed": 225220004,
+  "empty_bytecode_dirs_removed": 1521,
+  "private_key_file_move": {
+    "from": ".env.zip-models",
+    "to": "checkpoints/private/zip-models.env",
+    "directory_mode": "0o700",
+    "file_mode": "0o600",
+    "values_read": false
+  },
+  "errors": [],
+  "local_pipeline_sha256": "aae7c97739446d8e8a579f97c33a32c3d8e363375299b414801028206c50af8a",
+  "regenerated_files_removed_after_tests": 13,
+  "regression_tests": {
+    "count": 189,
+    "result": "PASS",
+    "seconds": 12.099
+  },
+  "runtime_status": "webhealthy/modelhealthy/sourcepreviewanswerable,0generation"
+}

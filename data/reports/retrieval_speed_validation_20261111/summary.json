@@ -1,0 +1,14 @@
+{
+  "questions": 50,
+  "retriever_initialization_seconds": 0.9660733999990043,
+  "same_status": 50,
+  "same_top5_set": 50,
+  "routes": {
+    "exact_reference": 35,
+    "dense": 15
+  },
+  "semantic_first_wall_seconds": 14.9909092529997,
+  "semantic_first_cache": "miss",
+  "generation_requests": 0,
+  "gold_used_for_search": false
+}

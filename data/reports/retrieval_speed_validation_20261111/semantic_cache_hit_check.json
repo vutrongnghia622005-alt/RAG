@@ -1,0 +1,17 @@
+{
+  "query_embedding_cache": "hit",
+  "encoder_loaded": false,
+  "same_top5_order": true,
+  "wall_with_initialization_seconds": 0.6044835390021035,
+  "elapsed_seconds": {
+    "query_embedding": 0.0024211879972426686,
+    "dense": 0.005344242999854032
+  },
+  "chunk_ids": [
+    "land_law_2024_article_151_1__intro",
+    "land_law_2024_article_31_1__intro",
+    "land_law_2024_article_12_1__article",
+    "land_law_2024_article_260_1__clause_15",
+    "land_law_2024_article_33_1__clause_1"
+  ]
+}

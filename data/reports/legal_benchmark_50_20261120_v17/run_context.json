@@ -1,0 +1,18 @@
+{
+  "pipeline": "Current v17 detailed CLI without answer/query-vector cache",
+  "policy": "all_selected_sources_v17_isolated_assumptions",
+  "gold": "Frozen50 unchanged; original clarification labels evaluated historically, currentconditionalpolicy reviewed separately",
+  "runtime": "Pinned local Qwen35-4B Q4_K_M,8192context,4CPUthreads,1slot,thinkingoff",
+  "generation_output_tokens": "1024-4096 per request, bounded by context",
+  "request_timeout_seconds": 600,
+  "retrieval_status_counts": {
+    "ok": 45,
+    "temporal_verification_required": 4,
+    "needs_clarification": 1
+  },
+  "Q045": "Explicit10/11/2026 + còn hiệu lực không interpretedascurrent by frozenparser; preservedwronghistoricalgate, no tuning",
+  "retrieval_model_pause": "Qwen idle verified then stopped to freeRAM, restoredhealthybeforegeneration; webretained",
+  "generation": "Fresh requests; no answers reused; prompt KV cache not explicitly reset betweenquestions",
+  "paid_external_calls": 0,
+  "started_generation_at_utc": "2026-11-19T21:11:10.865231+00:00"
+}

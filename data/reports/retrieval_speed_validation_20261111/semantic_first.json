@@ -1,0 +1,18 @@
+{
+  "question": "Trong Luật Đất đai 31/2024/QH15, tìm điều nói về sở hữu đất đai.",
+  "status": "ok",
+  "retrieval_route": "dense",
+  "query_embedding_cache": "miss",
+  "elapsed_seconds": {
+    "query_embedding": 14.956875388001208,
+    "dense": 0.015593466996506322
+  },
+  "wall_seconds": 14.9909092529997,
+  "chunk_ids": [
+    "land_law_2024_article_151_1__intro",
+    "land_law_2024_article_31_1__intro",
+    "land_law_2024_article_12_1__article",
+    "land_law_2024_article_260_1__clause_15",
+    "land_law_2024_article_33_1__clause_1"
+  ]
+}

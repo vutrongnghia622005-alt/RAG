@@ -1,0 +1,10 @@
+{
+  "start_utc": "2026-11-26T10:39:46.403977+00:00",
+  "end_utc": "2026-11-26T11:19:01.817441+00:00",
+  "window_seconds": 2355.4135,
+  "source": "pmset -g log",
+  "method": "Filter timestamp and event-type column equal to Sleep/Wake/DarkWake; assertion text such as Video Wake Lock is not a sleep event. Absence does not exclude scheduling/load confounds.",
+  "reported_sleep_wake_events": [],
+  "count": 0,
+  "captured_at_utc": "2026-11-26T11:20:05.115328+00:00"
+}

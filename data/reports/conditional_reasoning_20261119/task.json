@@ -1,0 +1,123 @@
+{
+  "task_id": "conditional_reasoning_20261119",
+  "title": "Answer supported ambiguous and reasoning questions conditionally",
+  "owner": "root (worker takeover after quota failure) + independent article_final_qa",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Allow source-supported clarification/inference answers without guessing facts or currentvalidity",
+  "scope": [
+    "Answerpathonly recoverymissingdocument/article orname-numberconflict",
+    "ExplicitmultiArticleClausecoveragefromquerynotgold",
+    "Conditionalsourceassumptionsvisibleandboundtoactualsource",
+    "Groundedreasoningpromptretainconditions/exceptions/numbers",
+    "No corpus/modelweights/gold/historicalbenchmarkrewrites"
+  ],
+  "inputs": [
+    "Userlatestconditionalanswerinstruction",
+    "Frozen6405chunkcorpus",
+    "Benchmarkv2blocked036-040,046-050diagnostic;notgoldfortargeting"
+  ],
+  "expected_outputs": [
+    "Recoveryretrieval+explicitrefgate",
+    "Conditional/reasoningmodelcontext+UIlabels",
+    "Regressiontests+realDEVexamples",
+    "QA/report/checkpoint"
+  ],
+  "acceptance_criteria": [
+    "Supportedmissingnames/questionscanreachmodelwithvisibleassumptions",
+    "Conflictinglawname/numberpreservesbranchesandsourceidentity",
+    "AllrequestedmultiArtClausegroupsneeded;partialmissingstillblocks",
+    "Nosource/invalidsource/temporaluncertaintystaysclosed",
+    "Defaultstrictsearch/legacygatesremainunlessanswerpolicyenabled",
+    "Allanswersliteralquotes/sourceSHA/tokenlimitschecked",
+    "No claimofweighttraining;nofinetuneorpaidrequests",
+    "Coretests+5diagnosticclarification/5multiretrievalproof+targetednativechecks"
+  ],
+  "dependencies": [
+    "Localruntime",
+    "IndependentQA",
+    "conditional_isolation_20261120"
+  ],
+  "allowed_tools": [
+    "Python/shell",
+    "Workers",
+    "QA",
+    "LocalDocker"
+  ],
+  "allowed_paths": [
+    "src/retrieval/legal_retriever.py",
+    "src/generation/legal_answer.py",
+    "src/generation/detailed_pipeline.py",
+    "scripts/chat_legal.py",
+    "src/web/app.js",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports/conditional_reasoning_20261119",
+    "data/reports/local_rag_queries.jsonl",
+    "checkpoints",
+    "src/generation/legal_pipeline.py",
+    "src/retrieval/legal_filters.py"
+  ],
+  "attempt_count": 3,
+  "budget_limit": "No paidcalls;max3repaircycles;nofull50rerununlessneeded",
+  "artifacts": [
+    "baseline_hashes.json",
+    "checkpoints/conditional_reasoning_before_20261119.tar.gz"
+  ],
+  "test_evidence": [
+    "repair_tests.log",
+    "full_tests.log"
+  ],
+  "risks": [
+    "ConditionalRAGnotlegalcertainty",
+    "Nofinetuningweights",
+    "Contentfidelitystillneedshumanreview"
+  ],
+  "last_update": "2026-11-19T20:58:54.036660+00:00",
+  "repair_history": [
+    {
+      "cycle": 1,
+      "result": "QA_FAIL",
+      "evidence": "initial_review.md",
+      "issues": [
+        "COND-001",
+        "COND-002",
+        "COND-003",
+        "COND-004",
+        "obsolete strict-answer test expectation"
+      ]
+    },
+    {
+      "cycle": 2,
+      "result": "54 focused / 185 full tests passed",
+      "approach": "Derive allowed recovery scope from original query; bind explicit pairs to document scopes; require topic support for missing Article."
+    },
+    {
+      "cycle": 3,
+      "result": "Native conflict FAIL: first paragraph mixes branches and second misnames27 asLand",
+      "issue": "Native v15 copied reasoning instructions placed after required-header list",
+      "approach": "Move instructions before specialized prompt; preserve v15 native artifacts; bump cache policy v16; regression checks header-list terminates prompt.",
+      "temporal_fix": "CURRENT also recognizes còn hiệu lực không/chưa; contract-effectivity definition unaffected"
+    }
+  ],
+  "state_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "independent article_final_qa",
+      "time": "2026-11-19T20:58:54.036660+00:00",
+      "evidence": "data/reports/conditional_isolation_20261120/final_qa.md"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader role",
+      "time": "2026-11-19T20:58:54.036660+00:00"
+    },
+    {
+      "status": "DONE",
+      "actor": "root Director role",
+      "time": "2026-11-19T20:58:54.036660+00:00",
+      "evidence": "data/reports/conditional_isolation_20261120/director_decision.json"
+    }
+  ],
+  "final_scope": "Delivered v17 isolated conditional answers and explicit-reference reasoning controls; model interpretation remains reviewed draft"
+}

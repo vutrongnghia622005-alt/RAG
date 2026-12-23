@@ -1,0 +1,21 @@
+# Rà soát tĩnh điểm nối mô hình — 25/11/2026
+
+## Phạm vi và bằng chứng
+
+Đã xác nhận SHA-256 của `/Users/vutrongnghia/Desktop/Group Project.zip` là `9848882a1da06569752363457eb8a8aa7e1fbb2569a562db4304909012212d04`, trùng bản rà ngày 19/11. Đọc archive như dữ liệu, không thực thi mã, không đọc `.env`, không gọi API hoặc sửa sản phẩm. Archive có 116 entries; không có tệp trọng số `.gguf`, `.safetensors`, `.bin`, `.pt`, `.pth`, `.onnx` (kiểm bằng `zipfile`). Báo cáo toàn bộ cấu trúc và benchmark bản trước: `data/reports/zip_model_comparison_20261119/zip_worker_review.md`.
+
+## Cái gì đã có
+
+- ZIP cấu hình *dự kiến* Voyage `voyage-context-4` để nhúng, Voyage `rerank-3`, Gemini `gemini-4-hydrogen` chính và Qwen `qwen/qwen3.8-27b` qua Groq phụ (`ZIP:configs/settings.yaml:14-48`). Adapter tạo mock/lexical fallback nếu không có key (`ZIP:src/providers/factory.py:19-58`); benchmark 10 câu seed, 12 chunk seed và ba báo cáo có đáp án giống hệt từng byte, không xác lập thứ hạng mô hình (`ZIP:evaluation/benchmark_runner.py:55-160,173-245`, báo cáo 19/11). Chỉ nên dùng cấu trúc adapter như tham khảo, không nhập seed/index/cache/benchmark hoặc nhãn model từ ZIP.
+- Dự án hiện tại có corpus accepted 6.405 chunk, index 6.415 vector và version `legal_f64d025715f6b133` (`data/manifests/corpus_manifest.json:2-7`, `data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json:3-14`). Web/API đã gọi service trên corpus này; `LegalService` nạp manifests và công bố provider local (`src/services/legal_service.py:74-105`, `scripts/serve_legal.py:179-187`). Tầng retrieval đã có Điều cha, Khoản, nhiều cặp tham chiếu và nhánh điều kiện (`src/retrieval/legal_retriever.py:363-410`). CLI giữ encoder và model ở hai pha để giảm RAM (`scripts/answer_legal_question.py:29-42`).
+- Model đang pin là `Qwen/Qwen3.5-4B`, alias `legal-qwen35-4b-q4`, GGUF hash và revision ghi trong `models/local_qwen35_manifest.json:2-8`. Client ép endpoint HTTP cục bộ, alias chính xác và server trả cùng alias; request mang grammar ràng buộc JSON/nguồn, tắt thinking (`src/generation/qwen38_client.py:43-64,164-176,211-262`). Tầng answer xác minh nguồn, citation và tách `needs_human_review` với tra cứu thuần; khi cổng lỗi trả `retrieval_only`, không tự dán nhãn câu trả lời giả (`src/generation/legal_pipeline.py:90-119,143-199`; pipeline chi tiết tại `src/generation/detailed_pipeline.py:471-545`).
+
+## Đường tích hợp nhỏ nhất theo lựa chọn mô hình
+
+1. **Nếu người dùng muốn kiến trúc ZIP trên model hiện có:** không cần thêm provider. Phần hữu ích (web/API, browse nguồn, benchmark thật, hybrid retrieval, hợp đồng theo nguồn) đã được đưa vào dự án hiện tại. Chỉ kiểm test/QA của phiên bản hiện hành và giữ corpus, index, citation gate, Điều cha/Khoản, kiểm hash nguồn.
+2. **Nếu người dùng chọn một LLM mới:** thêm adapter sinh và đếm token ở ranh giới `src/generation/qwen38_client.py`/pipeline chi tiết; lấy model ID thực, endpoint, context window, giới hạn đầu ra và cách ép schema từ tài liệu nhà cung cấp trước khi sửa. Cần phản hồi fail closed, model identity trong manifest/result/audit/cache key, và test fake transport về request/response/citation gate. Giữ `build_evidence`, `evidence_gate`, `check_citations`, source hashes và retrieval/current corpus. Đối với cloud, cần quyền gọi API trả phí và quản lý key riêng; không tự gọi. Với model local khác, cần file trọng số thật và phép thử tương thích grammar/đếm token; ZIP không cung cấp trọng số.
+3. **Nếu người dùng muốn thay cả embedding/reranker bằng Voyage:** đây là rebuild index có phiên bản, không phải thay một biến cấu hình. Phải nhúng lại 6.405 chunk với model/dimension mới, lưu provenance/hash, đóng băng index và kiểm retrieval/gold độc lập. Không dùng vector `.npy` 12×1024 trong ZIP cho corpus 6.405 chunk. Reranker mới cần kiểm trong đúng đường truy xuất, không lấy báo cáo demo làm điểm chất lượng.
+
+## Ranh giới kết luận
+
+Từ ZIP không thể xác nhận `gemini-4-hydrogen`, `qwen/qwen3.8-27b` hoặc Gemma đã chạy thật, cũng không thể kết luận chúng tốt hơn Qwen local hiện tại. Hiện mới có bằng chứng **cấu hình/adapter**; phép chạy live, tài nguyên, độ chính xác pháp lý và so sánh mô hình mới đều chưa được xác minh. Lựa chọn mô hình/kiến trúc của người dùng đang chờ; không có thay đổi product ở nhiệm vụ rà tĩnh này.

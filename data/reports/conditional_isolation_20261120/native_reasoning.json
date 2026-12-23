@@ -1,0 +1,217 @@
+{
+  "question_id": "conditional_dev_reasoning",
+  "question": "Đối chiếu khoản 1 Điều 28 và khoản 1 Điều 32 Nghị định 96/2024/NĐ-CP, điểm thi tối thiểu của người xin chứng chỉ môi giới và quyền hành nghề sau khi chứng chỉ hết hạn được quy định thế nào?",
+  "status": "needs_human_review",
+  "gate_status": "answerable",
+  "reason": null,
+  "detailed": true,
+  "corpus_version": "legal_f64d025715f6b133",
+  "retrieval_configuration": "B",
+  "evidence": [
+    {
+      "citation_id": "S1",
+      "chunk_id": "decree_96_2024_article_28_1__clause_1",
+      "document_id": "decree_96_2024",
+      "document_number": "96/2024/NĐ-CP",
+      "title": "Nghị định số 96/2024/NĐ-CP",
+      "article": "28",
+      "clause": "1",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "decree_96_2024_article_28_1",
+      "source_spans": [
+        {
+          "file_id": "file_c46e3d8dfd1c96a9",
+          "source_file": "data/raw/nghị định 96:2024:NĐ-CP.pdf",
+          "page": 23,
+          "clean_char_start": 701,
+          "clean_char_end": 906
+        }
+      ],
+      "text": "1. Bài thi đạt yêu cầu là bài thi có kết quả như sau:\na) Bài thi phần kiến thức cơ sở đạt từ 70 điểm trở lên (thang điểm 100);\nb) Bài thi phần kiến thức chuyên môn đạt từ 70 điểm trở lên (thang điểm 100).\n"
+    },
+    {
+      "citation_id": "S2",
+      "chunk_id": "decree_96_2024_article_32_1__clause_1",
+      "document_id": "decree_96_2024",
+      "document_number": "96/2024/NĐ-CP",
+      "title": "Nghị định số 96/2024/NĐ-CP",
+      "article": "32",
+      "clause": "1",
+      "point": null,
+      "version_id": "source_original_unverified",
+      "article_legal_status": "unverified",
+      "chunk_type": "clause_candidate",
+      "source_unit_id": "decree_96_2024_article_32_1",
+      "source_spans": [
+        {
+          "file_id": "file_c46e3d8dfd1c96a9",
+          "source_file": "data/raw/nghị định 96:2024:NĐ-CP.pdf",
+          "page": 25,
+          "clean_char_start": 1548,
+          "clean_char_end": 1639
+        }
+      ],
+      "text": "1. Người có chứng chỉ đã hết hạn không được phép tiếp tục hành nghề\nmôi giới bất động sản.\n"
+    }
+  ],
+  "rejected": [],
+  "generation_requests": 1,
+  "semantic_support": "not_verified",
+  "answer_cache": "disabled",
+  "elapsed_seconds": {
+    "retrieval": 0.5793108939978993,
+    "context": 0.029820684001606423,
+    "generation": 63.83810063599958,
+    "generation_request_total": 63.84055193300446,
+    "answer_pipeline": 63.95133813699795,
+    "total": 64.59769735699956
+  },
+  "coverage": {
+    "selected_result_count": 2,
+    "selected_chunk_ids": [
+      "decree_96_2024_article_28_1__clause_1",
+      "decree_96_2024_article_32_1__clause_1"
+    ],
+    "validated_chunk_ids": [
+      "decree_96_2024_article_28_1__clause_1",
+      "decree_96_2024_article_32_1__clause_1"
+    ],
+    "selected_chunk_count": 2,
+    "validated_chunk_count": 2,
+    "processed_chunk_ids": [
+      "decree_96_2024_article_28_1__clause_1",
+      "decree_96_2024_article_32_1__clause_1"
+    ],
+    "processed_excerpt_ids": [
+      "decree_96_2024_article_28_1__clause_1@0:205",
+      "decree_96_2024_article_32_1__clause_1@0:91"
+    ],
+    "failed_excerpt_ids": [],
+    "processed_chunk_count": 2,
+    "failed_chunk_ids": [],
+    "planned_batch_count": 1,
+    "planned_excerpt_count": 2,
+    "processed_batch_count": 1,
+    "failed_batch_ids": [],
+    "unprocessed_chunk_ids": [],
+    "source_processing_complete": true,
+    "answer_complete": true,
+    "semantic_coverage": "not_verified",
+    "format_verified": true,
+    "processing_definition": "All planned excerpts received a structurally valid response; semantic coverage remains unverified.",
+    "required_ids": [
+      "S1",
+      "S2"
+    ],
+    "required_section_count": 2,
+    "missing_requested_section_count": 2,
+    "missing_requested_chunk_ids": [],
+    "cited_chunk_ids": [
+      "decree_96_2024_article_28_1__clause_1",
+      "decree_96_2024_article_32_1__clause_1"
+    ],
+    "uncited_chunk_ids": []
+  },
+  "answer_scope": "retrieved_sources_only",
+  "coverage_verified": false,
+  "model": "legal-qwen35-4b-q4",
+  "output_token_budget": 4096,
+  "output_token_budget_max": 4096,
+  "timeout_seconds": 600.0,
+  "runtime": {
+    "api_alias": "legal-qwen35-4b-q4",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "gguf_revision": "16e0b78fbcd71f5624ada4b3b803c6302c1b8224",
+    "server_image": "ghcr.io/ggml-org/llama.cpp@sha256:4d2de15a0ffbce704777c64026b40512a71e0bbc0b303a5fe5ea9bf71760dff9",
+    "application_image_id": "sha256:c2c05f808f7b2f9345526e2393020bd23be1fb993d6e34718c60eff54bec5377"
+  },
+  "index_manifest_sha256": "95ef33b03face91797a2aeec4ff002089ebd7e7ec7eea6d47ee9b44893dd60c1",
+  "retrieval_model_revision": "914f7f89142e33e77833254d9c9b90c3cef7303b",
+  "batches": [
+    {
+      "batch_id": "batch_1",
+      "input_tokens": 592,
+      "requested_output_tokens": 4096,
+      "output_tokens": 4096,
+      "claim_count": null,
+      "source_mapping_sha256": null,
+      "estimated_output_tokens": 1024,
+      "status": "validated_response",
+      "context_sha256": "1ee7d891cc2a42618b38f9bf485f555e18f850f0e0dae049678f8be0de480d90",
+      "response_schema_sha256": "ade456b0c6641dc84631d2575b8cfa8d260c8e4b3dc6389efd22c26e0fd6f463",
+      "response_grammar_sha256": "c0dd6d99b150445fd098791280d8da88ee09f7ad5e58bcc86df0bd09cb82296b",
+      "excerpts": [
+        {
+          "excerpt_id": "decree_96_2024_article_28_1__clause_1@0:205",
+          "citation_id": "S1",
+          "chunk_id": "decree_96_2024_article_28_1__clause_1",
+          "char_start": 0,
+          "char_end": 205
+        },
+        {
+          "excerpt_id": "decree_96_2024_article_32_1__clause_1@0:91",
+          "citation_id": "S2",
+          "chunk_id": "decree_96_2024_article_32_1__clause_1",
+          "char_start": 0,
+          "char_end": 91
+        }
+      ],
+      "used_citations": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "requested_output_token_budget": 4096,
+  "answer_groups": [],
+  "model_context_level": "selected_chunks",
+  "input_tokens": 592,
+  "context_sha256": "5505b79be9e2d74a6ba9d2a7d994c1fc11a54b0512ad410a3c28c101b26f7ed5",
+  "usage": {
+    "prompt_tokens": 592,
+    "completion_tokens": 273,
+    "total_tokens": 865
+  },
+  "citation_check": {
+    "status": "needs_human_review",
+    "errors": [],
+    "semantic_support": "not_verified",
+    "used_citations": [
+      "S1",
+      "S2"
+    ]
+  },
+  "presentation": "Bản giải thích chi tiết chờ duyệt nội dung",
+  "review_draft": "Theo khoản 1 Điều 28 Nghị định 96/2024/NĐ-CP, bài thi đạt yêu cầu để xin chứng chỉ môi giới phải có kết quả như sau: (a) Bài thi phần kiến thức cơ sở đạt từ 70 điểm trở lên (thang điểm 100); (b) Bài thi phần kiến thức chuyên môn đạt từ 70 điểm trở lên (thang điểm 100). [S1] [S1] [S1]\nTheo khoản 1 Điều 32 Nghị định 96/2024/NĐ-CP, người có chứng chỉ đã hết hạn không được phép tiếp tục hành nghề môi giới bất động sản. Quy định này áp dụng cho tất cả các trường hợp chứng chỉ hết hạn, không phân biệt lý do hết hạn hay thời gian hết hạn. [S2]",
+  "claims": [
+    {
+      "text": "Theo khoản 1 Điều 28 Nghị định 96/2024/NĐ-CP, bài thi đạt yêu cầu để xin chứng chỉ môi giới phải có kết quả như sau: (a) Bài thi phần kiến thức cơ sở đạt từ 70 điểm trở lên (thang điểm 100); (b) Bài thi phần kiến thức chuyên môn đạt từ 70 điểm trở lên (thang điểm 100).",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "quote": "1. Bài thi đạt yêu cầu là bài"
+        },
+        {
+          "citation_id": "S1",
+          "quote": "a) Bài thi phần kiến thức cơ sở"
+        },
+        {
+          "citation_id": "S1",
+          "quote": "b) Bài thi phần kiến thức chuyên môn"
+        }
+      ]
+    },
+    {
+      "text": "Theo khoản 1 Điều 32 Nghị định 96/2024/NĐ-CP, người có chứng chỉ đã hết hạn không được phép tiếp tục hành nghề môi giới bất động sản. Quy định này áp dụng cho tất cả các trường hợp chứng chỉ hết hạn, không phân biệt lý do hết hạn hay thời gian hết hạn.",
+      "sources": [
+        {
+          "citation_id": "S2",
+          "quote": "1. Người có chứng chỉ đã hết hạn"
+        }
+      ]
+    }
+  ]
+}

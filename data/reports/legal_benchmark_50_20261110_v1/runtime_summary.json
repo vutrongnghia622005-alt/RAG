@@ -1,0 +1,20 @@
+{
+  "completed_questions": 50,
+  "generation_requests": 35,
+  "wall_seconds_from_manifest_to_last_result": 1692.321047,
+  "usage": {
+    "prompt_tokens": 21032,
+    "completion_tokens": 3978,
+    "total_tokens": 25010
+  },
+  "resource_samples": 124,
+  "sampled_peak_mib": {
+    "app": 53.6,
+    "qwen": 3088.4
+  },
+  "sampled_peak_combined_mib": 3140.3,
+  "resource_measurement": "sampled Docker cgroup usage; not exact host peak RSS",
+  "api_cost_usd": 0,
+  "api_cost_note": "local CPU inference only; excludes electricity/hardware",
+  "resource_sampling_phase": "generation_and_report_only; fresh retrieval phase completed before sampling"
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "Targeted snapshot; requires existing accepted corpus, index and local model runtime",
+  "created_at_utc": "2026-11-13T00:35:58.182852+00:00",
+  "files": {
+    "src/retrieval/legal_retriever.py": "cd267cb810a2122f907e5c3db02f09b49688792c06c5962ebe8ca870c06ef383",
+    "src/generation/legal_answer.py": "2a39308a26c3647e737476932965ed1eaf67c4cc25dcfa2b2e312d527737ea8a",
+    "src/generation/detailed_pipeline.py": "2a4a313a8d4cde92bd59ee6d493a8aef7d74b4847dcb7c9ced5ba29d0a2d1252",
+    "src/generation/qwen38_client.py": "ca1f6d2d0f1d19bb952117ca8bc6178d5bd2ed81ab71424791c89db3d76cf788",
+    "scripts/chat_legal.py": "7d572a80b31310e6e5df27961960d009084e19adb8adcf72adabc8bb27956c12",
+    "tests/test_retrieval_coverage.py": "20adb95a6803b750eab6e1dabe1370e52cdcbb6cc6098e94d1a70fccee203286",
+    "tests/test_article_scope.py": "399e6abd68fe661008ec9e9e9bc1243eb15c2fbb1d30c4f2b6395a1b8abaf90c",
+    "tests/test_local_generation.py": "42d821e4b2d020d8e3d93c8be6d6e6a94622193d355f7d372e3ce422d3a224d0",
+    "tests/test_terminal_chat.py": "ad7f949b7e49ad2fca5e58b3b46e0ecdace282cf2626543290700bab18ec8c62",
+    "md/README_LOCAL_RAG.md": "b459c523ab0ee900a071e2f56c9b3dc55cf5ca5c1002d5249b5a8402e948ae5f",
+    "data/reports/article_scope_routing_metrics_20261112.json": "90c8a3fd04ec0d090629e59e66c0d8873e70d3e8879db81af4bd0a31ab560aeb",
+    "data/reports/article_scope_article45_v14_replay_20261112.json": "19e48ab34d933a870d7c12ab7b04989dc90ce8220a0698d3f921682a37ebef7e",
+    "data/reports/article_scope_tests_20261112.log": "6ec62e005320ebe06ef730a01c1e7ef8471eed6f6b8b99feacf3320bf63db01e",
+    "data/reports/article_scope_routing_hashes_20261112.json": "265ebc6126107a6b04f3e7a85aa667b1ec909e0ec1f30972f22471973948c073",
+    "data/reports/article_scope_routing_20261112.md": "5f44ca698bff2de4da900ca871e2a08546bd8e0eedf82ef48283d284991a1395",
+    "data/reports/article_scope_article45_v14_20261112_audit.jsonl": "aa396dcd0c3821273431224744f4f37e06312f1bd2124a6c2da03081464fe725",
+    "data/reports/article_scope_article45_v14_replay_20261112_audit.jsonl": "4636b32ad243e4746d8e127de907e9f75a9b026705c2a0b77ca76a44b575f40a",
+    "data/reports/article_scope_routing_qa_20261112.md": "f9d0137e297782f5eedbef11cc1a91bd9bcbb630cf7e35e163418ebd76195408",
+    "data/reports/article_scope_article45_v14_20261112.json": "a461cf62610fc509a62f407fd6dff31f57def4785267efeb2cf505b69355f2bf",
+    "data/reports/article_scope_routing_task_20261112.json": "ed8a7579edf9e76724cbbef92004c41d6f46e53c858266d415d198bd494afb04"
+  }
+}

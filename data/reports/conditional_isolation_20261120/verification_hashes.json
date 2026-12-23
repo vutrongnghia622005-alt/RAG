@@ -1,0 +1,29 @@
+{
+  "freeze": {
+    "src/retrieval/legal_retriever.py": true,
+    "src/retrieval/legal_filters.py": true,
+    "src/generation/legal_answer.py": true,
+    "src/generation/detailed_pipeline.py": true,
+    "scripts/chat_legal.py": true,
+    "src/web/app.js": true,
+    "md/README_LOCAL_RAG.md": true,
+    "src/services/legal_service.py": true,
+    "evaluation/legal_benchmark_50.jsonl": true,
+    "data/processed/chunks_legal.jsonl": true,
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": true,
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy": true,
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl": true,
+    "src/generation/legal_pipeline.py": true,
+    "tests/test_conditional_reasoning.py": true,
+    "tests/test_conditional_retrieval.py": true,
+    "tests/test_retrieval_coverage.py": true
+  },
+  "protected": {
+    "src/services/legal_service.py": true,
+    "evaluation/legal_benchmark_50.jsonl": true,
+    "data/processed/chunks_legal.jsonl": true,
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json": true,
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/embeddings.npy": true,
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/metadata.jsonl": true
+  }
+}

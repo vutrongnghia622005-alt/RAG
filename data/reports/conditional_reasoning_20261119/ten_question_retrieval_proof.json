@@ -1,0 +1,210 @@
+[
+  {
+    "id": "benchmark50_036",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 2,
+    "candidates": [
+      [
+        "land_law_2024",
+        "9",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "land_law_2024",
+        "26",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": false,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_037",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 2,
+    "candidates": [
+      [
+        "housing_law_2023",
+        "12",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "housing_law_2023",
+        "19",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": false,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_038",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 2,
+    "candidates": [
+      [
+        "real_estate_law_2023",
+        "25",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "real_estate_law_2023",
+        "46",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": false,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_039",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 2,
+    "candidates": [
+      [
+        "decree_101_2024",
+        "55",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "decree_101_2024",
+        "60",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": false,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_040",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 2,
+    "candidates": [
+      [
+        "decree_96_2024",
+        "28",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "decree_96_2024",
+        "32",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": false,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_046",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 1,
+    "candidates": [
+      [
+        "land_law_2024",
+        "9",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": true,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_047",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 3,
+    "candidates": [
+      [
+        "housing_law_2023",
+        "89",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "real_estate_law_2023",
+        "25",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "real_estate_law_2023",
+        "46",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": true,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_048",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 1,
+    "candidates": [
+      [
+        "housing_law_2023",
+        "19",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": true,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_049",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 1,
+    "candidates": [
+      [
+        "housing_law_2023",
+        "12",
+        null,
+        "article_parent"
+      ]
+    ],
+    "conditional": true,
+    "rejected": []
+  },
+  {
+    "id": "benchmark50_050",
+    "status": "ok",
+    "gate": "answerable",
+    "evidence_count": 2,
+    "candidates": [
+      [
+        "land_law_2024",
+        "9",
+        "1",
+        "clause_candidate"
+      ],
+      [
+        "housing_law_2023",
+        "9",
+        "1",
+        "clause_candidate"
+      ]
+    ],
+    "conditional": true,
+    "rejected": []
+  }
+]

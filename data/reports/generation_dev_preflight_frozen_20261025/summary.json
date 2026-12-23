@@ -1,0 +1,12 @@
+{
+  "status": "DEV_PREFLIGHT_ONLY",
+  "questions": 60,
+  "gate_counts": {
+    "answerable": 47,
+    "insufficient_evidence": 8,
+    "temporal_verification_required": 5
+  },
+  "model_requests": 0,
+  "semantic_quality": "not_verified",
+  "test_generation": "not_run"
+}

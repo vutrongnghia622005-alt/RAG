@@ -1,0 +1,19 @@
+{
+  "measurement": "sampled Docker cgroup usage, not exact peak RSS",
+  "samples": 40,
+  "sampled_peak_mib": {
+    "application": 1719.3,
+    "qwen": 2654.2
+  },
+  "sampled_peak_combined_mib": 3146.0,
+  "sampled_peak_cpu_percent": {
+    "application": 1.9,
+    "qwen": 442.81
+  },
+  "docker_memory_bytes": 4101230592,
+  "host_ram_bytes": 17179869184,
+  "host_swap_before": "total=10240MB used=9335.75MB free=904.25MB",
+  "host_swap_after": "total=10240MB used=9591.00MB free=649.00MB",
+  "host_swap_used_delta_mib": 255.25,
+  "startup_model_memory_observed_gib": 3.347
+}

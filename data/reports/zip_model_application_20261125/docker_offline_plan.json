@@ -1,0 +1,45 @@
+{
+  "mode": "zip_full_stack",
+  "network_requests": 0,
+  "live_inference_performed": false,
+  "models": {
+    "embedding": "voyage-context-4",
+    "reranker": "rerank-3",
+    "primary": "gemini-4-hydrogen",
+    "secondary": "qwen/qwen3.8-27b"
+  },
+  "corpus": "legal_f64d025715f6b133",
+  "accepted_chunks": 6405,
+  "voyage_passages": 6458,
+  "embedding_dimension": 1024,
+  "planned_embedding_requests": 153,
+  "planned_embedding_utf8_bytes": 4218601,
+  "index_ready": false,
+  "index_error": null,
+  "index_directory": "data/processed/voyage/legal_f64d025715f6b133_context4",
+  "input_identity": {
+    "model_id": "voyage-context-4",
+    "model_revision": "provider_managed_unpinned",
+    "dimensions": 1024,
+    "corpus_version": "legal_f64d025715f6b133",
+    "corpus_input_sha256": "8e9dbe50b21df16836d43599173d20b4a5fc37a2581f52209dc157495b18b4d6",
+    "source_metadata_sha256": "b30c6207c3f8aeffaddb75fcaa52a7d23a51a018fd8181cc19016a794a2f23b5",
+    "input_sha256": "270e07fee398f94757bc747544745fe6455917ada0825ad413c5e1685b8afe8c",
+    "vector_count": 6458,
+    "policy": "current_source_passages_document_windows_v1"
+  },
+  "credentials_present": {
+    "VOYAGE_API_KEY": false,
+    "GEMINI_API_KEY": false,
+    "GROQ_API_KEY": false
+  },
+  "pipeline": "Voyage + BM25 + RRF60 + rerank3 + full selected Articles/Clauses + source gate + Gemini/Groq",
+  "notes": [
+    "Existing source chunk IDs/text/spans retained; large embedding passages split only for vector input",
+    "25 ranking candidates, confidence0.40; no final Top5 cap; all members of selected Articles expanded",
+    "Exact references and supported conditional scopes bypass remote retrieval; cloud LLM still explicit",
+    "Gemini/Groq use conservative byte token estimates and existing citation validation",
+    "Separate index; existing EmbeddingGemma vectors and local Qwen remain available",
+    "API model revisions are provider-managed; this does not pin cloud weights"
+  ]
+}

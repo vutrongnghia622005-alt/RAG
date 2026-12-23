@@ -1,0 +1,58 @@
+{
+  "valid": true,
+  "input_tokens": 120,
+  "output_tokens": 256,
+  "result": {
+    "model": "legal-qwen35-4b-q4",
+    "answer": "{\"claims\":[{\"text\":\"Khoản 1: Nội dung thứ nhất từ nguồn S2.\",\"sources\":[{\"citation_id\":\"S2\",\"quote\":\"nội dung thứ nhất\"}]},{\"text\":\"Khoản 2: Nội dung thứ hai từ nguồn S3.\",\"sources\":[{\"citation_id\":\"S3\",\"quote\":\"nội dung thứ hai\"}]}]}",
+    "usage": {
+      "completion_tokens": 72,
+      "prompt_tokens": 120,
+      "total_tokens": 192,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 19.747101556000416,
+    "provider_model_revision": null,
+    "system_fingerprint": "b12242-3b4d6ab3f",
+    "raw_payload": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"claims\":[{\"text\":\"Khoản 1: Nội dung thứ nhất từ nguồn S2.\",\"sources\":[{\"citation_id\":\"S2\",\"quote\":\"nội dung thứ nhất\"}]},{\"text\":\"Khoản 2: Nội dung thứ hai từ nguồn S3.\",\"sources\":[{\"citation_id\":\"S3\",\"quote\":\"nội dung thứ hai\"}]}]}"
+          }
+        }
+      ],
+      "created": 1794458365,
+      "model": "legal-qwen35-4b-q4",
+      "system_fingerprint": "b12242-3b4d6ab3f",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 72,
+        "prompt_tokens": 120,
+        "total_tokens": 192,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-z7HSABMBk5Z9vUburnNex0fclxwjBvFk",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 120,
+        "prompt_ms": 5033.224,
+        "prompt_per_token_ms": 41.943533333333335,
+        "prompt_per_second": 23.841577485921547,
+        "predicted_n": 72,
+        "predicted_ms": 14695.273,
+        "predicted_per_token_ms": 206.97567605633802,
+        "predicted_per_second": 4.8314856076508415
+      }
+    },
+    "request_sha256": "9ff6831fa40b9184b5f633abf1dfb605396e5f931e61351be038af1083724651"
+  }
+}

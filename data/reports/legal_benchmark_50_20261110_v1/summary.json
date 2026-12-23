@@ -1,0 +1,41 @@
+{
+  "status": "DEVELOPMENT_BENCHMARK_AUTOMATIC_SCORES_NOT_LEGAL_ACCEPTANCE",
+  "questions": 50,
+  "answerable_questions": 40,
+  "negative_questions": 10,
+  "model_requests": 35,
+  "answer_status_counts": {
+    "retrieval_only": 24,
+    "needs_human_review": 11,
+    "insufficient_evidence": 5,
+    "temporal_verification_required": 5,
+    "needs_clarification": 5
+  },
+  "retrieval_hit_at_5": 1.0,
+  "retrieval_recall_at_20": 1.0,
+  "all_evidence_at_5": 37,
+  "negative_behavior_pass": 10,
+  "mean_automatic_score_positive": 48.75,
+  "mean_automatic_score_all": 59.0,
+  "latency_seconds": {
+    "fresh_retrieval": {
+      "count": 50,
+      "p50": 0.1704,
+      "p95": 0.2365
+    },
+    "generation": {
+      "count": 35,
+      "p50": 44.9353,
+      "p95": 69.8658
+    },
+    "staged_total": {
+      "count": 50,
+      "p50": 35.2454,
+      "p95": 71.033
+    }
+  },
+  "semantic_quality": "needs_independent_source_review",
+  "human_reviewed": 0,
+  "legal_validity": "unverified",
+  "gold_used_for_prompt_or_gate": false
+}

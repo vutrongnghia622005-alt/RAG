@@ -1,0 +1,10 @@
+{
+  "src/generation/legal_answer.py": "bed3075b1bd4c2c003c4e7fc50499c612e7ed3a144d49dfedb25b5524394eb52",
+  "src/generation/legal_pipeline.py": "c1619020c15a96bc8972261af83c85b515640258b0ad555711be1a9c1f5e1f2e",
+  "src/generation/qwen38_client.py": "31f9d17e9a8de82358e7c40f820afb16c7b32cc35614d3ebcfa36a7f35b4bc77",
+  "scripts/chat_legal.py": "c7698b78717992be05dbd9a5ac74d537007bbabac0e757db61b32f72d40bea48",
+  "tests/test_legal_answer.py": "88fabdd13c16a2f9583a336328d78e36612fc8b1cac48d192e5fe4e978c1d9c1",
+  "tests/test_legal_pipeline.py": "8e2d0d31300d4690f49028053fd9a6d96d3a11bd092c62dd90785eaf1b62831a",
+  "tests/test_terminal_chat.py": "906a35a5ace7a9e0fd357764994147afb68654cced15fc1c5ce1f157a5f539d4",
+  "md/README_LOCAL_RAG.md": "874b6ff70091525c792e7118b2307f815f15df21759063b5d6e32355362f58f6"
+}

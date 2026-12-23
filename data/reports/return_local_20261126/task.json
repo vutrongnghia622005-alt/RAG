@@ -1,0 +1,90 @@
+{
+  "task_id": "return_local_20261126",
+  "title": "Restore previous local Qwen and EmbeddingGemma runtime",
+  "owner": "root operator / independent article_final_qa",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Run existing local web/CLI on accepted corpus; cancelpendingcloudwork",
+  "scope": [
+    "ExistinglocalQwen35-4BQ4_K_M/EmbeddingGemma768",
+    "No cloudcalls/keyreads or newembedding",
+    "Keep optionalcloudcode/privateconfiguration;no deletion",
+    "Launchlocalweb andverifymodel/onesource-backedanswer"
+  ],
+  "inputs": [
+    "scripts/local_rag.sh",
+    "compose.local-rag.yaml",
+    "models/local_qwen35_manifest.json",
+    "src/generation/qwen38_client.py",
+    "src/generation/detailed_pipeline.py",
+    "src/services/legal_service.py",
+    "src/retrieval/legal_retriever.py",
+    "data/processed/chunks_legal.jsonl",
+    "data/processed/embeddinggemma2/legal_f64d025715f6b133/manifest.json"
+  ],
+  "expected_outputs": [
+    "Healthandmodelidentityproof",
+    "Onelocalinference/resulttrace",
+    "QA"
+  ],
+  "acceptance_criteria": [
+    "Cloudcontinuationcancelled",
+    "Pinnedlocalmodel/webhealthy",
+    "EmbeddingGemmaand6405acceptedcorpusunchanged",
+    "Oneactuallocalresponseortruthfullimitedstatus",
+    "IndependentQAverification"
+  ],
+  "dependencies": [
+    "LocalDockerimages/modelweights"
+  ],
+  "allowed_tools": [
+    "Python/shell",
+    "LocalDocker",
+    "QA"
+  ],
+  "allowed_paths": [
+    "data/reports/return_local_20261126",
+    "data/reports/zip_model_application_20261125/task.json"
+  ],
+  "attempt_count": 1,
+  "budget_limit": "No cloudcalls;max1localgenerationprobe;nofullbenchmark",
+  "artifacts": [
+    "baseline_hashes.json",
+    "cloud_task_before.json",
+    "director_decision.json",
+    "qa.md",
+    "qa_hashes.json"
+  ],
+  "test_evidence": [
+    "start_web.log",
+    "health.json",
+    "result.json",
+    "debug.json",
+    "audit.jsonl",
+    "hash_verification.json",
+    "qa.md"
+  ],
+  "risks": [
+    "LocalCPUlatency",
+    "Generateddraftstillneedscontentreview"
+  ],
+  "last_update": "2026-11-26",
+  "state_history": [
+    {
+      "status": "QA_PASSED",
+      "actor": "article_final_qa",
+      "date": "2026-11-26"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root Leader",
+      "date": "2026-11-26"
+    },
+    {
+      "status": "DONE",
+      "actor": "root Director",
+      "date": "2026-11-26",
+      "scope": "Runtime/sourceprobeonly"
+    }
+  ]
+}

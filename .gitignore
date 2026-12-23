@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.cache/
+.venv*/
+checkpoints/private/
+
+# Runtime environments and downloaded dependencies.
+node_modules/
+ux-ui-agent-skills-main/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.log
+*.pid
+
+# Credentials and private customer records.
+private/
+Data hồ sơ/
+Data hồ sơ/
+Data Sample 100 Final.xlsx
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated checkpoints and duplicate input copies.
+checkpoints/
+Dataset Luật/
+Dataset Luật/
+data/interim/ocr_cache/
+data/interim/ocr_corrected_cache/
+data/interim/converted/
+data/review/ocr_preview/
+
+# Restore the runtime GGUF from the versioned Git LFS parts.
+/models/*.gguf
+/models/artifacts/**/*.tmp

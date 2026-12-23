@@ -1,0 +1,133 @@
+{
+  "task_id": "full_sources_detailed_20261111",
+  "title": "Remove fixed Top5 cutoff and produce detailed coherent grounded answers",
+  "owner": "root",
+  "priority": "high",
+  "status": "DONE",
+  "goal": "Use full relevant article/clause evidence and explain all requested points with honest source coverage",
+  "scope": [
+    "unbounded ranking and complete-article expansion",
+    "unlimited selected evidence validation/citationIDs",
+    "detailed opt-in generation with token-aware batches",
+    "CLI defaults and real proofs"
+  ],
+  "inputs": [
+    "user asks removeTop5 and terse replies",
+    "local4096context CPUmodel",
+    "frozen6405chunks"
+  ],
+  "expected_outputs": [
+    "coverage-aware retrieval",
+    "complete-evidence detailed pipeline",
+    "regressions",
+    "actual detailed answer and QA report"
+  ],
+  "acceptance_criteria": [
+    "no hardTop5 or hiddenTop20 on newCLI route",
+    "explicitArticle scope returns allmatchingchunks",
+    "semanticrelatedarticle selection uses no fixedcount and expandsalltheirclauses",
+    "selectedevidence never silentlydropped forcontext",
+    "sourceIDs aboveS5 supported",
+    "coherent detailed response followsgroups andscope",
+    "legacyAPI/benchmark defaults retained",
+    "current source/citation/temporal validation remains"
+  ],
+  "dependencies": [
+    "existing local llama server"
+  ],
+  "allowed_tools": [
+    "2Workers",
+    "independentQA",
+    "localPython",
+    "Docker"
+  ],
+  "allowed_paths": [
+    "src/retrieval",
+    "src/generation",
+    "scripts",
+    "tests",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints",
+    ".cache"
+  ],
+  "attempt_count": 2,
+  "artifacts": [
+    "checkpoints/full_sources_detailed_before_20261111.tar.gz",
+    "data/reports/full_sources_article45_readonly_20261111.json",
+    "data/reports/full_sources_article138_readonly_20261111.json",
+    "data/reports/full_sources_article138_plan_20261111.json",
+    "data/reports/full_sources_detailed_article29_20261111.json",
+    "data/reports/full_sources_detailed_20261111.md",
+    "data/reports/full_sources_detailed_qa_20261111.md",
+    "data/reports/full_sources_detailed_hashes_20261111.json",
+    "data/reports/full_sources_detailed_article29_final_20261111.json",
+    "data/reports/full_sources_detailed_article29_cache_20261111.json"
+  ],
+  "test_evidence": [
+    "Independent retrieval23tests PASS; explicitArticle45=9/Article138=11/Clause29(1)=2 withoutencoder",
+    "Realcachedcertificate1490ranked→11Articles→74fullchunks; all74sourcevalidated",
+    "CLIreadonlyArticle45 has9validatedsources includingS9; Article138 has11includingS10/S11",
+    "ActualtokenplanArticle138:2batches2921/868inputtokens, all11source text exactlypreserved,0generation",
+    "Independent fullsuite104tests PASS before presentationadapter",
+    "First detailedsameArticle29 rawcontent supported464outputtokens butformatrejected, no cache",
+    "Final independent QA106tests PASS; all12handoff hashes match",
+    "Actual finalArticle29 detailed5paragraphs content/coherence/groups/quotesPASS,79.482s,464outputtokens,2/2sources",
+    "ActualfreshCLI detailedcachehit.676112s,requests0,usage{},sameanswer",
+    "Finalreport/README bounds and actual-vs-structural proofs independently verified"
+  ],
+  "risks": [
+    "moreevidence andlongeroutput increasesCPUlatency",
+    "semanticarticle relevance cannotguarantee everylegalcrossreference",
+    "batch summaries mayneedhumanlegalreview",
+    "Detailed response format adapter pending finalQA/live rerun; no invalid draft promoted"
+  ],
+  "last_update": "2026-11-11T23:45:51.804596+07:00",
+  "user_preference": "Semantic questions: find related Articles then include all their clauses; retain model paraphrasing and increase detail.",
+  "limitations": [
+    "Source-relatedness remains heuristic; no guarantee all legal cross-references selected",
+    "Every selected source processed is structural evidence, not proof model includes every legal condition",
+    "Greaterthan5source/multibatch generation proof is structural/native-token/fake-provider, not an actualwholeArticle138answer run",
+    "General legal/current-validity acceptance and full50generation rerun remain open"
+  ],
+  "history": [
+    {
+      "status": "IN_PROGRESS",
+      "actor": "root/Leader",
+      "at": "2026-11-11",
+      "evidence": "user source/detail request,relatedarticle preference,before snapshot"
+    },
+    {
+      "status": "REVISION_REQUIRED",
+      "actor": "root/Director",
+      "at": "2026-11-11",
+      "reason": "rawcosine threshold selected nearwholelaw; use mediancontrast, and preserve naturalgroup paragraphs while adding explicitheadings"
+    },
+    {
+      "status": "READY_FOR_QA",
+      "actor": "root/Leader",
+      "at": "2026-11-11T23:45:51.804596+07:00",
+      "evidence": "two stableworkers,CLI/docs/native plans/actualsample/cacheproof"
+    },
+    {
+      "status": "QA_PASSED",
+      "actor": "answer_speed_qa",
+      "at": "2026-11-11T23:45:51.804596+07:00",
+      "evidence": "106tests,12hashes,retrieval/batch/default/cache proofs,finiteactualcontentPASS"
+    },
+    {
+      "status": "APPROVAL_PENDING",
+      "actor": "root/Leader",
+      "at": "2026-11-11T23:45:51.804596+07:00",
+      "evidence": "independent handoff and reports accepted"
+    },
+    {
+      "status": "DONE",
+      "actor": "root/Director",
+      "at": "2026-11-11T23:45:51.804596+07:00",
+      "decision": "APPROVE",
+      "scope": "complete-selected-article-source retrieval and detailedlocalanswer implementation",
+      "reason": "acceptance criteria technicallyverified; general legal accuracy not approved"
+    }
+  ]
+}

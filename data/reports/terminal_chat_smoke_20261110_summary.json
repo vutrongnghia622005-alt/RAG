@@ -1,0 +1,18 @@
+{
+  "status": "PASS_REAL_TERMINAL_SMOKE",
+  "terminal": "PTY with interactive Docker Compose stdin",
+  "queries": 2,
+  "generation_requests": 1,
+  "answer_statuses": [
+    "needs_human_review",
+    "temporal_verification_required"
+  ],
+  "valid_query_source": "31/2024/QH15, Điều 5, khoản 1, trang 8",
+  "valid_query_total_seconds": 134.17392199500046,
+  "temporal_query_total_seconds": 0.9197108340003979,
+  "exit_command": "thoát",
+  "exit_code": 0,
+  "model_left_running": true,
+  "scoped_unit_tests": 5,
+  "model_generation_policy_unchanged": true
+}

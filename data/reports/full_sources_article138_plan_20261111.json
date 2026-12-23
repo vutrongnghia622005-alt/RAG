@@ -1,0 +1,85 @@
+{
+  "source_count": 11,
+  "batch_count": 2,
+  "all_source_text_kept": true,
+  "generation_requests": 0,
+  "model_processing_complete": false,
+  "batches": [
+    {
+      "input_tokens": 2921,
+      "sources": [
+        {
+          "citation_id": "S1",
+          "chunk_id": "land_law_2024_article_138_1__intro",
+          "start": 0,
+          "end": 631
+        },
+        {
+          "citation_id": "S2",
+          "chunk_id": "land_law_2024_article_138_1__clause_1",
+          "start": 0,
+          "end": 2241
+        },
+        {
+          "citation_id": "S3",
+          "chunk_id": "land_law_2024_article_138_1__clause_2",
+          "start": 0,
+          "end": 2151
+        },
+        {
+          "citation_id": "S4",
+          "chunk_id": "land_law_2024_article_138_1__clause_3",
+          "start": 0,
+          "end": 2149
+        },
+        {
+          "citation_id": "S5",
+          "chunk_id": "land_law_2024_article_138_1__clause_4",
+          "start": 0,
+          "end": 511
+        },
+        {
+          "citation_id": "S6",
+          "chunk_id": "land_law_2024_article_138_1__clause_5",
+          "start": 0,
+          "end": 789
+        }
+      ]
+    },
+    {
+      "input_tokens": 868,
+      "sources": [
+        {
+          "citation_id": "S7",
+          "chunk_id": "land_law_2024_article_138_1__clause_6",
+          "start": 0,
+          "end": 641
+        },
+        {
+          "citation_id": "S8",
+          "chunk_id": "land_law_2024_article_138_1__clause_7",
+          "start": 0,
+          "end": 320
+        },
+        {
+          "citation_id": "S9",
+          "chunk_id": "land_law_2024_article_138_1__clause_8",
+          "start": 0,
+          "end": 343
+        },
+        {
+          "citation_id": "S10",
+          "chunk_id": "land_law_2024_article_138_1__clause_9",
+          "start": 0,
+          "end": 178
+        },
+        {
+          "citation_id": "S11",
+          "chunk_id": "land_law_2024_article_138_1__clause_10",
+          "start": 0,
+          "end": 42
+        }
+      ]
+    }
+  ]
+}

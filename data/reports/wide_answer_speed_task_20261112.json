@@ -1,0 +1,135 @@
+{
+  "task_id": "wide_answer_speed_20261112",
+  "title": "Increase complete broad-answer capacity and remove native formatting waste",
+  "owner": "root + clause_coverage_worker",
+  "priority": "high",
+  "status": "BLOCKED",
+  "goal": "Raise broad/whole-Article token allowance while reducing wasted generated tokens and redundant planning; verify a complete sourced Article45 answer",
+  "scope": [
+    "Detailed/standard fixed legal JSON USER grammar instead PEG-native/OUTPUT_FORMAT path; schema semantic constraints preserved",
+    "Context8192 and detailed output up to4096; narrow/default budgets preserved",
+    "Fewer context-count calls, no source truncation, required clause checks and safe cache",
+    "Local runtime proof and independent content/performance QA",
+    "Keep4CPUthreads after paired nativeprobe8vs4; context8192withoutresourceallocationincrease",
+    "Final whole-only compact paragraph wire; source IDs and short anchors assigned from validated ordered evidence with explicit provenance; model still writes all paragraph content",
+    "Terminal labels deterministic clause anchors honestly without implying semantic verification"
+  ],
+  "inputs": [
+    "Existing v6 safe rollback and122passingtests",
+    "Actual wholeArticle45 failed473.657seconds at1835tokens",
+    "Pinned llama.cpp b12242 primary source and installed flags"
+  ],
+  "expected_outputs": [
+    "Compatible detailed native request path",
+    "Adaptive broad budgets and context-aware planning",
+    "Actual full-Article45 result/timing and independentQA",
+    "Reproducible snapshot/hashes/reports"
+  ],
+  "acceptance_criteria": [
+    "All9 Article45 sourcechunks retained andvalidated",
+    "Broad/whole outputmax4096 withinput+output+64<=8192",
+    "Count/generate useidentical supported explicit USER grammar path; legacy schema and default384 unchanged; wire schema transport intentionally migrates for global skip-chat parsing",
+    "No PEG-native formattingfailure inactual fullquery",
+    "WholeArticle includesall8requiredclauses and exception scopes independently reviewed",
+    "Record actualtime/output vs473.657second failedbaseline; do notclaimpuretokenspeedgainwithoutproof",
+    "Incomplete/invalidoutputsnotcached; existingtests pass"
+  ],
+  "dependencies": [
+    "LocalQwenmodelserver",
+    "Pinned existing GGUF/image",
+    "Worker and independentQA"
+  ],
+  "allowed_tools": [
+    "LocalPython",
+    "Read-only officialsources",
+    "LocalDocker runtime update and finite model trials",
+    "Worker",
+    "IndependentQA"
+  ],
+  "allowed_paths": [
+    "src/generation",
+    "tests",
+    "compose.local-rag.yaml",
+    "scripts/prepare_local_qwen.py",
+    "models/local_qwen35_manifest.json",
+    "md/README_LOCAL_RAG.md",
+    "data/reports",
+    "checkpoints",
+    ".cache/legal_answers",
+    "scripts/chat_legal.py"
+  ],
+  "attempt_count": 3,
+  "budget_limit": "No paid/remote inference; max3repaircycles; one small native smoke before full query",
+  "artifacts": [
+    "checkpoints/wide_answer_speed_before_20261112.tar.gz",
+    "data/reports/wide_answer_speed_hashes_20261112.json",
+    "data/reports/wide_answer_native_smoke_20261112.py",
+    "data/reports/wide_answer_user_grammar_smoke_8cpu_20261112.json",
+    "data/reports/wide_answer_user_grammar_smoke_4cpu_20261112.json",
+    "data/reports/wide_answer_article45_v9_20261112.json",
+    "data/reports/wide_answer_article45_v9_20261112_audit.jsonl",
+    "data/reports/wide_answer_native_8cpu_startup_20261112.log",
+    "data/reports/wide_answer_speed_v9_hashes_20261112.json",
+    "data/reports/wide_answer_compact_smoke_20261112.py",
+    "data/reports/wide_answer_compact_smoke_20261112.json",
+    "data/reports/wide_answer_article45_v10_20261112.json",
+    "data/reports/wide_answer_article45_v10_20261112_audit.jsonl",
+    "data/reports/rejected_wide_v10_cache_20261112.json"
+  ],
+  "test_evidence": [
+    "Installed server b12242 commit3b4d6ab3f; skip-chat-parsing supported; worker verified pinned primarysource needs top-leveljson_schema to preserve nativegrammar",
+    "Docker current8vCPUs/4101230592bytes allocated; model idle2.869GiB beforechange",
+    "Idle slot checked before qwen-only recreation; existing chat application kept running",
+    "New server load confirmed n_threads8,n_ctx_slot8192,one slot; pinned model/image unchanged",
+    "Native2sourcepreflight HTTP400 beforegen: OUTPUT_FORMAT grammar prefilledwithassistantprompt, rejectinginput beforefirsttoken; constantJSONschemafailslikewise",
+    "Pinned common/sampling.cpp282–310 confirms USER grammar skipsgenerationprefill; narrow grammarbuilder chosen without genericconverter/dependency",
+    "Explicit USER grammar native2source PASS,120input/72output/stop;8threads decode0.97079tokens/sec,total80.54seconds. Same answer as oldprobe;8threads rejected for latency; reverting4threads beforefullquery.",
+    "v9 frozen: worker38focusedtestsPASS; v8full126testsPASS; independent finalv9 QA running",
+    "Same nativeprobe4threads PASS120input/72output/stop/uncached:23.90469seconds,4.11933decode tokens/sec;8threads80.62934seconds,0.97079tokens/sec. Four threads kept.",
+    "FullArticle45 v9actualrequest started:all9sourcechunks,1batch,requested/effective4096output,exact8claims,explicitUSERgrammar fingerprint recorded",
+    "v9actual: validJSON/stop2197input1268output,8claims withdistinctS2–S9,sources1each,total492.641707seconds; no completecache because required sectionheaders missing",
+    "Independent actualv9 semantic PASS all8clauses/materialexceptions; certificate variants shortened; structuralformatFAIL andtimecriterionFAIL(+4% vsold473.657failedrun)",
+    "v10 frozen: worker130fulltestsPASS4.247seconds and41focusedtestsPASS; rootUI18testsPASS",
+    "v10compactnative2source PASS77input26output/stop/9.024745seconds; exact orderedheaders retained",
+    "FinalfullArticle45v10 running; source/prompt/grammar/anchor mapping fingerprinted; noanswercachehit expected withnewpolicy",
+    "Finalv10 independent structural QA:130testsPASS8.095seconds,all10hashesmatch; compactforcedheaders/anchors/rawcache/immutablemodeltext/publicUI/provenance verified; actualfullresultpending",
+    "v10actual415.213s/2180input1131output structurallycomplete BUT independentsemanticFAIL:paragraph1intro assignedClause1;paragraph2Clause1 assignedClause2;projectinfraClause2missing;Clause7exceptionnarrowed. Knownbadcachequarantined."
+  ],
+  "risks": [
+    "Higher token allowance increases worst-caseCPUtime; avoidwaste ratherthan claiminginstantlonganswers",
+    "8192 context must fit localmemory and remain no-truncation",
+    "Complete citations do not alone prove legalmeaning",
+    "Compact deterministic references prove source mapping/anchors, not model-selected quotation or semantic entailment; origin fields and human-review status mandatory"
+  ],
+  "last_update": "2026-11-12T09:58:23.703517+00:00",
+  "runtime_change": {
+    "context_tokens": 8192,
+    "detailed_output_max": 4096,
+    "cpu_threads": 4,
+    "skip_chat_parsing": true,
+    "sampler_schema": "Explicit USER grammar for legal JSON shape; bypasses output-format assistant-prefill failure",
+    "resource_allocation": "Existing8vCPU and4101230592bytes; no allocation increase"
+  },
+  "history": [
+    {
+      "status": "REVISION_REQUIRED",
+      "at": "2026-11-12T09:20:24.203631+00:00",
+      "actor": "root",
+      "evidence": "Tiny native preflight exposed OUTPUT_FORMAT grammar prefill failure before generation; source-verified USER grammar correction assigned."
+    },
+    {
+      "status": "REVISION_REQUIRED",
+      "at": "2026-11-12T09:40:15.755211+00:00",
+      "actor": "root",
+      "evidence": "Actualv9 content passes finiteQA, but metadataheadingsmissing and492.6secondstoolong; final revision3 removes repeated citationJSON frommodelwire and forcesmetadataheaders."
+    }
+  ],
+  "director_decision": {
+    "decision": "REJECT monolithiccompact8sectionanswer",
+    "reason": "Semantic source alignment failed after thirdcycle; noaccepted speedwin",
+    "next_strategy": "Splitmodelgenerationbyindividualclause andassemblecheckedmodelparagraphs; newsubtaskper_clause_speed_20261112",
+    "at": "2026-11-12T09:58:23.703517+00:00"
+  },
+  "superseded_by": "per_clause_speed_20261112",
+  "resolution_note": "Rejected historical experiments retained; requested whole-Article functionality resolved by v12source-isolatedgeneration, independently verified all8Article45clauses in373.126seconds. See currenttask/report."
+}

@@ -1,0 +1,7 @@
+{
+  "src/web/index.html": "df77d00489d2a4ecb9379c74845b6ba2e283a111999eee26602c466457eeb3bb",
+  "src/web/app.js": "bbb1aeab9b7ca102d08ada3a5bebb580aaf6f3153ba5ea5e4991c90aed7aab5d",
+  "src/web/styles.css": "8e50d5941bd9175c6ff5c27ee14cc29856e5b3bab129884326eaf45a5179d49b",
+  "scripts/serve_legal.py": "5de3fcea8c61c44109c5f84c71fe71843d70ec786bdac9a8b88ca219c20ffcf5",
+  "src/services/legal_service.py": "7d729369cc0d161318746d2c1de126efaad2b0cce3bbf75adb394500825d9d4e"
+}
