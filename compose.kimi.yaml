@@ -1,6 +1,8 @@
 # The base compose file remains offline. The launcher exports only the selected credential.
 x-kimi: &kimi
   DIALUAT_ARM: ${DIALUAT_ARM:-C}
+  DIALUAT_AGENTIC: ${DIALUAT_AGENTIC:-1}
+  DIALUAT_GENERATION_PROVIDER: kimi
   KIMI_PROVIDER: ${KIMI_PROVIDER:-nvidia}
   KIMI_MODEL: ${KIMI_MODEL:-}
   NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}

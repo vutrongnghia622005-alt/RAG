@@ -2,6 +2,8 @@
 
 Ứng dụng hỏi đáp và tra cứu văn bản đất đai, nhà ở, bất động sản. Kho chứa mã nguồn web/backend, pipeline làm sạch và chia Điều/Khoản, 6.405 chunk đã accepted theo quy trình của dự án, chỉ mục embedding, bộ đánh giá và các tệp mô hình local.
 
+Web có agent dùng Gemini Helium (`gemini-helium`) để chọn tìm thêm căn cứ, đọc toàn Điều và tổng hợp theo tình huống. Xem [cấu hình Gemini](md/GEMINI_HELIUM.md) và [luồng agent](md/AGENTIC_RAG.md).
+
 ## Dữ liệu và mô hình
 
 - `data/raw/` lưu văn bản luật nguồn. `data/interim/chunks_by_document/` lưu chunk theo 13 văn bản.
@@ -22,15 +24,23 @@ git lfs install
 git lfs pull
 python3 -m scripts.git_models verify
 python3 -m scripts.git_models restore
-docker build -f Dockerfile.embeddinggemma2 -t legal-embeddinggemma2:cv02 .
+docker build --platform linux/amd64 -f Dockerfile.embeddinggemma2 -t legal-embeddinggemma2:cv02 .
 export APPLICATION_IMAGE=legal-embeddinggemma2:cv02
-bash scripts/kimi_rag.sh deps
-bash scripts/kimi_rag.sh web-free
+bash scripts/gemini_rag.sh deps
+bash scripts/gemini_rag.sh web
 ```
 
-Python dùng cho script khôi phục cần phiên bản 3.11 trở lên. Lệnh `restore` khôi phục GGUF vào `models/` và các snapshot Hugging Face vào `.cache/huggingface/`, đúng vị trí pipeline đọc offline. Lệnh `web-free` hỏi khóa NVIDIA trong Terminal và mở dịch vụ tại `http://127.0.0.1:8765`. API thử nghiệm phụ thuộc hạn mức tài khoản NVIDIA.
+Python dùng cho script khôi phục cần phiên bản 3.11 trở lên. Lệnh `restore` khôi phục GGUF vào `models/` và các snapshot Hugging Face vào `.cache/huggingface/`, đúng vị trí pipeline đọc offline. Lệnh `web` hỏi `GEMINI_API_KEY` trong Terminal và mở dịch vụ tại `http://127.0.0.1:8765`. Gemini API sử dụng hạn mức của tài khoản Google.
 
-Biến `APPLICATION_IMAGE` ở trên chọn image vừa dựng trên máy mới. Tệp `models/local_qwen35.env` lưu định danh image của máy gốc để phục vụ đối chứng lịch sử. Xem [hướng dẫn Kimi](md/Kimi_DiaLuat.md) và [hướng dẫn chạy local](md/README_LOCAL_RAG.md) cho các chế độ còn lại.
+Biến `APPLICATION_IMAGE` ở trên chọn image vừa dựng trên máy mới. Tệp `models/local_qwen35.env` lưu định danh image của máy gốc để phục vụ đối chứng lịch sử. Xem [hướng dẫn Gemini](md/GEMINI_HELIUM.md) và [hướng dẫn chạy local](md/README_LOCAL_RAG.md) cho các chế độ còn lại.
+
+Để dùng Qwen trên máy, sau khi khôi phục mô hình và dựng image ở trên, giữ biến `APPLICATION_IMAGE` đã export rồi chạy:
+
+```bash
+bash scripts/qwen_local_web.sh start
+```
+
+Web Qwen cũng mở tại `http://127.0.0.1:8765` và không cần API key. Lần đầu Docker cần tải image llama.cpp được ghim trong `models/local_qwen35.env`.
 
 ## Kiểm tra
 

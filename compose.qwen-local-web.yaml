@@ -1,0 +1,36 @@
+name: legal-rag-qwen
+
+services:
+  web:
+    image: ${APPLICATION_IMAGE:?Run scripts/local_rag.sh prepare first}
+    platform: linux/amd64
+    working_dir: /workspace
+    networks: [local, frontend]
+    volumes:
+      - .:/workspace
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      DIALUAT_ARM: A
+      HF_HOME: /workspace/.cache/huggingface
+      HF_HUB_OFFLINE: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+      RAG_QWEN_BASE_URL: http://legal-qwen-local:8080/v1
+      RAG_QWEN_MODEL: legal-qwen35-4b-q4
+      RAG_QWEN_CONTEXT_TOKENS: "8192"
+      RAG_QWEN_TIMEOUT_SECONDS: "120"
+    entrypoint: [python, -m, scripts.serve_legal, --host, "0.0.0.0"]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/v1/health', timeout=4)"]
+      interval: 20s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+
+networks:
+  frontend:
+    driver: bridge
+  local:
+    external: true
+    name: legal-rag-local

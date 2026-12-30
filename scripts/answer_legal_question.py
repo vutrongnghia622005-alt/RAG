@@ -28,9 +28,11 @@ def main():
     args = parser.parse_args()
     if os.getenv("DIALUAT_ARM", "A").upper() != "A":
         from src.services.kimi_runner import KimiRunner, selected_arm
+        from src.generation.gemini_client import generation_client
         if args.standard_retrieval or args.standard_answer:
             parser.error("Chế độ standard chỉ áp dụng cho Qwen.")
-        runner = KimiRunner(selected_arm())
+        runner = KimiRunner(selected_arm(), agentic=os.getenv("DIALUAT_AGENTIC", "1") == "1",
+                            client=generation_client())
         try:
             result = runner.answer(args.question, args.generate, args.as_of_date,
                                    (lambda text: print(text, file=sys.stderr)) if args.progress else None)

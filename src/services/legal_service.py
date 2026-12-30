@@ -93,7 +93,9 @@ class LegalService:
             raise RuntimeError("Embedding index không khớp corpus accepted")
         if runner is None and os.getenv("DIALUAT_ARM", "C").upper() != "A":
             from .kimi_runner import KimiRunner, selected_arm
-            runner = KimiRunner(selected_arm(), public_qa=os.getenv("KIMI_WEB_PUBLIC_QA") == "1")
+            from src.generation.gemini_client import generation_client
+            runner = KimiRunner(selected_arm(), public_qa=os.getenv("KIMI_WEB_PUBLIC_QA") == "1",
+                                agentic=os.getenv("DIALUAT_AGENTIC", "1") == "1", client=generation_client())
             runner.client.check_access()
         self.runner = runner if runner is not None else LocalQwenRunner(self.root)
         if not hasattr(self.runner, "health"):

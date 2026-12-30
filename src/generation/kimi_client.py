@@ -57,10 +57,16 @@ async def read_stream(lines, started, timing, model, progress=None):
             if timing.get("first_ms") is None:
                 timing["first_ms"] = round(1000 * (time.monotonic() - started), 2)
                 if progress:
-                    progress("Kimi đang viết câu trả lời…")
+                    progress("Mô hình đang viết câu trả lời…")
             parts.append(content)
         if choice.get("finish_reason") is not None:
             if choice["finish_reason"] != "stop":
+                if choice["finish_reason"] == "content_filter":
+                    raise KimiError("kimi_content_filtered")
+                if choice["finish_reason"] in {"tool_calls", "function_call"}:
+                    raise KimiError("kimi_unexpected_tool_response")
+                if choice["finish_reason"] != "length":
+                    raise KimiError("kimi_invalid_finish_reason")
                 raise KimiError("kimi_truncated")
             stopped = True
     raise KimiError("kimi_incomplete")
@@ -68,8 +74,8 @@ async def read_stream(lines, started, timing, model, progress=None):
 
 class KimiClient:
     """One event loop and connection pool per sequential backend worker."""
-    def __init__(self, *, transport=None):
-        self.endpoint = configured_endpoint()
+    def __init__(self, *, transport=None, endpoint=None):
+        self.endpoint = endpoint if endpoint is not None else configured_endpoint()
         self.model = self.endpoint.model
         self._key = os.getenv(self.endpoint.key_env, "").strip()
         self.connection = "not_checked" if self._key else "missing_key"
@@ -89,6 +95,9 @@ class KimiClient:
     def check_access(self):
         """Probe authentication once at web startup, without sending prompts."""
         if not self.ready:
+            return self.connection
+        if self.endpoint.provider == "gemini":
+            self.connection = "configured"
             return self.connection
         if self.endpoint == NVIDIA:
             # NVIDIA's model catalog is public. Only an inference verifies this key.
@@ -113,6 +122,15 @@ class KimiClient:
             self._loop.close()
             self._loop = None
 
+    async def _http_error(self, response):
+        return KimiError(f"kimi_http_{response.status_code}")
+
+    def _request(self, body):
+        return self.endpoint.base_url + "/chat/completions", body
+
+    def _response_lines(self, response):
+        return response.aiter_lines()
+
     async def _chat(self, body, timing, progress):
         import httpx
         started = time.monotonic()
@@ -121,13 +139,14 @@ class KimiClient:
             raise KimiError("kimi_cancelled")
         try:
             timing["llm_calls"] += 1
-            async with self._client.stream("POST", self.endpoint.base_url + "/chat/completions",
-                                           headers={"Accept": "text/event-stream"}, json=body) as response:
+            url, payload = self._request(body)
+            async with self._client.stream("POST", url,
+                                           headers={"Accept": "text/event-stream"}, json=payload) as response:
                 if response.status_code == 401:
                     self.connection = "invalid_key"
                 if response.status_code != 200:
-                    raise KimiError(f"kimi_http_{response.status_code}")
-                result = await read_stream(response.aiter_lines(), started, timing, self.model, progress)
+                    raise await self._http_error(response)
+                result = await read_stream(self._response_lines(response), started, timing, self.model, progress)
                 self.connection = "authenticated"
                 return result
         except asyncio.CancelledError:
@@ -145,17 +164,25 @@ class KimiClient:
                 bind(None)
 
     def generate(self, messages, *, complex_query, timing, output_tokens=4096, json_mode=True,
-                 on_progress=None, **_):
+                 on_progress=None, response_schema=None, reasoning_effort=None, **_):
         if not self._loop:
             raise KimiError("kimi_missing_key")
         if self.connection == "invalid_key":
             raise KimiError("kimi_http_401")
+        reasoning_tokens = 24576 if self.endpoint.provider == "gemini" and complex_query else (8192 if complex_query else 4096)
         body = {"model": self.model, "stream": True, "messages": messages,
                 "stream_options": {"include_usage": True},
                 "reasoning_effort": "high" if complex_query else "low",
-                "max_tokens": output_tokens + (8192 if complex_query else 4096)}
-        if json_mode and self.endpoint == MOONSHOT:
+                "max_tokens": output_tokens + reasoning_tokens}
+        if reasoning_effort is not None:
+            if self.endpoint.provider != "gemini" or reasoning_effort not in {"minimal", "low", "medium", "high", "xhigh"}:
+                raise ValueError("Unsupported reasoning effort for this endpoint")
+            body["reasoning_effort"] = reasoning_effort
+        if json_mode and self.endpoint.provider in ("moonshot", "gemini"):
             body["response_format"] = {"type": "json_object"}
+        if response_schema is not None and self.endpoint.provider == "gemini":
+            body["response_format"] = {"type": "json_schema", "json_schema": {
+                "name": "legal_answer", "strict": True, "schema": response_schema}}
         started = time.monotonic()
         try:
             result = self._loop.run(self._chat(body, timing, on_progress))

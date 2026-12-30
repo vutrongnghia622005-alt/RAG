@@ -41,6 +41,10 @@ def render_answer(result):
             print("Nguồn được dẫn chỉ là đoạn mở đầu Điều, chưa đủ để kết luận điều kiện được hưởng quyền. "
                   "Hãy đối chiếu các khoản và nguyên văn nguồn bên dưới.")
         print(draft)
+        for index, question in enumerate(result.get("case_analysis", {}).get("follow_up_questions", []), 1):
+            if index == 1:
+                print("\nThông tin cần làm rõ")
+            print(f"{index}. {question}")
         if result.get("answer_scope") == "retrieved_sources_only":
             print("\nPhạm vi: trả lời theo các nguồn đã tìm được; chưa xác nhận bao phủ toàn bộ câu hỏi.")
         elif result.get("answer_scope") == "conditional_sources_only":
@@ -130,8 +134,10 @@ def main():
     runner = None
     if os.getenv("DIALUAT_ARM", "A").upper() != "A":
         from src.services.kimi_runner import KimiRunner, selected_arm
-        runner = KimiRunner(selected_arm())
-    print(("HỎI ĐÁP PHÁP LUẬT · KIMI (chỉ câu đã duyệt)\n" if runner else "HỎI ĐÁP PHÁP LUẬT CỤC BỘ\n") +
+        from src.generation.gemini_client import generation_client
+        runner = KimiRunner(selected_arm(), agentic=os.getenv("DIALUAT_AGENTIC", "1") == "1",
+                            client=generation_client())
+    print((f"HỎI ĐÁP PHÁP LUẬT · {runner.client.model} (chỉ câu đã duyệt)\n" if runner else "HỎI ĐÁP PHÁP LUẬT CỤC BỘ\n") +
           "Mỗi câu hỏi được xử lý độc lập. Nêu rõ văn bản, Điều/Khoản nếu có.\n"
           "Ví dụ: Khoản 1 Điều 5 Luật Đất đai 31/2024/QH15 quy định gì?\n"
           "Nhập 'thoát' hoặc nhấn Ctrl+D để kết thúc.\n", flush=True)

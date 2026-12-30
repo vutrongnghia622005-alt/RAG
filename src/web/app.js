@@ -18,6 +18,7 @@ const statuses = {
   blocked: ["Cần xác minh", "review"],
   fallback: ["Chỉ hiển thị nguồn", "review"],
   error: ["Dịch vụ gặp lỗi", "error"],
+  gemini_quota: ["Tạm hết hạn mức Gemini", "review"],
   needs_human_review: ["Đã soạn câu trả lời", "teal"],
   answerable: ["Đã tìm thấy nguồn", "teal"],
   retrieval_only: ["Kết quả tra cứu", "teal"],
@@ -558,6 +559,10 @@ function resultText(result) {
   if (result.safe_reply) lines.push(result.safe_reply, "");
   if (result.scope_notice) lines.push("Phạm vi giả định: " + result.scope_notice, "");
   if (result.status === "needs_human_review") lines.push(result.review_draft || "", "");
+  const followUps = result.case_analysis?.follow_up_questions;
+  if (result.status === "needs_human_review" && Array.isArray(followUps) && followUps.length) {
+    lines.push("Thông tin cần làm rõ", ...followUps.map((text, index) => `${index + 1}. ${text}`), "");
+  }
   if (result.status === "partial_review") {
     lines.push("KẾT QUẢ CHƯA ĐẦY ĐỦ", "");
     for (const part of Array.isArray(result.review_parts) ? result.review_parts : []) if (part && typeof part.text === "string") lines.push(part.text, "");
@@ -624,6 +629,7 @@ function renderResult(result, container, options = {}) {
     const heading = el("div", "result-heading");
     heading.append(el("h2", "", options.conversation ? "Địa Luật" : "Kết quả tra cứu"));
     if (result.status !== "needs_human_review") heading.append(badge(
+      result.reason === "kimi_http_429" && result.model === "gemini-helium" ? "gemini_quota" :
       ["error", "fallback", "partial"].includes(result.kimi_status) ||
       (result.status === "retrieval_only" && result.kimi_status === "blocked") ? result.kimi_status : result.status));
     block.append(heading);
@@ -647,6 +653,26 @@ function renderResult(result, container, options = {}) {
     main.append(answer);
   } else if (result.status === "needs_human_review" && typeof result.review_draft === "string") {
     const answer = el("div", "answer-card"); answer.append(answerContent(result.review_draft, sourceCards));
+    const questions = result.case_analysis?.follow_up_questions;
+    if (Array.isArray(questions) && questions.length) {
+      const followUp = el("section", "case-follow-up");
+      followUp.append(el("h3", "", "Thông tin cần làm rõ"));
+      const list = el("ol");
+      questions.forEach((text) => list.append(el("li", "", text)));
+      followUp.append(list);
+      if (!options.embedded) {
+        const button = el("button", "text-button", "Bổ sung thông tin"); button.type = "button";
+        button.addEventListener("click", () => {
+          if (activeForms.has($("qa-form"))) return;
+          $("question").value = `${result.question || question}\n\nThông tin bổ sung: `;
+          $("question").setCustomValidity("");
+          $("question").focus();
+          $("question").setSelectionRange($("question").value.length, $("question").value.length);
+        });
+        followUp.append(button);
+      }
+      answer.append(followUp);
+    }
     answer.append(resultActions(result)); main.append(answer);
   } else {
     const text = result.safe_reply || reasons[result.reason] || (result.status === "temporal_verification_required"
@@ -655,6 +681,20 @@ function renderResult(result, container, options = {}) {
         : result.status === "insufficient_evidence" ? "Các đoạn tìm thấy chưa đủ để đưa ra câu trả lời có căn cứ."
           : evidence.length ? "Mở căn cứ để đối chiếu nội dung." : "Chưa có căn cứ để hiển thị.");
     main.append(el("p", "result-message", text));
+    if (result.reason === "kimi_http_429" && result.model === "gemini-helium") {
+      const quotaLink = el("a", "text-button", "Kiểm tra hạn mức Gemini trong AI Studio");
+      quotaLink.href = "https://aistudio.google.com/rate-limit";
+      quotaLink.target = "_blank"; quotaLink.rel = "noopener noreferrer";
+      main.append(quotaLink);
+      const quota = result.rate_limit;
+      if (quota?.provider_retry_after_seconds && Number.isFinite(quota.retry_at)) {
+        const suggested = new Date(quota.retry_at * 1000);
+        if (Number.isFinite(suggested.getTime())) {
+          const when = new Intl.DateTimeFormat("vi-VN", {dateStyle: "short", timeStyle: "medium"}).format(suggested);
+          main.append(el("p", "partial-note", `Thời điểm Google đề nghị thử lại: ${when} (giờ trên thiết bị).`));
+        }
+      }
+    }
   }
   if (["partial_review", "partial"].includes(result.status)) main.append(el("p", "partial-note", "Kết quả chưa đầy đủ. Các phần dưới đây chỉ phản ánh căn cứ đã tìm được; chưa kết luận cho toàn bộ câu hỏi."));
   for (const [index, part] of (result.status === "partial_review" && Array.isArray(result.review_parts) ? result.review_parts : []).entries()) {
@@ -765,7 +805,8 @@ async function submitJob(form, path, payload, jobContainer, resultContainer, ren
       }
       if (job.state === "done") {
         const result = job.result || {};
-        if (result.reason === "kimi_http_401") loadHealth();
+        if (["kimi_http_401", "kimi_http_429"].includes(result.reason)
+            || ["pass", "partial"].includes(result.kimi_status)) loadHealth();
         renderer(result, resultContainer);
         jobContainer.replaceChildren();
         if (result.timing && ["pass", "partial", "literal"].includes(result.kimi_status)) {
@@ -878,15 +919,23 @@ async function loadHealth() {
   try {
     const health = await api("/api/v1/health");
     $("connection-state").classList.remove("offline"); $("connection-label").textContent = "Đã kết nối dữ liệu";
-    if (health.generation_provider === "kimi") {
-      const provider = health.provider.provider === "nvidia" ? "NVIDIA" : "Moonshot";
-      const status = health.provider.connection === "missing_key" ? "Chưa có khóa API"
+    if (["kimi", "gemini"].includes(health.generation_provider)) {
+      const gemini = health.generation_provider === "gemini";
+      const provider = gemini ? "Google" : health.provider.provider === "nvidia" ? "NVIDIA" : "Moonshot";
+      const status = health.rate_limit?.cooldown_active
+        ? health.rate_limit.scope === "day" ? "Hết hạn mức ngày" : "API đang giới hạn hạn mức"
+        : health.provider.connection === "missing_key" ? "Chưa có khóa API"
         : health.provider.connection === "invalid_key" ? "Khóa API bị từ chối (401)"
         : health.provider.connection === "not_checked" ? "Chưa xác thực khóa API"
         : !health.dense_ready ? "Tìm kiếm ngữ nghĩa chưa sẵn sàng"
         : health.public_qa ? "Chỉ hỏi thông tin công khai" : "Chỉ gửi câu đã duyệt";
-      $("connection-label").textContent = `Kimi · ${provider} · ${status}`;
+      const name = gemini ? "Gemini Helium" : "Kimi";
+      const mode = health.agentic ? `${name} Agent` : name;
+      $("connection-label").textContent = `${mode} · ${provider} · ${status}`;
       $("kimi-provider").textContent = provider;
+    } else if (health.generation_provider === "local") {
+      $("connection-label").textContent = "Qwen3.5-4B · Chạy trên máy";
+      $("kimi-provider").textContent = "máy hiện tại";
     }
   } catch (_) {
     $("connection-state").classList.add("offline"); $("connection-label").textContent = "Chưa kết nối máy chủ";

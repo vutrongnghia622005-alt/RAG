@@ -23,6 +23,18 @@ TOPICS = {
     "Hạn chế và ngoại lệ": r"\b(?:hạn chế|ngoại lệ|bị cấm|không được|trừ trường hợp|giới hạn)\b",
     "Thủ tục": r"\b(?:thủ tục|trình tự|các bước|hồ sơ)\b",
 }
+SOURCE_TOPICS = {**TOPICS, "Thủ tục": r"\b(?:thủ tục|trình tự|các bước|hồ sơ|giấy tờ|giấy phép|văn bản|thông báo|nghiệm thu)\b"}
+
+
+def contract_template(metadata):
+    """Identify blank contract clauses, not every OCR article candidate."""
+    text = metadata.get("text", "")
+    return (metadata.get("chunk_type") == "article_candidate"
+            and (metadata.get("document_type") == "decree"
+                 or metadata.get("document_id", "").startswith("decree_")
+                 or bool(metadata.get("appendix_of")))
+            and bool(re.search(r"\bhợp\s+đ.ng\s+này\b", text, re.I))
+            and bool(re.search(r"\.{3}|…", text)))
 LITERAL = re.compile(r"^(?:(?:xin|hãy|vui lòng|cho tôi|chỉ)\s+)*(?:trích(?: dẫn)?(?: nguyên văn)?|"
                      r"chép(?: lại)? nguyên văn|nguyên văn|hiển thị nguyên văn|cho xem nguyên văn)"
                      r"\s+(?:(?:toàn bộ|đầy đủ|nội dung|của)\s+)*(?:điều|khoản)\s+\d+", re.I)
@@ -111,8 +123,14 @@ class GroupRetriever:
         if self.parallel not in (1, 2):
             raise ValueError("KIMI_PARALLEL_GROUPS phải là 1 hoặc 2")
         self.dense_ready = False
+        self.template_indices = {i for i, row in enumerate(self.h.metadata) if contract_template(row)}
         if warm:
             self.warmup()
+
+    def source_indices(self, question, indices):
+        if re.search(r"\b(?:mẫu\s+hợp\s+đ.ng|phụ\s+lục|biểu\s+mẫu)\b", question, re.I):
+            return list(indices)
+        return [i for i in indices if i not in self.template_indices]
 
     def warmup(self):
         from huggingface_hub import hf_hub_download
@@ -180,7 +198,7 @@ class GroupRetriever:
                 text = " ".join(meta["text"].split())
                 if meta["chunk_type"] == "article_intro" or not conditional_topic_supported(question, text):
                     continue
-                if topic and not re.search(TOPICS[topic], text, re.I):
+                if topic and not re.search(SOURCE_TOPICS[topic], text, re.I):
                     continue
                 if direct and row["score"] < .90 * direct[0]["score"]:
                     break
@@ -192,7 +210,7 @@ class GroupRetriever:
         return group(topic or "Nội dung", indices, [r["vector_index"] for r in direct], branches,
                      embed_ms=elapsed, rerank_ms=rerank)
 
-    def _link_references(self, groups, filters, whole):
+    def _link_references(self, groups, filters, whole, question=""):
         """Follow explicit, one-hop same-document references only. Never cross versions."""
         missing, linked_articles = [], set()
         for g in groups:
@@ -204,7 +222,7 @@ class GroupRetriever:
                     if number == str(row["article_number"]).lower():
                         continue
                     key = (row["document_id"], row["version_id"], number)
-                    candidates = self.articles.get(key, [])
+                    candidates = self.source_indices(question, self.articles.get(key, []))
                     if (not candidates or len({self.base._article_key(self.h.metadata[n]) for n in candidates}) != 1
                             or clause and not any(self.h.metadata[n]["clause"] == clause for n in candidates)):
                         missing.append(f"Điều {number} ({row['document_number']})")
@@ -272,6 +290,7 @@ class GroupRetriever:
         allowed, scope = filter_indices(self.h.metadata, self.h.documents, scope_filters)
         if scope["status"] != "ok":
             return blocked(scope["status"], scope.get("reason") or "Không có căn cứ trong phạm vi yêu cầu.")
+        allowed = self.source_indices(question, allowed)
         articles = filters["article_numbers"]
         literal = bool(articles and literal_only(question))
         if articles:
@@ -301,7 +320,7 @@ class GroupRetriever:
                 for i in pool_indices:
                     row = self.h.metadata[i]
                     text = " ".join(row["text"].lower().split())
-                    if (row["chunk_type"] != "article_intro" and re.search(TOPICS[g["label"]], text)
+                    if (row["chunk_type"] != "article_intro" and re.search(SOURCE_TOPICS[g["label"]], text)
                             and subjects.intersection(TRANSACTION.findall(text))):
                         direct.append(i)
                 keys = {self.base._article_key(self.h.metadata[i]) for i in direct}
@@ -309,7 +328,7 @@ class GroupRetriever:
         missing = [g["label"] for g in groups if not g["direct"]]
         full = bool(articles and all(not p.get("clause") for p in pairs))
         if not literal and not missing:
-            missing.extend(self._link_references(groups, scope_filters, full))
+            missing.extend(self._link_references(groups, scope_filters, full, question))
         if missing:
             return {**blocked("insufficient_evidence", "Thiếu căn cứ cho " + ", ".join(missing), missing),
                     "groups": groups}

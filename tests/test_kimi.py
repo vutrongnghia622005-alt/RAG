@@ -1,5 +1,6 @@
 """No credentials, paid requests, downloads or weight loading in unit tests."""
 import asyncio
+import copy
 import json
 import os
 import threading
@@ -13,6 +14,7 @@ from scripts.serve_legal import Jobs, validate_payload
 from src.generation.kimi_client import KimiClient, KimiError, NVIDIA
 from src.generation.kimi_pipeline import CLAUSE_SYSTEM, pack, prepare, verify
 from src.retrieval.hybrid_retriever import HybridRetriever
+from src.retrieval.kimi_retrieval import contract_template
 from src.services.kimi_runner import KimiRunner, metrics
 from src.services.legal_service import LegalService
 
@@ -80,6 +82,36 @@ class Cases(unittest.TestCase):
 
         self.assertIsNone(checked("1"))
         self.assertEqual(checked("2")[1], ["Điều 29 khoản 1"])
+
+    def test_broad_question_reads_whole_source_without_requiring_every_unasked_clause(self):
+        question = "Những nhu cầu về lối đi của thửa đất liền kề được quy định thế nào?"
+        found = self.runner.retriever.search("Giải thích toàn bộ Điều 29 Luật Đất đai 2024")
+        found = copy.deepcopy(found)
+        found["retrieval_route"] = "group_search"
+        prepared = prepare(question, found, self.runner.pages, self.runner.retriever.h.metadata, approved=True)
+        self.assertEqual(prepared["coverage_article_keys"], [])
+        code, = prepared["groups"]["G1"]["direct"]
+        source = prepared["sources"][code]
+        member = next(m for m in source["article_members"] if m["clause"] == "1")
+        quote = source["text"][member["text_char_start"]:member["text_char_end"]]
+        raw = json.dumps({"claims": [{"groups": ["G1"], "text": "Theo khoản 1 Điều 29, áp dụng căn cứ được dẫn.",
+                                     "sources": [{"citation_id": code, "quote": quote}]}]})
+        checked = verify(raw, prepared, ["G1"])
+        self.assertIsNotNone(checked)
+        self.assertEqual(checked[1], [])
+
+    def test_blank_contract_templates_do_not_replace_statutory_articles(self):
+        metadata = self.runner.retriever.h.metadata
+        template = next(i for i, row in enumerate(metadata)
+                        if row["chunk_id"] == "decree_96_2024_article_8_2__article")
+        law = next(i for i, row in enumerate(metadata)
+                   if row["chunk_id"] == "amendment_law_43_2024_article_2_1__article")
+        self.assertTrue(contract_template(metadata[template]))
+        self.assertFalse(contract_template(metadata[law]))
+        self.assertFalse(contract_template({**metadata[template], "document_type": "code",
+                                            "document_id": "civil_code_2015", "appendix_of": None}))
+        self.assertEqual(self.runner.retriever.source_indices("Điều kiện nhận đặt cọc căn hộ là gì?", [template, law]), [law])
+        self.assertEqual(self.runner.retriever.source_indices("Xem Điều 8 mẫu hợp đồng mua bán căn hộ", [template, law]), [template, law])
 
     def test_exact_clause_generates_after_server_approval(self):
         r, _ = self.runner.run(EXPLAIN, "C", approved=True)
@@ -183,9 +215,9 @@ class Cases(unittest.TestCase):
         self.addCleanup(service.close)
         self.assertFalse(hasattr(service, "model_manifest"))
         health = service.health()
-        self.assertEqual((health["arm"], health["generation_provider"]), ("C", "kimi"))
-        self.assertEqual(health["provider"]["provider"], "nvidia")
-        self.assertEqual(health["generation_model"], "moonshotai/kimi-k3.1-pro")
+        self.assertEqual((health["arm"], health["generation_provider"]), ("C", "gemini"))
+        self.assertEqual(health["provider"]["provider"], "gemini")
+        self.assertEqual(health["generation_model"], "gemini-helium")
         self.assertEqual(health["provider"]["connection"], "missing_key")
         self.assertFalse(health["public_qa"])
         self.assertEqual(service.answer(EXPLAIN)["reason"], "kimi_missing_key")

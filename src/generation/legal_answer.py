@@ -561,6 +561,7 @@ def check_citations(answer, evidence_set, *, answer_groups=(), detailed=False):
     if not errors:
         result["claims"] = checked
         result["rendered_answer"] = "\n".join(
-            claim["text"] + " " + " ".join(f"[{source['citation_id']}]" for source in claim["sources"])
+            claim["text"] + " " + " ".join(f"[{code}]" for code in
+                dict.fromkeys(source["citation_id"] for source in claim["sources"]))
             for claim in checked)
     return result

@@ -1,0 +1,26 @@
+# Gemini Helium generation over the existing local corpus and agent tools.
+x-gemini: &gemini
+  DIALUAT_ARM: C
+  DIALUAT_AGENTIC: ${DIALUAT_AGENTIC:-1}
+  DIALUAT_GENERATION_PROVIDER: gemini
+  GEMINI_MODEL: gemini-helium
+  GEMINI_API_FORMAT: ${GEMINI_API_FORMAT:-native}
+  GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+  KIMI_APPROVED_SHA256: ${KIMI_APPROVED_SHA256:-}
+  KIMI_PARALLEL_GROUPS: ${KIMI_PARALLEL_GROUPS:-2}
+  KIMI_CONTEXT_TOKENS: ${KIMI_CONTEXT_TOKENS:-1000000}
+  KIMI_JINA: ${KIMI_JINA:-1}
+  NVIDIA_API_KEY: ""
+  MOONSHOT_API_KEY: ""
+  PYTHONPATH: /workspace/.cache/kimi-deps
+
+services:
+  app:
+    networks: [local, frontend]
+    environment: *gemini
+  web:
+    environment:
+      <<: *gemini
+      KIMI_WEB_PUBLIC_QA: ${KIMI_WEB_PUBLIC_QA:-0}
+    healthcheck:
+      start_period: 120s
